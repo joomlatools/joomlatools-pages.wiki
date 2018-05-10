@@ -11,7 +11,8 @@ $ joomla site:create mysite
 $ joomla extension:symlink mysite joomlatools-framework
 $ joomla extension:symlink mysite joomlatools-pages
 ```
-4. Install the framework using this command:
+4. Register the framework and the pages component:
 ```
-$ joomla extension:install mysite joomlatools-framework
+$ joomla extension:register mysite framework plugin
+$ joomla extension:register mysite pages component
 ```
