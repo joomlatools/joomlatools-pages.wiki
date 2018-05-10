@@ -13,6 +13,7 @@ $ joomla extension:symlink mysite joomlatools-pages
 ```
 4. Register the framework and the pages component:
 ```
-$ joomla extension:register mysite framework plugin
+$ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
+Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
