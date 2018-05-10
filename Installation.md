@@ -1,0 +1,17 @@
+## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+1. In your Joomlatools Box, create your site.
+```
+$ joomla site:create mysite
+```
+
+2. Clone or download [Joomlatools Framework](https://github.com/joomlatools/joomlatools-framework) and [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) into your Projects folder.
+
+3. Symlink joomlatools-framework and joomlatools-pages into your site.
+```
+$ joomla extension:symlink mysite joomlatools-framework
+$ joomla extension:symlink mysite joomlatools-pages
+```
+4. Install the framework using this command:
+```
+$ joomla extension:install mysite joomlatools-framework
+```
