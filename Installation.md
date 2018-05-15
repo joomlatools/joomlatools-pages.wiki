@@ -1,4 +1,5 @@
 ## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+
 1. In your Joomlatools Box, create your site.
 ```
 $ joomla site:create mysite
@@ -16,4 +17,9 @@ $ joomla extension:symlink mysite joomlatools-pages
 $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
-Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
+5. In the root folder of your Joomla installation, create the following folder structure:
+    * joomlatools-pages
+        * pages
+6. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
+
+Congratulations! You are all set to create your first page.
