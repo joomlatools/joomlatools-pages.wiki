@@ -1,4 +1,4 @@
-## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+### Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
 1. In your Joomlatools Box, create your site.
 ```
