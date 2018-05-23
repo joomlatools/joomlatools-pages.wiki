@@ -3,4 +3,4 @@
     * [[Installation]]
     * [[Adding your first page]]
 * [[Importing files]]
-* File types
+* [[File types]]
