@@ -1,5 +1,5 @@
 * [[Home]]
-* Getting started
+Getting started
     * [[Installation]]
     * [[Adding your first page]]
 * [[Importing files]]
