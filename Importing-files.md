@@ -17,7 +17,7 @@ Will load a partial from root, eg /joomlatools-pages/
 
 `<?= import('../file'); ?>`
 
-### Importing a template from within Joomlatools Pages
+## Importing a template from within Joomlatools Pages
 Importing templates into other templates is as simple as:
 
 `<?= import('/templates/file'); ?>`
@@ -38,12 +38,12 @@ To import the templates, use:
 <?= import('template1'); ?>
 <?= import('template2'); ?>
 ```
-### Importing from a Joomla Template
+## Importing from a Joomla Template
 
 Joomlatools Pages allows you to import templates from within the active theme.
 
 #### Example:
 
-`<?= import('theme/includes/file'); ?>`
+`<?= import('theme://includes/folder/file'); ?>`
 
-This will include the following file `/root/templates/[active]/includes/file` where `[active]` is the active theme in Joomla.
+This will include the following file `/root/templates/[active]/includes/folder/file.php` where `[active]` is the active theme in Joomla.
