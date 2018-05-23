@@ -35,8 +35,8 @@ joomlatools-pages/
 ```
 To import the templates, use:
 ```
-<?= import('/templates/template1'); ?>
-<?= import('/templates/template2'); ?>
+<?= import('template1'); ?>
+<?= import('template2'); ?>
 ```
 ### Importing from a Joomla Template
 
