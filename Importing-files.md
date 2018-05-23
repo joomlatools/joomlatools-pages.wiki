@@ -1,3 +1,5 @@
+## Introduction
+
 Joomlatools Pages allows you to import files relative to the root folder. You can easily configure the root folder in the page:// locator.
 
 The following imports are resolved against the root folder, eg `joomlatools-pages/pages`.
