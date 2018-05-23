@@ -2,5 +2,5 @@
 * Getting started
     * [[Installation]]
     * [[Adding your first page]]
-* Importing files
+* [[Importing files]]
 * File types
