@@ -17,9 +17,13 @@ $ joomla extension:symlink mysite joomlatools-pages
 $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
-5. In the root folder of your Joomla installation, create the following folder structure:
+5. In your terminal, go to your joomlatools-framework directory and run the following:
+```
+$ git checkout feature/151-template
+```
+6. In the root folder of your Joomla installation, create the following folder structure:
     * joomlatools-pages
         * pages
-6. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
+7. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
