@@ -1,4 +1,4 @@
-Page properties are defined in the front matter using YAML. All properties are lowervase and are accessible in the page templates using `$page->[property]`. The page object supports the following properties: 
+Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`. The page object supports the following properties: 
 
 #### Example:
 ```yaml
