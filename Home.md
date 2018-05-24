@@ -1,1 +1,3 @@
-Welcome to the joomlatools-pages wiki!
+Welcome to the Joomlatools Pages wiki! Get started with pages check out documentation
+
+
