@@ -19,7 +19,7 @@ $ joomla extension:register mysite pages component
 ```
 5. In your terminal, go to your joomlatools-framework directory and run the following:
 ```
-$ git checkout feature/151-template
+$ git checkout develop
 ```
 6. In the root folder of your Joomla installation, create the following folder structure:
     * joomlatools-pages
