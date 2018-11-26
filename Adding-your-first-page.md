@@ -11,4 +11,4 @@ For example:
 * Title: `New Page`
 * Alias: `newpage`
 
-Now go to the frontend and enjoy the smell of your newly deployed page.
+Now save this, and check out your brand new page on the frontend.
