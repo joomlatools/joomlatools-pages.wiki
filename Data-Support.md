@@ -21,7 +21,7 @@ The method returns a `ComPagesDataObject` which can be iterated in the template.
 
 ## Methods
 ### Shuffle
-Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffle()` methods. These methods works the same as the [PHP shuffle](http://php.net/manual/en/function.shuffle.php).
+Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffle()` methods. These methods works the same as [shuffle](http://php.net/manual/en/function.shuffle.php).
 
 ### Slice
 Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. These methods work the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
