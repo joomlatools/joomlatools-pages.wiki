@@ -36,13 +36,18 @@ A dynamic page will be rendered using the specified template engine
 * `mypage.html.md` (markdown engine)
 
 ## Properties
-### 1. Title
+All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
+
+### 1. Name
+The name of the page used for example to generate a menu. The name should be one or two words maximum. By default the name is created from the slug.
+
+### 2. Title
 The title of the page used in html document metadata
 
-### 2. Description
+### 3. Description
 The description of the page used in the html document metadata
 
-### 3. Date
+### 4. Date
 The date the page was created. If not set, this defaults to the last modified time of the page file on disk.
 
 A date can be specified in different formats:
@@ -51,20 +56,20 @@ A date can be specified in different formats:
 * M/D/Y H:M:S +/-T; hours, minutes, seconds, and timezone offset are optional.
 * D-M-Y H:M:S +/-T; hours, minutes, seconds, and timezone offset are optional.
 
-Dates can be in different formats the m/d/y or d-m-y formats are disambiguated by looking at the separator between the various components: if the separator is a slash (/), then the American m/d/y is assumed; whereas if the separator is a dash (-) or a dot (.), then the European d-m-y format is assumed.
+Dates can be in different formats. The `m/d/y` or `d-m-y` formats are disambiguated by looking at the separator between the various components. If the separator is a slash (/), then the American `m/d/y` is assumed; whereas if the separator is a dash (-) or a dot (.), then the European `d-m-y` format is assumed.
 
-For other formats see: [http://php.net/manual/en/class.datetime.php#datetime.constants.types](http://php.net/manual/en/class.datetime.php#datetime.constants.types)
+For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datetime.php#datetime.constants.types)
 
-### 4. Published
+### 5. Published
 Valid values are `true` or `false`. By default, a page is published unless you explicitly set `published: false`. 
 
-### 5. Category
+### 6. Category
 The category for the page. Value should be a string.
 
-### 6. Tags
+### 7. Tags
 The tags for the page. Value should be an array.
 
-### 7. Access
+### 8. Access
 The access defines which user can access the page. This has two sub-properties:
 
 * Groups: an array of users groups the user need to be part of. Default: `[public, guest]`
@@ -72,13 +77,14 @@ The access defines which user can access the page. This has two sub-properties:
 
 If the user is not part of any of the roles and groups, access is denied.
 
-### 8. Metadata
+### 9. Metadata
 Meta headers allow you to set the standard set of HTML tags for each page as well as OpenGraph, Facebook, and Twitter. Valid value is a named array of headers to set.
 
-### 9. Redirect
+### 10. Redirect
 Redirects to another internal or external page. Accepts an external URL or a internal path.
 
-### 10. Process
+### 11. Process
+#### Plugins
 Processing of the page is an advanced capability. By default, the page will be processed by the content plugins. This behavior can be disabled by setting the `process->plugins` property to `false`. Default is `true`.
 
 Following events are being fired:
@@ -93,10 +99,38 @@ For each event, the page content is being passed together with the page properti
 
 Additional process properties can be added in future versions to allow to configure how a page is processed.
 
-### 11. Layout
+#### Caching
+The cache can be disabled per page and the cache time can also be set. The time is specified in seconds.
+
+#### Filtering
+Additional page filters can be specified. Filters are fired after the page has been rendered. Following filters are available:
+
+* markdown
+
+Possible values:
+
+* `true`: enable caching for the page using default values (default)
+* `false`: disables caching for the page
+* `x`: enables caching for the page and sets cache time to x seconds
+
+See also: [HTTP Caching](#)
+
+#### Decoration
+Specify the decoration level which indicates how deep the decoration takes effect. Possible values:
+
+* `0`: only decorate the specific page
+* `x`: decorate as deep as x
+* `true`: decorate all (default)
+* `false`: do not decorate
+
+See also: [Page Decoration](#)
+
+### 12. Layout
 This is used to render a page. By default, the built in default layout is used. You can create your own layouts as template overrides and then set them here.
 
-## Methods
+See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
+
+## Dynamic properties
 ### 1. Content
 The content of the page. Calling this property will trigger the rendering of the page and return the rendered result. If the process of plugins is enabled (default) the content plugin event will also be called.
 
