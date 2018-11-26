@@ -2,9 +2,10 @@
 * Getting started
     * [[Installation]]
     * [[Adding your first page]]
+* [[Basic elements]]
+    * [[Page Object]]
+    * [[Layouts]]
+    * [[Data Support]]
 * [[Importing files]]
 * [[File types]]
-* [[Data Support]]
-* [[Page Object]]
-* [[Layouts]]
 * [[Modules]]
