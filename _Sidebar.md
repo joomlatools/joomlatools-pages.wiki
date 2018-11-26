@@ -8,5 +8,4 @@
     * [[Layouts]]
     * [[Data Support]]
 * [[Importing files]]
-* [[File types]]
 * [[Modules]]
