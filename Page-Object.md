@@ -113,7 +113,7 @@ Possible values:
 * `false`: disables caching for the page
 * `x`: enables caching for the page and sets cache time to x seconds
 
-See also: [HTTP Caching](#)
+See also: [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
 
 #### Decoration
 Specify the decoration level which indicates how deep the decoration takes effect. Possible values:
