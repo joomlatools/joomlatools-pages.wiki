@@ -35,3 +35,22 @@ In file `/joomlatools-files/data/company/team.json` add `http://myurl/company/te
 Use with: `data('company/team')`
 
 This also works when loading from folder, if a file in the folder contains a URL instead of data, the data will be loaded from that URL and merged.
+
+### Ordering
+Data can be ordered per folder by adding a .order.[format] file to the folder that specifies the specific ordering of all the data files, both files and directories can be ordered. Type can be any data format: YAML, JSON, INI, PHP, and XML.
+
+Example with YAML:
+```
+- file1.md
+- fileB.md
+- folderA
+- folderB
+```
+### Frontmatter
+It's possible to inject data dynamically in the page frontmatter. To do that use the following:
+
+* `data://path/to/folder` will fetch the complete data array and inject it, while
+* `data://path/to/folder[property]` will inject a specific property.
+
+
+Note: This only works for page frontmatter. It doesn't work when using markdown data files that contain frontmatter.
