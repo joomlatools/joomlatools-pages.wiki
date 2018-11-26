@@ -1,27 +1,33 @@
-### Definition
+## Definition
 The layout determines how your page looks in the frontend. A layout can either be a string value or an array. If it is a string, it is the relative path to the layout. In case of an array, an additional `path` property defines the layout path, the other properties are overrides for layout variables.
 
 If a layout is defined in the page front matter of a page, it is loaded from the `/layouts` folder. If no layout is defined, the default layout that is part of the component is loaded.
 
-### Loading layouts
+## Loading layouts
 The layout is a relative path and can include subfolders. 
 
-#### Example:
+Example:
 ```yaml
 layout: file
 layout: folder/file
 ```
 The layout follows the same naming conventions as the page, and is auto-discovered. The specific template engine is loaded based on the filename suffix.
 
-### Layout frontmatter
+## File Naming
+The file extension should be the layout format, suffixed with the template engine used to render the layout.
+
+* `mypage.html.php` (php engine)
+* `mypage.html.md` (markdown engine)
+
+## Properties
 A layout can also have a frontmatter. The frontmatter becomes available as PHP variables in the layout. The `page` variable is reserved and cannot be used in the frontmatter.
 
-### Layout inheritance
-When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other. Each layout fits into another layout that it specifies. See: [https://jekyllrb.com/tutorials/convert-site-to-jekyll/#how-layouts-work](https://jekyllrb.com/tutorials/convert-site-to-jekyll/#how-layouts-work)
+## Layout inheritance
+When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other. Each layout fits into another layout that it specifies. See: [How layouts work](https://jekyllrb.com/tutorials/convert-site-to-jekyll/#how-layouts-work).
 
 At the same time, the frontmatter of the layouts will be merged. If an inner layout specifies the same variable as an outer layout, the outer layout will receive the value defined in the inner layout. This allows to use the frontmatter to dynamically adjust the behavior of the outer layout.
 
-### Page Objects in Layouts
+## Page Objects in Layouts
 In each layout, you can get the page object using $page. The example below shows how you can change the value of a layout:
 ```
 <? $page->layouts->country = “Geneva” ?>
