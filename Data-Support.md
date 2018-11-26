@@ -53,4 +53,8 @@ It's possible to inject data dynamically in the page frontmatter. To do that use
 * `data://path/to/folder[property]` will inject a specific property.
 
 
-Note: This only works for page frontmatter. It doesn't work when using markdown data files that contain frontmatter.
+Notes: This only works for page frontmatter. It doesn't work when using markdown data files that contain frontmatter.
+
+### Notes
+* Data objects are cached per request to increase performance, this also means that the data in the object can be changed in request scope.
+* If the format is markdown the contents of the file will be available as $data->content.
