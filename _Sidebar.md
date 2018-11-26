@@ -2,7 +2,7 @@
 * Getting started
     * [[Installation]]
     * [[Adding your first page]]
-* [[Basic elements]]
+* [[Basic Elements]]
     * [[Page Object]]
     * [[Layouts]]
     * [[Data Support]]
