@@ -25,6 +25,6 @@ $ git checkout develop
     * joomlatools-pages
         * pages
 
-7. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions>Manage** and you should find **joomlatools** and **pages** in the list.
+7. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
