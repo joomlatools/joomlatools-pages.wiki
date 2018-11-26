@@ -7,7 +7,7 @@ $ joomla site:create mysite
 
 2. Clone or download [Joomlatools Framework](https://github.com/joomlatools/joomlatools-framework) and [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) into your Projects folder.
 
-3. Symlink joomlatools-framework and joomlatools-pages into your site.
+3. Symlink `joomlatools-framework` and `joomlatools-pages` into your site.
 ```
 $ joomla extension:symlink mysite joomlatools-framework
 $ joomla extension:symlink mysite joomlatools-pages
@@ -17,7 +17,7 @@ $ joomla extension:symlink mysite joomlatools-pages
 $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
-5. In your terminal, go to your joomlatools-framework directory and run the following:
+5. In your terminal, go to your `joomlatools-framework` directory and run the following:
 ```
 $ git checkout develop
 ```
