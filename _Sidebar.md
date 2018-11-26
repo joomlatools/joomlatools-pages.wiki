@@ -5,6 +5,7 @@
 * [[Basic Elements]]
     * [[Page]]
         * [[Page Object]]
+        * [[Page Collections]]
     * [[Layouts]]
     * [[Data Support]]
 * [[Importing files]]
