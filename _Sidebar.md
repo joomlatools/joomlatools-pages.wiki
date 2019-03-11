@@ -13,3 +13,4 @@
 * [[Importing files]]
 * [[Modules]]
 * [[HTTP Caching]]
+* [[Template filters]]
