@@ -6,6 +6,8 @@
     * [[Page]]
         * [[Page Object]]
         * [[Page Collections]]
+        * [[Page Decoration]]
+        * [[Page Ordering]]
     * [[Layouts]]
     * [[Data Support]]
 * [[Importing files]]
