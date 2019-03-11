@@ -11,13 +11,13 @@ In the page, place a `<ktml:content>` which will act as the placeholder for outp
 
 <ktml:content> /* This holds the component output */
 
-// Decoration can also go here.
+// More decoration
 ```
 
 ## Frontmatter
 You can specify how deep the decoration takes effect using the `decorate` process modifier. The possible values are:
 * `0`: only decorate the specific page
-* `n`: decorate as deep as n
+* `n`: decorate as deep as *n*
 * `true`: decorate all (default)
 * `false`: do not decorate
 
