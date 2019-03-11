@@ -37,7 +37,7 @@ process:
 
 The highlighter uses the [Atom One Light](https://github.com/highlightjs/highlight.js/blob/master/src/styles/atom-one-light.css) style.
 
-## Combination
+## Multiple Filters
 To use more than one template filter, wrap the set in square brackets:
 ```
 process:
