@@ -4,4 +4,4 @@ To insert your module, all you need to do is use the following code:
 
 `<ktml:module position="[position]">[content]</ktml:module>`
 
-Where [positions] is the name of the position and content the content you wish to insert.
+where `[positions]` is the name of the position and `[content]` is the content you wish to insert.
