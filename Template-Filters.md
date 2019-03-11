@@ -1,13 +1,15 @@
 Joomlatools Pages comes with template filters which allow you do much more with Markdown.
 
 ## Inline partial
-To render an inline partial using a different format than the page format use the partial tag, format `<ktml:partial:[format]>[...]</ktml:partial:[format]>`. Example:
+To render an inline partial that's different than the current page format, use the `<ktml:partial>` tag and specify the format. 
+
+### Example:
 ```
 <ktml:partial format="md">
-Markdown goes here
+    Markdown goes here...
 </ktml:partial> 
 ```
-Partial rendering is enabled by default and doesn't need to be added to the page filters.
+*Note:* Partial rendering is enabled by default and doesn't need to be added to the page filters.
 
 ## Table of contents
 Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use h1 to h6. The min and max headers can be configured using the min and max attributes. `<ktml:toc minx="2" max="4">` will only use the headings 2,3,4.
