@@ -10,3 +10,4 @@
     * [[Data Support]]
 * [[Importing files]]
 * [[Modules]]
+* [[HTTP Caching]]
