@@ -11,7 +11,7 @@ sudo apt-get install php7.1-ldap
 composer require michelf/php-markdown
 ```
 ### Frontmatter
-A page can have a frontmatter. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. A frontmatter begins and ends with triple-dashed lines. 
+A page can have a frontmatter. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. A frontmatter begins and ends with triple-dashed lines (`---`). 
 
 ```
 ---
