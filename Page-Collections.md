@@ -2,7 +2,7 @@ Page collections allow you to render a list of pages while supporting pagination
 
 ## Definition
 A collection is defined in the frontmatter of the page.
-```
+```yaml
 collection: 
    state:
         limit: int 
