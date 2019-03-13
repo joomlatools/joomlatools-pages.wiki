@@ -28,15 +28,15 @@ When a layout specifies another layout, it means the content of the first layout
 At the same time, the frontmatter of the layouts will be merged. If an inner layout specifies the same variable as an outer layout, the outer layout will receive the value defined in the inner layout. This allows to use the frontmatter to dynamically adjust the behavior of the outer layout.
 
 ## Page Objects in Layouts
-In each layout, you can get the page object using $page. The example below shows how you can change the value of a layout:
+In each layout, you can get the page object using page(). The example below shows how you can change a layout property:
 ```
-<? $page->layouts->country = “Geneva” ?>
+<? page()->layout->country = “Geneva” ?>
 ```
 You can also make use of the `page()` and `pages()` functions.
 
 Examples:
 ```
-pages(‘.’ , ‘recursive: true, limit: 1’ )
+pages(‘.’ , ['recursive' => true, 'limit' => 1)
 var_dump(page(‘.’));
 page(‘about’)->title
 ```
