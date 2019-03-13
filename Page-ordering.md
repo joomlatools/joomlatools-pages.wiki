@@ -1,4 +1,4 @@
-By default, Pages sorts your files and folders alphabetically. But if you want to set a custom order for your files and folders, all you need is a `.order.[format]` file. Inside this file, you can specify the order of all the data files of a folder.
+By default, files and folders are sorted alphabetically. But if you want to set a custom order for your files and folders, all you need is a `.order.[format]` file. Inside this file, you can specify the order of all the data files of a folder.
 
 ### Example
 Let's say you have pages `home.html.php`, `about.html.md`, and `contact.html.md`. Without the `.order` file, the pages will be ordered alphabetically as:
