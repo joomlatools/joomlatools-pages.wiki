@@ -12,6 +12,6 @@
     * [[Data]]
 * [[Importing files]]
 * [[Modules]]
-* [[HTTP Caching]]
+* [[Caching]]
 * [[Template filters]]
 * [[Routing]]
