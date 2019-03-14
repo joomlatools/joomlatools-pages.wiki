@@ -28,7 +28,7 @@ When a layout specifies another layout, it means the content of the first layout
 At the same time, the frontmatter of the layouts will be merged. If an inner layout specifies the same variable as an outer layout, the outer layout will receive the value defined in the inner layout. This allows to use the frontmatter to dynamically adjust the behavior of the outer layout.
 
 ## Page Objects in Layouts
-In each layout, you can get the page object using page(). The example below shows how you can change a layout property:
+In each layout, you can get the page object using `page()`. This example shows how you can change a layout property:
 ```
 <? page()->layout->country = “Geneva” ?>
 ```
