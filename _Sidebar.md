@@ -13,5 +13,5 @@
 * [[Importing files]]
 * [[Modules]]
 * [[Caching]]
-* [[Template filters]]
+* [[Page filters]]
 * [[Routing]]
