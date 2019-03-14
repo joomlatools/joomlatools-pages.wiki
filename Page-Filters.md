@@ -1,4 +1,4 @@
-Joomlatools Pages comes with template filters which allow you do much more with Markdown.
+Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself.
 
 ## Inline partial
 To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
