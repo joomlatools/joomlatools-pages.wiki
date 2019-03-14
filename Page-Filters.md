@@ -1,7 +1,7 @@
 Joomlatools Pages comes with template filters which allow you do much more with Markdown.
 
 ## Inline partial
-To render an inline partial that's different than the current page format, use the `<ktml:partial>` tag and specify the format. 
+To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
 
 ### Example:
 ```
