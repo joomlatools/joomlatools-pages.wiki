@@ -12,13 +12,15 @@ To render an inline partial that's different from the current page format, use t
 *Note:* Partial rendering is enabled by default and doesn't need to be added to the page filters.
 
 ## Modules
-Joomlatools Pages includes a powerful tool called a module template filter. This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly.
+This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly.
 
 To insert your module, all you need to do is use the following code:
 
 `<ktml:module position="[position]">[content]</ktml:module>`
 
 where `[positions]` is the name of the position and `[content]` is the content you wish to insert.
+
+You can create your own modules and module positions, or you can instantiate modules by name. 
 
 *Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
 
