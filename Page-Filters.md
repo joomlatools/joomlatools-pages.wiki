@@ -11,6 +11,15 @@ To render an inline partial that's different from the current page format, use t
 ```
 *Note:* Partial rendering is enabled by default and doesn't need to be added to the page filters.
 
+## Modules
+Joomlatools Pages includes a powerful tool called a module template filter. This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly.
+
+To insert your module, all you need to do is use the following code:
+
+`<ktml:module position="[position]">[content]</ktml:module>`
+
+where `[positions]` is the name of the position and `[content]` is the content you wish to insert.
+
 ## Table of contents
 Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use h1 to h6. The min and max headers can be configured using the min and max attributes. `<ktml:toc minx="2" max="4">` will only use the headings 2,3,4.
 
