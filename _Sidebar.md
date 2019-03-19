@@ -15,5 +15,5 @@
     * [[Data]]
 * Advanced
     * [[Caching]]
-    * [[Page Decoration]] 
+    * [[Decoration]] 
     * [[Routing]]
