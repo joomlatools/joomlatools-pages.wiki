@@ -1,4 +1,4 @@
-Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself.
+Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated
 
 ## Inline partial
 To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
@@ -19,6 +19,8 @@ To insert your module, all you need to do is use the following code:
 `<ktml:module position="[position]">[content]</ktml:module>`
 
 where `[positions]` is the name of the position and `[content]` is the content you wish to insert.
+
+*Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
 
 ## Table of contents
 Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use h1 to h6. The min and max headers can be configured using the min and max attributes. `<ktml:toc minx="2" max="4">` will only use the headings 2,3,4.
