@@ -6,6 +6,7 @@
     * [[Page]]
         * Types
             * [[Page Collections]]
+            * [[Form]]
         * Template
             * [[Layout]]
             * [[Partials]]
