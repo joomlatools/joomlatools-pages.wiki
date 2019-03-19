@@ -2,7 +2,7 @@
 * Getting started
     * [[Installation]]
     * [[Adding your first page]]
-* [[Basics]]
+* [[Basic Elements]]
     * [[Page]]
         * Types
             * Single Page
