@@ -12,7 +12,6 @@
         * [[Page Object]]
         * [[Page filters]]
         * [[Page Ordering]]
-        * [[Modules]]
     * [[Data]]
 * Advanced
     * [[Caching]]
