@@ -1,4 +1,3 @@
-## Page
 A page is the fundamental building block of Joomlatools Pages This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
 
 * HTML (.html)
