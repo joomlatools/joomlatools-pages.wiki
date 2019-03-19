@@ -2,7 +2,7 @@
 * Getting started
     * [[Installation]]
     * [[Adding your first page]]
-* [[Basic Elements]]
+* [[Basics]]
     * [[Page]]
         * Types
             * Single Page
@@ -12,7 +12,7 @@
             * [[Layout]]
             * [[Partials]]
         * [[Page Object]]
-        * [[Page filters]]
+        * [[Page Filters]]
         * [[Page Ordering]]
     * [[Data]]
 * Advanced
