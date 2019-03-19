@@ -5,7 +5,7 @@
 * [[Basic Elements]]
     * [[Page]]
         * Types
-            * [[Page Collections]]
+            * [[Page Collection]]
             * [[Form]]
         * Template
             * [[Layout]]
