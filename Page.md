@@ -24,7 +24,8 @@ category: Apples
 
 We'll talk more about this in [Page Objects](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object).
 
-### Collection
-A collection is a list of pages. You are probably familiar with blog pages, which contain a list of blog posts. This is an example of a collection.
-
-Learn more about collections [here.](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
+### Types of Pages
+There are three types of pages:
+* Single Page
+* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
+* Form
