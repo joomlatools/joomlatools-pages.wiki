@@ -6,7 +6,7 @@
     * [[Page]]
         * Types
             * Single Page
-            * [[Page Collection]]
+            * [[Collection]]
             * [[Form]]
         * Template
             * [[Layout]]
