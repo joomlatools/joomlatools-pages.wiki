@@ -1,4 +1,4 @@
-A collection allow you to render a list of pages while supporting pagination, ordering, sorting and recursing through a pages folder structure. If you want to create a blog, a page collection is just what you need.
+A collection is a group of pages. If you want to create a blog, a page collection is just what you need. Collection allows you to render a list of pages while supporting pagination, ordering, sorting and recursing through a pages folder structure. 
 
 ## Definition
 A collection is defined in the frontmatter of the page.
