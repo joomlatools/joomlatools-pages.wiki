@@ -1,4 +1,4 @@
-Page collections allow you to render a list of pages while supporting pagination, ordering, sorting and recursing through a pages folder structure.
+A page collection allow you to render a list of pages while supporting pagination, ordering, sorting and recursing through a pages folder structure. If you want to create a blog, a page collection is just what you need.
 
 ## Definition
 A collection is defined in the frontmatter of the page.
