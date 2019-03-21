@@ -9,6 +9,13 @@ Although HTML and PHP files are supported out of the box, Markdown files require
 sudo apt-get install php7.1-ldap
 composer require michelf/php-markdown
 ```
+
+### Types of Pages
+There are three types of pages:
+* Single Page
+* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
+* Form
+
 ### Frontmatter
 A page can have a frontmatter. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. A frontmatter begins and ends with triple-dashed lines (`---`). 
 
@@ -22,9 +29,3 @@ category: Apples
 ```
 
 We'll talk more about this in [Page Objects](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object).
-
-### Types of Pages
-There are three types of pages:
-* Single Page
-* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
-* Form
