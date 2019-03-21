@@ -7,16 +7,10 @@ The following partials are resolved against the root pages folder:
 * `file.html`
 * `folder/file.html`
 
-### Example:
-`<?= import('/partials/file'); ?>`
-
 The following partials are resolved relative to the folder the partials is imported into.
 
 * `../file.html`
 * `../folder/file.html`
-
-### Example:
-`<?= import('../file'); ?>`
 
 ## Importing a partial from within Joomlatools Pages
 Importing partials into other partials is as simple as:
