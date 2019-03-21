@@ -1,4 +1,4 @@
-### Installing with Composer
+## Installing with Composer
 At the root of your Joomla site, edit `composer.json` and add the following:
 ```
 "minumum-stability": "dev"
@@ -9,7 +9,7 @@ In your terminal, go to your Joomla site folder and run the following command:
 $ composer require joomlatools/pages:v0.7.0 --ignore-platform-reqs
 ```
 
-### Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
 1. In your Joomlatools Box, create your site.
 ```
