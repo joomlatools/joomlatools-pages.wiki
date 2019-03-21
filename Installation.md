@@ -29,8 +29,8 @@ $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
 5. In the root folder of your Joomla installation, create the following folder structure:
-    * joomlatools-pages
-        * pages
+    - joomlatools-pages
+        - pages
 
 6. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
