@@ -1,3 +1,10 @@
+Table of Contents
+* [Definition](#definition)
+* [Ordering](#ordering)
+* [Templates](#templates)
+* [Methods](#methods)
+* [Example](#example)
+
 A collection is a group of pages. If you want to create a blog, a page collection is just what you need. A collection allows you to render a list of pages while supporting pagination, ordering, sorting and recursing through a pages folder structure. 
 
 ## Definition
@@ -37,6 +44,45 @@ The layout allows you to specify the layout that should be used for each of the 
 ### Page
 The page option sets the default global properties for all the pages in the collection. For example, it sets the default layout or visibility state for all pages in the collection.
 
+## Ordering
+By default, files and folders are sorted alphabetically. But if you want to set a custom order for your files and folders, all you need is a `.order.[format]` file. Inside this file, you can specify the order of all the data files of a folder.
+
+### Example
+Let's say you have pages `home.html.php`, `about.html.md`, and `contact.html.md`. Without the `.order` file, the pages will be ordered alphabetically as:
+```
+* about.html.md
+* contact.html.md
+* home.html.php
+``` 
+
+But if we want the home page to go first, we could create a file called `.order.yaml` which contains the following:
+```
+- home.html.php
+- about.html.md
+- contact.html.md
+```
+
+### Notes
+* The file types you can use for the order file are **YAML**, **JSON**, **INI**, **PHP**, and **XML**.
+* The page ordering is also not limited to files. You can order both files and folders.
+
+#### Example:
+```
+- fileA.html.md
+- fileB.html.md
+- folder1
+- folder2
+```
+
+## Templates
+A collection has two core templates:
+
+* `com:pages.pages.newsfeed.rss` to render newsfeeds
+* `com:pages.pages.sitemap.xml` to render a sitemap
+
+To define a template for a specific format, just add it to the page. 
+Example: `/blog/index.rss.php` for a page that returns rss, call it in the url as http://mysite.com/blog.rss
+
 ## Methods
 
 The `pages($path, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
@@ -52,26 +98,6 @@ pages('blog', 'recurse: true')->getFolders()
 ```
 
 The `page($path)` method can be used to access a specific page and will return the page object.
-### Ordering
-Data can be ordered per folder by adding a .order.[format] file to the folder that specifies the specific ordering of all the data files, both files and directories can be ordered. Type can be any data format: YAML, JSON, INI, PHP, and XML.
-
-Example with YAML:
-```
-- file1.md
-- fileB.md
-- folderA
-- folderB
-```
-By default, a page collection is sorted by order, unless specified otherwise in the sort collection state.
-
-### Templates
-A collection has two core templates:
-
-* `com:pages.pages.newsfeed.rss` to render newsfeeds
-* `com:pages.pages.sitemap.xml` to render a sitemap
-
-To define a template for a specific format, just add it to the page. 
-Example: `/blog/index.rss.php` for a page that returns rss, call it in the url as http://mysite.com/blog.rss
 
 ## Example
 The following example will render a list of the titles of the different posts. The files are fetched from the same folder as the page.
