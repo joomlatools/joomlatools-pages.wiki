@@ -12,7 +12,6 @@
         * [[Partials]]
     * [[Page Object]]
     * [[Page Filters]]
-    * [[Page Ordering]]
 * [[Data]]
 * Advanced
     * [[Caching]]
