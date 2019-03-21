@@ -1,4 +1,4 @@
-Table of Contents
+**Table of Contents**
 * [Definition](#definition)
 * [Ordering](#ordering)
 * [Templates](#templates)
