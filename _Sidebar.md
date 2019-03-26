@@ -5,10 +5,10 @@
 * [[Page]]
     * Types
         * Static
-        * [Collection](../Page-Collection)
+        * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
         * [[Form]]
-    * [Object](../Page-Object)
-    * [Filters](../Page-Filters)
+    * [Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
+    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 * Template
     * [[Layout]]
     * [[Partials]]
