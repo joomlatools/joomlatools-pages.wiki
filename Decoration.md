@@ -28,7 +28,7 @@ process:
 ---
 ```
 
-The frontmatter defined in the page will overwrite the Joomla menu item settings. If no frontmatter is defined, the menu settings will be used. 
+The frontmatter defined in the page will overwrite the Joomla menu item settings. If no frontmatter is defined, the settings defined in the menu will be used. 
 
 Example:
 ```
