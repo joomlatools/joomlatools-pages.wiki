@@ -5,10 +5,10 @@
 * [[Page]]
     * Types
         * Static
-        * [[Collection]]
+        * [Collection](../Page-Collection)
         * [[Form]]
-    * [[Page Object]]
-    * [[Page Filters]]
+    * [Object](../Page-Object)
+    * [Filters](../Page-Filters)
 * Template
     * [[Layout]]
     * [[Partials]]
