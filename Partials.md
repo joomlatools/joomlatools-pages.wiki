@@ -2,6 +2,8 @@ Partials are generally small and reusable chunks of code. You can build sections
 
 By default, you can import partials relative to the root pages folder (`joomlatools-pages/pages`). If you want to change this, you can easily configure the root folder in the `page://` locator.
 
+The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
+
 The following partials are resolved against the root pages folder:
 
 * `file.html`
