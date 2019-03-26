@@ -12,7 +12,7 @@ The following partials are resolved relative to the folder the partials is impor
 * `../file.html`
 * `../folder/file.html`
 
-## Importing a partial from within Joomlatools Pages
+## Importing a partial 
 Importing partials into other partials is as simple as:
 
 `<?= import('/partials/file'); ?>`
@@ -34,7 +34,7 @@ To import the partials, use:
 <?= import('partial1'); ?>
 <?= import('partial2'); ?>
 ```
-## Importing from a Joomla Template
+## Importing a partial from a Joomla Template
 
 Joomlatools Pages allows you to import partial from within the active theme.
 
