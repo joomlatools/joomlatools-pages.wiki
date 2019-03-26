@@ -21,7 +21,6 @@ You can specify how deep the decoration takes effect using the `decorate` proces
 * `true`: decorate all (default)
 * `false`: do not decorate
 
-## Notes
 The frontmatter defined in the page will overwrite the Joomla menu item settings. If no frontmatter is defined, the menu settings will be used. 
 
 Example:
