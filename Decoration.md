@@ -43,3 +43,4 @@ title: Title override
 summary: Description override
 ---
 ```
+For all the page properties please see the [[Page Object]] documentation.
