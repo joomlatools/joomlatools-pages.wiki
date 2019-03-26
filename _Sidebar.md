@@ -4,7 +4,7 @@
     * [[Adding your first page]]
 * [[Page]]
     * Types
-        * Single Page
+        * Static
         * [[Collection]]
         * [[Form]]
     * [[Page Object]]
