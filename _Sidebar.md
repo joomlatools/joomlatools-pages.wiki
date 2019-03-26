@@ -7,11 +7,12 @@
         * Single Page
         * [[Collection]]
         * [[Form]]
-    * Template
-        * [[Layout]]
-        * [[Partials]]
     * [[Page Object]]
     * [[Page Filters]]
+* Template
+    * [[Layout]]
+    * [[Partials]]
+   
 * [[Data]]
 * Advanced
     * [[Caching]]
