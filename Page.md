@@ -12,7 +12,7 @@ composer require michelf/php-markdown
 
 ### Types of Pages
 There are three types of pages:
-* Single Page
+* Static
 * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
 * Form
 
