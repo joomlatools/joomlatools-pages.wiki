@@ -10,13 +10,28 @@ sudo apt-get install php7.1-ldap
 composer require michelf/php-markdown
 ```
 
-### Types of Pages
+## Page Types
 There are three types of pages:
 * Static
 * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
 * Form
 
-### Frontmatter
+## File Naming
+The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
+
+### Static page
+A static page will be included as is.
+
+* `mypage.html`
+* `mypage.json`
+
+### Dynamic page
+A dynamic page will be rendered using the specified template engine
+
+* `mypage.html.php` (php engine)
+* `mypage.html.md` (markdown engine)
+
+## Frontmatter
 A page can have a frontmatter. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. A frontmatter begins and ends with triple-dashed lines (`---`). 
 
 ```
