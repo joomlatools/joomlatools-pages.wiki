@@ -13,7 +13,10 @@ The router will always return a fully qualified route as a **HttpUrl** object. I
 ### 1. Defining routes
 Routes are defined in the page frontmatter using the `route` property.
 
-*Example:* `route: the-page-route`
+*Example:* 
+```
+route: the-page-route
+```
 
 *Note:* If the route property is not defined, the default route will be set to the absolute path of the page.
 
