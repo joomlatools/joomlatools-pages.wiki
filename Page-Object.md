@@ -1,5 +1,5 @@
 ## Page Object
-A page object contains the page [properties](#properties) such as the title, content, layout, etc. A page object can be called in two ways: `$page()` and `$page`.
+A page object contains the page [properties](#properties) such as the title, content, layout, etc. A page object can be retrieved: `page()`.
 
 ### 1. The `page()` method.
 This can be used to target any active page. If you don't provide a page path, the method will return the current page.
@@ -8,14 +8,6 @@ Examples:
 ```php
 page()->title;                // This returns the title of the current active page.
 page('another-page')->title;  // This returns the title of another page, not the current active page.
-```
-
-### 2. The `$page` variable. 
-This is used only for static pages.
-
-Example:
-```php
-$page->title;                 // This returns the title of the current active page.
 ```
 
 ## Properties
