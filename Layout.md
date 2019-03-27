@@ -28,7 +28,7 @@ When a layout specifies another layout, it means the content of the first layout
 At the same time, the frontmatter of the layouts will be merged. If an inner layout specifies the same variable as an outer layout, the outer layout will receive the value defined in the inner layout. This allows to use the frontmatter to dynamically adjust the behavior of the outer layout.
 
 ## Page Objects in Layouts
-In each layout, you can get the page object using `page()`. This example shows how you can change a layout property:
+In each layout, you can get the page object and its properties using the `page()` method. This example shows how you can change a layout property:
 ```
 <? page()->layout->country = “Geneva” ?>
 ```
@@ -40,3 +40,5 @@ pages(‘.’ , ['recursive' => true, 'limit' => 1)
 var_dump(page(‘.’));
 page(‘about’)->title
 ```
+
+You can also add the page content to the layout using `$page->content`. The result will be the same as using `<ktml:content>`.
