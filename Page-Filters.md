@@ -11,7 +11,7 @@ Joomlatools Pages comes with template filters which allow you do much more with 
 ## Inline partial
 To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
 
-### Example:
+Example:
 ```html
 <ktml:partial format="md">
     Markdown goes here...
@@ -49,7 +49,7 @@ The content is passed to the following plugin events:
 The result is returned and the `<ktml:plugins></ktml:plugins>` block replaced with the result.
 
 Plugin processing needs to be enabled by adding the `plugins` filter to the `process:filters` list in the page frontmatter.
-```
+```yaml
 process:
   filters: highlight
 ```
@@ -60,7 +60,7 @@ Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml
 Dynamic anchors are added to the header tags automatically using [anchor.js](https://www.bryanbraun.com/anchorjs/).
 
 The table of contents filter needs to be enabled by adding the `toc` filter to the `process:filters` list in the page frontmatter.
-```
+```yaml
 process:
   filters: toc
 ```
@@ -74,7 +74,7 @@ To use the code highlighter either use:
 3. The html way using `<pre><code class="[language]"></code></pre>`. The default language is PHP.
 
 Code highlighting needs to be enabled by adding the `highlight` filter to the `process:filters` list in the page frontmatter.
-```
+```yaml
 process:
   filters: highlight
 ```
@@ -83,7 +83,7 @@ The highlighter uses the [Atom One Light](https://github.com/highlightjs/highlig
 
 ## Multiple Filters
 To use more than one template filter, wrap the set in square brackets:
-```
+```yaml
 process:
   filters: [toc, highlight]
 ```
