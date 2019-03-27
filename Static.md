@@ -11,4 +11,4 @@ $page->title;
 $page->excerpt;
 $page->content;
 ```
-
+See more: [Page Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
