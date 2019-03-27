@@ -4,7 +4,7 @@
     * [[Adding your first page]]
 * [[Page]]
     * Types
-        * Static
+        * [[Static]]
         * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
         * [[Form]]
     * [Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
