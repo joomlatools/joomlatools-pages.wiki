@@ -34,6 +34,7 @@ The table of contents filter needs to be enabled by adding the `toc` filter to t
 process:
   filters: toc
 ```
+Note: The TOC filter will only create links from within the `<article>` tag of a page.
 
 ## Code highlighter
 To use the code highlighter either use:
