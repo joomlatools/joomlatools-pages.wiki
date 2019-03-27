@@ -33,7 +33,7 @@ You can create your own modules and module positions, or you can instantiate mod
 *Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
 
 ## Plugins
-To pass the content to the content plugins for processing wrap it in a `<ktml:plugins>[...]</ktml:plugins>` block. 
+To pass content to the content plugins for processing, wrap it in a `<ktml:plugins>[...]</ktml:plugins>` block. 
 
 Example:
 ```html
@@ -46,7 +46,7 @@ The content is passed to the following plugin events:
 * `onContentPrepare`
 * `onConntentAfterDisplay`
 
-The result is returned and the `<ktml:plugins></ktml:plugins>` block replaced with the result.
+The result is returned and the `<ktml:plugins></ktml:plugins>` block is replaced with the result.
 
 Plugin processing needs to be enabled by adding the `plugins` filter to the `process:filters` list in the page frontmatter.
 ```yaml
