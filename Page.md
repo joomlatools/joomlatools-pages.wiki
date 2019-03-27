@@ -12,9 +12,9 @@ composer require michelf/php-markdown
 
 ## Page Types
 There are three types of pages:
-* Static
-* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections)
-* Form
+* **Static** - This is the most basic type of page. You will deal with these pages the most during development.
+* [**Collection**](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections) - This is a group of pages.
+* **Form**
 
 ## File Naming
 The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
