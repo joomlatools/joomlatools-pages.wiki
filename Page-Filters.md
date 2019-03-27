@@ -1,17 +1,25 @@
-Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated
+Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
+
+**Contents**
+* [Inline partial](#inline-partial)
+* [Modules](#modules)
+* [Plugins](#plugins)
+* [Table of contents](#table-of-contents)
+* [Code highlighter](code-highlighter)
+* [Multiple filters](multiple-filters)
 
 ## Inline partial
 To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
 
 ### Example:
-```
+```html
 <ktml:partial format="md">
     Markdown goes here...
 </ktml:partial> 
 ```
 *Note:* Partial rendering is enabled by default and doesn't need to be added to the page filters.
 
-## Modules
+## Module
 This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly.
 
 To insert your module, all you need to do is use the following code:
@@ -23,6 +31,28 @@ where `[positions]` is the name of the position and `[content]` is the content y
 You can create your own modules and module positions, or you can instantiate modules by name. 
 
 *Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
+
+## Plugins
+To pass the content to the content plugins for processing wrap it in a `<ktml:plugins>[...]</ktml:plugins>` block. 
+
+Example:
+```html
+<ktml:plugins>
+    Content goes here
+</ktml:plugins> 
+```
+The content is passed to the following plugin events:
+* `onContentBeforeDisplay`
+* `onContentPrepare`
+* `onConntentAfterDisplay`
+
+The result is returned and the `<ktml:plugins></ktml:plugins>` block replaced with the result.
+
+Plugin processing needs to be enabled by adding the `plugins` filter to the `process:filters` list in the page frontmatter.
+```
+process:
+  filters: highlight
+```
 
 ## Table of contents
 Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use h1 to h6. The min and max headers can be configured using the min and max attributes. `<ktml:toc minx="2" max="4">` will only use the headings 2,3,4.
