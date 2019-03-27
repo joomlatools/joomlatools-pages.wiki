@@ -1,3 +1,24 @@
+## Page Objects
+A page object contains the page [properties](#properties) such as the title, content, layout, etc. A page object can be called in two ways: `$page()` and `$page`.
+
+### 1. The `page()` method.
+This can be used to target any active page. If you don't provide a page path, the method will return the current page.
+
+Examples: 
+```php
+page()->title;                // This returns the title of the current active page.
+page('another-page')->title;  // This returns the title of another page, not the current active page.
+```
+
+### 2. The `$page` variable. 
+This is used only for static pages.
+
+Example:
+```php
+$page->title;                 // This returns the title of the current active page.
+```
+
+## Properties
 Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`. The page object supports the following properties: 
 
 #### Example:
@@ -19,23 +40,6 @@ access:
     groups: [public, guest]
 redirect: http://www.joomlatools.com
 ```
-
-## File Naming
-The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
-
-### Static page
-A static page will be included as is.
-
-* `mypage.html`
-* `mypage.json`
-
-### Dynamic page
-A dynamic page will be rendered using the specified template engine
-
-* `mypage.html.php` (php engine)
-* `mypage.html.md` (markdown engine)
-
-## Properties
 All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
 
 ### 1. Name
@@ -136,3 +140,5 @@ The content of the page. Calling this property will trigger the rendering of the
 
 ### 2. Excerpt
 The excerpt is the part of the page above the tag. If no tag exists, the excerpt will return empty.
+
+The page object has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. The part above the read more tag is accessible using `$page->excerpt`.
