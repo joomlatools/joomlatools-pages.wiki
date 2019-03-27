@@ -133,4 +133,4 @@ The content of the page. Calling this property will trigger the rendering of the
 ### 2. Excerpt
 The excerpt is the part of the page above the tag. If no tag exists, the excerpt will return empty.
 
-The page object has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. The part above the read more tag is accessible using `$page->excerpt`.
+The page object has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. The part above the read more tag is accessible using `page()->excerpt`.
