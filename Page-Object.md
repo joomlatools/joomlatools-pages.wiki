@@ -1,4 +1,4 @@
-## Page Objects
+## Page Object
 A page object contains the page [properties](#properties) such as the title, content, layout, etc. A page object can be called in two ways: `$page()` and `$page`.
 
 ### 1. The `page()` method.
