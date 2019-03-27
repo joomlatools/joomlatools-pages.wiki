@@ -38,11 +38,18 @@ To import the partials, use:
 ```
 ## Importing a partial from a Joomla Template
 
-Joomlatools Pages allows you to import partial from within the active theme.
+Joomlatools Pages allows you to import partial from within the active Joomla theme. This can be done by using `theme://` which is equivalent to the actual path of your active Joomla template.
 
 #### Example:
 
-`<?= import('theme://includes/folder/file'); ?>`
+```
+<?= import('theme://includes/folder/file'); ?>
+```
+
+is equivalent to:
+```
+<?= import('/root/templates/[active]/includes/folder/file'); ?>
+```
 
 This will include the following file `/root/templates/[active]/includes/folder/file.php` where `[active]` is the active theme in Joomla.
 
