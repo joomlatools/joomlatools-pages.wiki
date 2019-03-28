@@ -1,26 +1,23 @@
-A route resolver follows a similar mechanism to a response transports. A resolver receives the router object which gives it access to the response and request and allow it to resolve the request and modify the request and response accordingly.
+A route resolver follows a similar mechanism to a response transports. A resolver receives the router object which gives it access to the response and request, and allows it to resolve the request and modify the request and response accordingly.
 
 A resolver has two key methods:
 
 1. `resolve(DispatcherRouterInterface $router)` to resolve the request
 2. `generate($path, array $query)` to generate a new route based on a path and optional query info.
 
-The router implements a prioritized queue, then resolvers are called in FIFO order or based on their priority. If the resolver returns `TRUE`, the resolver queue will be halted and the result returned by the router.
+The router implements a prioritized queue, where resolvers are called in FIFO order or based on their priority. If the resolver returns `TRUE`, the resolver queue will be halted and the result returned by the router.
 
 The router will always return a fully qualified route as a **HttpUrl** object. It's up the implementing code to render the route or just cast it to string.
 
 ## Defining routes
 Routes are defined in the page frontmatter using the `route` property.
 
-*Example:* 
-```
-route: the-page-route
-```
+*Example:* `route: the-page-route`
 
 *Note:* If the route property is not defined, the default route will be set to the absolute path of the page.
 
 ## Route Aliases
-Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the canonical url for the page.
+Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the canonical URL for the page.
 ```
 route:
 - page/route
@@ -32,12 +29,11 @@ route:
 ## Dynamic routes
 Wildcards let you capture multiple routes at once. Wildcards are available anywhere in your route pattern and there aren’t any limits to how many you can use.
 
-Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a match type.
+Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a match type. 
 
 *Example:* `/users/[digit:id]`
 
-
-Wildcards can be made optional when they are appended with a `?`.
+Wildcards can be made optional when they are appended with a `?`. 
 
 *Example:* `/users/[digit:id]?`
 
@@ -45,8 +41,8 @@ Wildcards can be made optional when they are appended with a `?`.
 You can use the following limits on your named parameters.
 ```
 - *                    // Match all request URIs
-- [digit]              // Match numeric character
-- [digit:id]           // Match an numeric characters as 'id'
+- [digit]              // Match a numeric character
+- [digit:id]           // Match numeric characters as 'id'
 - [alpha:action]       // Match alphanumeric characters as 'action'
 - [:action]            // Match anything up to the next / or end of the URI as 'action'
 - [create|edit:action] // Match either 'create' or 'edit' as 'action'
@@ -65,18 +61,18 @@ The character before the colon (the 'match type') is a shortcut for one of the f
 '**' => '.++'
 '' => '[^/.]++'
 ```
-Note: You can define your own expressions for each resolver using the `types` resolver config option.
+*Note:* You can define your own expressions for each resolver using the `types` resolver config option.
 
 ## External Redirects
 The router supplies a redirect resolver to handle permanent redirects. Redirects can be configured using the new 'redirects' config option and use the format: `array('/path' => '/target')`.
 
-Path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
+A path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
 
-Example: `array('/oldblog/[digit:year]' => '/newblog/[:year]')`
+*Example:* `array('/oldblog/[digit:year]' => '/newblog/[:year]')`
 
 The target can be a local route, or an external URL.
 
-Example: `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
+*Example:* `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
 
 # Canonical URL
 A canonical URL is always set in the response headers (even if the canonical route is used). This ensures clean self-referential URL's.
