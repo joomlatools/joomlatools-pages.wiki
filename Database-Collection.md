@@ -4,7 +4,7 @@ The database model is almost fully automatic. All the columns are available in t
 
 ## Defining database collections
 A database collection can be defined easily by specifying the table where the collection should be retrieved from. For example:
-```
+```yaml
 collection:
    source: database?table=users
 ```
