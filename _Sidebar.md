@@ -11,7 +11,7 @@
             * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
             * [Webservice](https://github.com/joomlatools/joomlatools-pages/wiki/Webservice-Collection)
             * [Controller](https://github.com/joomlatools/joomlatools-pages/wiki/Controller-Collection)
-        * [[Form]]
+        * [Form]
     * [Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 * Template
