@@ -1,13 +1,12 @@
-## Page Object
-A page object contains the page [properties](#properties) such as the title, content, layout, etc. A page object can be retrieved: `page()`.
+## Retrieving a Page Object
+If you want to get information about a page, you will need the `page()` method. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
-### 1. The `page()` method.
-This can be used to target any active page. If you don't provide a page path, the method will return the current page.
+You can use the `page()` method to target the current page or any active page. If a page path is not provided, the method will return the current page.
 
 Examples: 
 ```php
-page()->title;                // This returns the title of the current active page.
-page('another-page')->title;  // This returns the title of another page, not the current active page.
+page()->title;                // This returns the title of the current page.
+page('another-page')->title;  // This returns the title of another page, not the current page.
 ```
 
 ## Properties
