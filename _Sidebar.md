@@ -6,7 +6,7 @@
     * Types
         * Static
         * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
-            * Dynamic
+            * [Dynamic](https://github.com/joomlatools/joomlatools-pages/wiki/Dynamic-Collection)
             * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
             * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
             * [Webservice](https://github.com/joomlatools/joomlatools-pages/wiki/Webservice-Collection)
