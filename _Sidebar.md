@@ -13,7 +13,7 @@
         * [[Form]]
     * [Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
-* Template
+* Templates
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
