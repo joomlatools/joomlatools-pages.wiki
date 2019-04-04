@@ -1,4 +1,4 @@
-Joomlatools Pages comes with template filters which allow you do much more with Markdown. These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
+Joomlatools Pages comes with template filters which allow you process the content of the page.  These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
 
 **Contents**
 * [Inline partial](#inline-partial)
