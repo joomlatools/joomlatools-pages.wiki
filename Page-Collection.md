@@ -29,7 +29,7 @@ collection:
 
 ### Source
 A collection can be retrieved from various sources:
-1. Pages - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
+1. Pages (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be retrieved from anywhere in the filesystem.
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be retrieved form any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be retrieved form any URL.
