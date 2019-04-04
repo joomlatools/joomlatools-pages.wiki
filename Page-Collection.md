@@ -30,7 +30,7 @@ collection:
 ### Source
 A collection can be created from different source types which could be model or controller identifiers:
 1. [Pages](#) - a collection will be retrieved from within the pages folder.
-2. [File System](#) - a collection will be retrieved from anywhere in the filesystem.
+2. [Filesystem](#) - a collection will be retrieved from anywhere in the filesystem.
 3. [Database](#) - a collection will be retrieved form any database table.
 4. [Web Service](#) - a collection will be retrieved form any URL.
 
