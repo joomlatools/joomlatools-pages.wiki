@@ -4,13 +4,12 @@
     * [[Adding your first page]]
 * [[Page]]
     * Types
-        * Static
+        * Page
         * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
             * Pages
             * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
             * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
             * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
-        * [[Form]]
     * [Object](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Object)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 * Templates
