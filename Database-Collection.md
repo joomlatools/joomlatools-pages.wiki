@@ -1,6 +1,4 @@
-A collection can easily be retrieved from any database table. The implementation offers support for database select queries to allow to define the query before the data is fetched.
-
-The database model is almost fully automatic. All the columns are available in the model state and are automatically filtered on.
+A collection can easily be retrieved from any database table.
 
 ## Defining database collections
 A database collection can be defined easily by specifying the table where the collection should be retrieved from. For example:
