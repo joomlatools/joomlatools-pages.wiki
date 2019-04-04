@@ -6,7 +6,7 @@ A database collection can be defined easily by specifying the table where the co
 collection:
    source: database?table=users
 ```
-Where `database` is a shortcut for `com:pages.model.database`
+*Note:* `database` is a shortcut for `com:pages.model.database`.
 
 The `table` parameter defines the name of the table and also accepts a table identifier.
 
