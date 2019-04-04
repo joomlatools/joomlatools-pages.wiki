@@ -1,14 +1,14 @@
 A collection can easily be retrieved from any URL.
 
 ## Defining web service collections
-A remote collection can be defined easily by specifying the URL where the collection should be retrieved from. For example:
+A web service collection can be defined easily by specifying the URL where the collection should be retrieved from. For example:
 ```yaml
 collection:
    source: webservice?url=http://www.example.com
 ```
 where `webservice` is a shortcut for `com:pages.model.webservice`
 
-The `url` parameter defines the location for the remote collection, and can be templated using the template URI's standard. When a template URI is used, the model state will be used to expand the template URL. For example:
+The `url` parameter defines the location for the web service collection, and can be templated using the template URI's standard. When a template URI is used, the model state will be used to expand the template URL. For example:
 ```yaml
 collection:
    source: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
