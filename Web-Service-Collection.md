@@ -6,7 +6,7 @@ A web service collection can be defined easily by specifying the URL where the c
 collection:
    source: webservice?url=http://www.example.com
 ```
-where `webservice` is a shortcut for `com:pages.model.webservice`
+*Note:* `webservice` is a shortcut for `com:pages.model.webservice`.
 
 The `url` parameter defines the location for the web service collection, and can be templated using the template URI's standard. When a template URI is used, the model state will be used to expand the template URL. For example:
 ```yaml
