@@ -45,26 +45,9 @@ Example: `/blog/index.rss.php` for a page that returns rss, call it in the url a
 
 ## Methods
 
-The `pages($path, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
+The `collection($source, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
 The `$state` method parameters can be a php array, or a use a shorthand syntax of 'option:value, option:value'. 
 Example:
 ```
-pages('blog', 'limit:3, order:shuffle');
-```
-
-Note: it's possible to only retrieve the folders and not the pages by calling `getFolders()` on the returned entity. Example: 
-```
-pages('blog', 'recurse: true')->getFolders()
-```
-
-The `page($path)` method can be used to access a specific page and will return the page object.
-
-## Example
-The following example will render a list of the titles of the different posts. The files are fetched from the same folder as the page.
-```
-<ul>
-<? foreach(pages() as $page): ?>
-    <li><?= $page->title ?></li>
-<? endforeach ?>
-</ul>
+collection('pages', ['path' => 'blog', limit' => 3, 'order' => 'shuffle');
 ```
