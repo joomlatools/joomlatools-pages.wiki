@@ -58,7 +58,6 @@ metadata:
     robots: noindex, nofollow
 process: 
      filters: []
-layout: []
 collection: false
 ---
 ```
@@ -139,11 +138,10 @@ This is used to render a page. By default, the built in default layout is used. 
 
 See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
-## Dynamic properties
-### 1. Content
-The content of the page. Calling this property will trigger the rendering of the page and return the rendered result. If the process of plugins is enabled (default) the content plugin event will also be called.
+### 13. Content
+The content of the page. Calling this property will trigger the rendering of the page and return the rendered result.
 
-### 2. Excerpt
+### 14. Excerpt
 The excerpt is the part of the page above the tag. If no tag exists, the excerpt will return empty.
 
 The page object has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. The part above the read more tag is accessible using `page()->excerpt`.
