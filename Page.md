@@ -63,16 +63,37 @@ collection: false
 ```
 All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
 
-### 1. Name
+### Layout
+This is used to render a page. By default, the built in default layout is used. You can create your own layouts as template overrides and then set them here.
+
+See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
+
+### Name
 The name of the page used for example to generate a menu. The name should be one or two words maximum. By default the name is created from the slug.
 
-### 2. Title
-The title of the page used in html document metadata
+### Title
+The title of the page used in html document metadata. 
 
-### 3. Description
-The description of the page used in the html document metadata
+### Summary
+The summary of the page. If not metadata description is defined the summary will be used for the metadata description.
 
-### 4. Date
+### Slug
+
+### Content
+The content of the page. Calling this property will trigger the rendering of the page and return the rendered result.
+
+### Text
+
+A page has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. 
+
+### Excerpt
+The excerpt is the part of the page above the `<--more -!>` tag. If no tag exists, the excerpt will return empty.
+
+### Image
+
+The image of the page. Can be a absolute internal path or a external url. 
+
+### Date
 The date the page was created. If not set, this defaults to the last modified time of the page file on disk.
 
 A date can be specified in different formats:
@@ -85,13 +106,17 @@ Dates can be in different formats. The `m/d/y` or `d-m-y` formats are disambigua
 
 For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datetime.php#datetime.constants.types)
 
-### 5. Published
+### Author
+
+The author of the page
+
+### Published
 Valid values are `true` or `false`. By default, a page is published unless you explicitly set `published: false`. 
 
-### 6. Category
+### Category
 The category for the page. Value should be a string.
 
-### 8. Access
+### Access
 The access defines which user can access the page. This has two sub-properties:
 
 * Groups: an array of users groups the user need to be part of. Default: `[public, guest]`
@@ -99,21 +124,16 @@ The access defines which user can access the page. This has two sub-properties:
 
 If the user is not part of any of the roles and groups, access is denied.
 
-### 9. Metadata
+### Metadata
 Meta headers allow you to set the standard set of HTML tags for each page as well as OpenGraph, Facebook, and Twitter. Valid value is a named array of headers to set.
 
-### 10. Redirect
+### Redirect
 Redirects to another internal or external page. Accepts an external URL or a internal path.
 
-### 11. Process
+### Process
 
-#### Caching
+#### Cache
 The cache can be disabled per page and the cache time can also be set. The time is specified in seconds.
-
-#### Filtering
-Additional page filters can be specified. Filters are fired after the page has been rendered. Following filters are available:
-
-* markdown
 
 Possible values:
 
@@ -122,6 +142,9 @@ Possible values:
 * `x`: enables caching for the page and sets cache time to x seconds
 
 See also: [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
+
+#### Filters
+Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Page Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 
 #### Decoration
 Specify the decoration level which indicates how deep the decoration takes effect. Possible values:
@@ -132,19 +155,6 @@ Specify the decoration level which indicates how deep the decoration takes effec
 * `false`: do not decorate
 
 See also: [Page Decoration](#)
-
-### 12. Layout
-This is used to render a page. By default, the built in default layout is used. You can create your own layouts as template overrides and then set them here.
-
-See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
-
-### 13. Content
-The content of the page. Calling this property will trigger the rendering of the page and return the rendered result.
-
-### 14. Excerpt
-The excerpt is the part of the page above the tag. If no tag exists, the excerpt will return empty.
-
-The page object has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<--more -!>`, it will return the text below the tag. The part above the read more tag is accessible using `page()->excerpt`.
 
 ## Methods
 
