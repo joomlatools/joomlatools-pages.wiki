@@ -157,6 +157,6 @@ You can use the `page()` method to target the current page or any active page. I
 Examples: 
 ```php
 page()->title;                // This returns the title of the current page.
-page('another-page')->title;  // This returns the title of another page, not the current page.
+page('path/to/page')->title;  // This returns the title of another page, not the current page.
 ```
 
