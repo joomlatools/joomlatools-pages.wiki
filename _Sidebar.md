@@ -6,7 +6,7 @@
     * Types
         * Static
         * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
-            * [Controller](https://github.com/joomlatools/joomlatools-pages/wiki/Controller-Collection)
+            * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
             * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
             * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
             * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Webservice-Collection)
