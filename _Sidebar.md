@@ -16,6 +16,7 @@
 * Template
     * [[Layout]]
     * [[Partials]]
+    * [[Functions]]
    
 * [[Data]]
 * Advanced
