@@ -11,6 +11,7 @@ A collection is a group of pages. If you want to create a blog, a page collectio
 A collection is defined in the frontmatter of the page.
 ```yaml
 collection: 
+   source: string
    state:
         limit: int 
         offset: int
@@ -25,8 +26,15 @@ collection:
     page:
          layout: string
 ```
-### Layout
-The layout allows you to specify the layout that should be used for each of the pages returned. The layout is only used if the page doesn't have it's own layout defined.
+
+### Source
+A collection can be created from different source types which could be model or controller identifiers:
+1. [Pages](#) - a collection will be retrieved from within the pages folder.
+2. [File System](#) - a collection will be retrieved from anywhere in the filesystem.
+3. [Database](#) - a collection will be retrieved form any database table.
+4. [Web Service](#) - a collection will be retrieved form any URL.
+
+If the source is not specified in the frontmatter, the collection source is automatically `pages`.
 
 ### State
 
@@ -43,6 +51,9 @@ The layout allows you to specify the layout that should be used for each of the 
 
 ### Page
 The page option sets the default global properties for all the pages in the collection. For example, it sets the default layout or visibility state for all pages in the collection.
+
+### Layout
+The layout allows you to specify the layout that should be used for each of the pages returned. The layout is only used if the page doesn't have it's own layout defined.
 
 ## Ordering
 By default, files and folders are sorted alphabetically. But if you want to set a custom order for your files and folders, all you need is a `.order.[format]` file. Inside this file, you can specify the order of all the data files of a folder.
