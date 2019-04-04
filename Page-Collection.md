@@ -28,7 +28,7 @@ collection:
 ```
 
 ### Source
-A collection can be created from different source types which could be model or controller identifiers:
+A collection can be retrieved from various sources:
 1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) - a collection will be retrieved from within the pages folder.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be retrieved from anywhere in the filesystem.
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be retrieved form any database table.
