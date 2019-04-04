@@ -49,7 +49,7 @@ The result is returned and the `<ktml:plugins></ktml:plugins>` block is replaced
 Plugin processing needs to be enabled by adding the `plugins` filter to the `process:filters` list in the page frontmatter.
 ```yaml
 process:
-  filters: highlight
+  filters: plugins
 ```
 
 ## Table of contents
