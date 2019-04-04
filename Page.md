@@ -12,7 +12,7 @@ composer require michelf/php-markdown
 
 ## Page Types
 There are three types of pages:
-* **Static** (default) - This is the most commonly used and default page type.
+* **Page** (default) - This is the most commonly used and default type, it's used to create a single page.
 * [**Collection**](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collections) - This type represents a paginatable, sortable and searchable list of of pages.
 
 ## File Naming
