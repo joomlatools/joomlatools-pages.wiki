@@ -20,7 +20,7 @@ The file extension should be the layout format, suffixed with the template engin
 * `mypage.html.md` (markdown engine)
 
 ## Properties
-A layout can also have a frontmatter. The frontmatter becomes available as PHP variables in the layout. The `page` variable is reserved and cannot be used in the frontmatter.
+A layout can also have a frontmatter. The frontmatter becomes available as PHP variables in the layout.
 
 ## Layout inheritance
 When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other. Each layout fits into another layout that it specifies. See: [How layouts work](https://jekyllrb.com/tutorials/convert-site-to-jekyll/#how-layouts-work).
