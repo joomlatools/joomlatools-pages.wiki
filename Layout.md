@@ -32,11 +32,11 @@ In each layout, you can get the page object and its properties using the `page()
 ```
 <? page()->layout->country = “Geneva” ?>
 ```
-You can also make use of the `page()` and `pages()` functions.
+You can also make use of the `page()` and `collection()` functions.
 
 Examples:
 ```
-pages(‘.’ , ['recursive' => true, 'limit' => 1)
+collection('pages , ['path' => '.', 'recursive' => true, 'limit' => 1])
 var_dump(page(‘.’));
 page(‘about’)->title
 ```
