@@ -1,11 +1,9 @@
 ## Definition
 Data is static structured content you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
-## Folder
 By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, and data can also be loaded from any URL making data very flexible and powerful.
 
-## Formats
-Implementation offers support for YAML, JSON, INI, PHP, and XML.
+The supported data types are YAML, JSON, INI, PHP, and XML.
 
 ## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
