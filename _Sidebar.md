@@ -15,6 +15,7 @@
     * [[Functions]]
    
 * [[Data]]
+* [[Configuration]]
 * Advanced
     * [[Caching]]
     * [[Decoration]] 
