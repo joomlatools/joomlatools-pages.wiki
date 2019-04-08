@@ -2,14 +2,15 @@
 Data is static structured content you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
 ## Folder
-By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, data can also be loaded from any URL making data very flexible and powerful.
+By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, and data can also be loaded from any URL making data very flexible and powerful.
 
 ## Formats
 Implementation offers support for YAML, JSON, INI, PHP, and XML.
 
-## Method
+## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
+### Loading data from a path or URL
 Example:
 * `data('company/team')` would load from `/joomlatools-files/data/company/team.json`
 * `data('http://myurl/company/team.json')` would load from this URL
@@ -17,7 +18,22 @@ Example:
 
 A file type is only required when loading from a URL. Otherwise, it's handled transparently. In case the URL doesn't include a file type, it can be specified as the second argument of the data method.
 
-The method returns a `ComPagesDataObject` which can be iterated in the template.
+The `data` method returns a `ComPagesDataObject` which can be iterated in the template.
+
+### Data object from an associative array
+It's possible to create a new data object from an associative array of data. 
+
+Example:
+```
+<? $data = data([
+    'foo' => 'bar',
+    'dog' => 'bark'
+]); ?>
+```
+A none associative array is not supported. This will be interpreted as an array of data locations.
+
+### Casting data from a string
+You can cast a data object to a string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` 
 
 ## Methods
 ### Shuffle
