@@ -10,7 +10,6 @@ Implementation offers support for YAML, JSON, INI, PHP, and XML.
 ## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
-### Loading data from a path or URL
 Example:
 * `data('company/team')` would load from `/joomlatools-files/data/company/team.json`
 * `data('http://myurl/company/team.json')` would load from this URL
@@ -20,7 +19,7 @@ A file type is only required when loading from a URL. Otherwise, it's handled tr
 
 The `data` method returns a `ComPagesDataObject` which can be iterated in the template.
 
-### Data object from an associative array
+### Creating a data object from an associative array
 It's possible to create a new data object from an associative array of data. 
 
 Example:
@@ -30,7 +29,7 @@ Example:
     'dog' => 'bark'
 ]); ?>
 ```
-A none associative array is not supported. This will be interpreted as an array of data locations.
+A non-associative array is not supported. This will be interpreted as an array of data locations.
 
 ### Casting data from a string
 You can cast a data object to a string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` 
