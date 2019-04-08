@@ -9,6 +9,7 @@
        * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
        * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+    * [[OpenGraph]]
 * Templates
     * [[Layout]]
     * [[Partials]]
