@@ -1,7 +1,7 @@
 ## Installing with Composer
 At the root of your Joomla site, edit `composer.json` and add the following:
 ```
-"minumum-stability": "dev"
+"minimum-stability": "dev"
 ```
 
 In your terminal, go to your Joomla site folder and run the following command:
