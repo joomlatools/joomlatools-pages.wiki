@@ -1,6 +1,6 @@
 A collection can now easily be retrieved from any path in the filesystem.
 
-## Defining filesystem collections
+## Frontmatter
 A filesystem collection can be defined easily by specifying the path where the collection should be retrieved from. For example:
 ```yaml
 collection:
@@ -23,5 +23,5 @@ For more info see on using template URI's for filesystem collections please see:
 ### Data path
 If the path starts with `data://` it will be loaded through the data registry. More info about the data registry and loading data files see the #4.
 
-## Custom filesystem collections
+## Custom 
 The ability to create filesystem collections is provided through extending the `ComPagesModelFilesystem` class. See: https://github.com/joomlatools/joomlatools-pages/blob/0ade451702a23f5c6f5753564883cc1c1261ed72/code/site/components/com_pages/model/filesystem.php
