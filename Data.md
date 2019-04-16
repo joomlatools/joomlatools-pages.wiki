@@ -1,4 +1,3 @@
-## Definition
 Data is structured content you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
 By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, and data can also be loaded from any URL making data very flexible and powerful.
