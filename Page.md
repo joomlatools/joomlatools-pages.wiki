@@ -141,7 +141,7 @@ Possible values:
 * `false`: disables caching for the page
 * `x`: enables caching for the page and sets cache time to x seconds
 
-See also: [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
+See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
 
 #### Filters
 Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Page Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
