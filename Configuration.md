@@ -1,6 +1,6 @@
 Joomlatools Pages lets you create a config file where you can define settings for caching, metadata, and more.
 
-## Creating your configuration file
+## Creating a configuration file
 The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
 ```php
 <?php
