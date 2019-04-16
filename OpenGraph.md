@@ -2,10 +2,12 @@ OpenGraph makes it so much easier and more convenient to share your pages on soc
 
 ## Default properties
 
+Default properties are taken from the page information.
+
 * `og:type` defaults to `website`
-* `og:image` defaults to `page image`
-* `og:title` defaults to `page title`
-* `og:description` defaults to `page description`
+* `og:image` defaults to `page >> image`
+* `og:title` defaults to `page >> title`
+* `og:description` defaults to `page >> summary`
 * `og:url` defaults to the page URL
 
 For OpenGraph metadata to be added, to the page both the `og:type` and `og:image` properties need to be defined.
