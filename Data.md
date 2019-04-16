@@ -16,7 +16,7 @@ A file type is only required when loading from a URL. Otherwise, it's handled tr
 
 The `data` method returns a `ComPagesDataObject` which can be iterated in the template.
 
-### Creating a data object from an associative array
+### From an associative array
 It's possible to create a new data object from an associative array of data. 
 
 Example:
@@ -28,7 +28,7 @@ Example:
 ```
 A non-associative array is not supported. This will be interpreted as an array of data locations.
 
-### Casting data from a string
+### Casting to a string
 You can cast a data object to a string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` 
 
 ## Methods
