@@ -77,7 +77,7 @@ Example with YAML:
 - folderA
 - folderB
 ```
-### Frontmatter
+#### Frontmatter
 It's possible to inject data dynamically in the page frontmatter. To do that use the following:
 
 * `data://path/to/folder` will fetch the complete data array and inject it, while
@@ -85,6 +85,6 @@ It's possible to inject data dynamically in the page frontmatter. To do that use
 
 Notes: This only works for page frontmatter. It doesn't work when using markdown data files that contain frontmatter.
 
-### Notes
+#### Notes
 * Data objects are cached per request to increase performance. You can change a data object in request scope, changes you make will be persistent for the request cycle.
 * If the format of the data file is is markdown (.md) the contents of the file will be available as `data('file')->content`.
