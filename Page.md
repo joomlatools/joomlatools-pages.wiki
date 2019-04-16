@@ -158,7 +158,7 @@ Specify the decoration level which indicates how deep the decoration takes effec
 * `true`: decorate all (default)
 * `false`: do not decorate
 
-See also: [Page Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
+See also: [Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
 
 ## Methods
 
