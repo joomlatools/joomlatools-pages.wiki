@@ -1,6 +1,6 @@
 A collection can easily be retrieved from any URL.
 
-## Defining web service collections
+## Frontmatter
 A web service collection can be defined easily by specifying the URL where the collection should be retrieved from. For example:
 ```yaml
 collection:
@@ -23,5 +23,5 @@ The resulting URL would become `http://example.com/foo/bar/one/two?query=test&mo
 
 For more info on using template URI's for web wervice collections, please see: joomlatools/joomlatools-framework#262.
 
-## Custom web service collections
+## Custom 
 The ability to create custom collections is provided through extending the `ComPagesModelWebservice` class. See: https://github.com/joomlatools/joomlatools-pages/blob/44fd7e712ec4360617f08ced57f7dfefc3c0d710/code/site/components/com_pages/model/remote.php
