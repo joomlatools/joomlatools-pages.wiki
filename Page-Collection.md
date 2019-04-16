@@ -7,7 +7,7 @@
 
 A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
 
-## Definition
+## Frontmatter
 A collection is defined in the frontmatter of the page.
 ```yaml
 collection: 
