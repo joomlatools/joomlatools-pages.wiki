@@ -1,5 +1,5 @@
 **Table of Contents**
-* [Definition](#definition)
+* [Frontmatter](#fontmatter)
 * [Ordering](#ordering)
 * [Templates](#templates)
 * [Methods](#methods)
