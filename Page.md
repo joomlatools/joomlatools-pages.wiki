@@ -132,6 +132,8 @@ See also: [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Open
 ### Redirect
 Redirects to another internal or external page. Accepts an external URL or a internal path.
 
+See also: [Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
+
 ### Process
 
 #### Cache
@@ -156,7 +158,7 @@ Specify the decoration level which indicates how deep the decoration takes effec
 * `true`: decorate all (default)
 * `false`: do not decorate
 
-See also: [Page Decoration](#)
+See also: [Page Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
 
 ## Methods
 
