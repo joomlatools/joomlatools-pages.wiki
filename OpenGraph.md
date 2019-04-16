@@ -2,7 +2,7 @@ OpenGraph makes it so much easier and more convenient to share your pages on soc
 
 ## Default properties
 
-Default properties are taken from the page information.
+Default properties are taken from the page frontmatter.
 
 * `og:type` defaults to `website`
 * `og:image` defaults to `page >> image`
