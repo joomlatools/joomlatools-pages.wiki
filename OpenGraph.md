@@ -13,7 +13,7 @@ Default properties are taken from the page frontmatter.
 For OpenGraph metadata to be added, to the page both the `og:type` and `og:image` properties need to be defined.
 
 ## Custom properties
-Properties can be added or custom values for defaults defined by specifying them in the page frontmatter.
+Properties can be added or custom values for defaults defined by specifying them in the page frontmatter `metadata`
 
 Example:
 ```yaml
