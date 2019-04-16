@@ -148,7 +148,7 @@ Possible values:
 See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
 
 #### Filters
-Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Page Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 
 #### Decoration
 Specify the decoration level which indicates how deep the decoration takes effect. Possible values:
