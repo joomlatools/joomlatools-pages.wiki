@@ -1,4 +1,4 @@
-OpenGraph makes it so much easier and more convenient to share your pages on social networks such as Facebook and Twitter. With Joomlatools Pages, opengraph support is provided out of the box. You can also override or define custom tags for [OpenGraph](http://ogp.me/#metadata) and [Twitter Cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) from within your pages.
+OpenGraph makes it so much easier and more convenient to share your pages on social networks such as Facebook and Twitter. With Joomlatools Pages, OpenGraph support is provided out of the box. You can also override or define custom tags for [OpenGraph](http://ogp.me/#metadata) and [Twitter Cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) from within your pages.
 
 ## Default properties
 
@@ -10,7 +10,7 @@ Default properties are taken from the page frontmatter.
 * `og:description` defaults to `page >> summary`
 * `og:url` defaults to the page URL
 
-For OpenGraph metadata to be added, to the page both the `og:type` and `og:image` properties need to be defined.
+To add OpenGraph metadata to a page, you need to define both the `og:type` and `og:image` properties.
 
 ## Custom properties
 Properties can be added or custom values for defaults defined by specifying them in the page frontmatter `metadata`
