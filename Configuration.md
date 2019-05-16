@@ -12,6 +12,49 @@ The first step is to create a file called `config.php` in the root of your pages
 Now that you have created your configuration file, you can go ahead and add the settings you need.
 
 ## Configuration settings
+Example:
+```php
+<?php
+return array(
+    'http_cache'            => true,
+    'http_cache_path'       => __DIR__.'/cache/documents',
+    'http_cache_time'       => 900, // 15 minutes
+    'http_cache_time_proxy' => 86400*7, // 1week
+
+    'page_cache'            => false,
+    'page_cache_time'       => 60*60*24, // 1 day
+    'page_cache_path'       => __DIR__.'/cache/pages',
+
+    'data_cache'            => true,
+    'data_cache_time'       => 60*60*24, // 1 day
+    'data_cache_path'       => __DIR__.'/cache/data',
+
+    'remote_cache'          => false,
+    'remote_cache_time'     => 60*60*24, // 1 day
+    'remote_cache_path'     => __DIR__.'/cache/remote',
+
+    'template_cache'        => true,
+    'template_cache_path'   => __DIR__.'/cache/templates',
+
+    'collections' => [
+        'pages' => [
+            'state' => ['level' => 1, 'visible' => true]
+        ],
+        'repositories' => [
+            'source' => 'webservice?url=https://api.github.com/path/to/repo',
+        ]
+    ],
+
+    'metadata' => [
+        'og:site_name' => 'My Site',
+        'og:image'     => '/images/layout/card.jpg',
+        'twitter:site' => '@mysite',
+        'twitter:card' => 'summary_large_image',
+        'fb:pages'     => '12341245437655'
+     ]
+);
+```
+
 ### Caching
 #### http_cache_time
 This setting to allows you to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
