@@ -74,6 +74,11 @@ The target can be a local route, or an external URL.
 
 *Example:* `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
 
+## Routing to a fragment
+You can route to a fragment or a specific section of a page. Simply add the `#id-name` to the end of your route.
+
+*Example*: `route([page]#my-fragment)` will result to `http://mysite.com/[page]#my-fragment.`
+
 # Canonical URL
 A canonical URL is always set in the response headers (even if the canonical route is used). This ensures clean self-referential URL's.
 
