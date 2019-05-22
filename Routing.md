@@ -82,4 +82,4 @@ See also: [Using Rel Canonical on All Pages for Duplicate Content Protection](ht
 ## Routing to a fragment
 You can route to a fragment or a specific section of a page. Simply add the `#id-name` to the end of your route.
 
-*Example*: `route([page]#my-fragment)` will result to `http://mysite.com/[page]#my-fragment.`
+*Example*: `route([page]#my-fragment)` will result to `http://mysite.com/[page]#my-fragment`.
