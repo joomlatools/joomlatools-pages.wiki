@@ -172,9 +172,11 @@ See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Pag
 Specifies the base direction of text to display. Some languages are read from left to right, while others are read from right to left.
 
 Possible values:
-* `auto` : the default value, supported by all HTML5-capable browsers
+* `auto` : the default value
 * `rtl` : right-to-left
 * `ltr` : left-to-right
+
+Note: The default value `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
 ## Methods
 
