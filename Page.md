@@ -59,6 +59,7 @@ metadata:
 process: 
      filters: []
 collection: false
+direction: rtl
 ---
 ```
 All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
@@ -151,7 +152,9 @@ See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-C
 Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 
 #### Decoration
-Specify the decoration level which indicates how deep the decoration takes effect. Possible values:
+Specify the decoration level which indicates how deep the decoration takes effect. 
+
+Possible values:
 
 * `0`: only decorate the specific page
 * `x`: decorate as deep as x
@@ -159,6 +162,19 @@ Specify the decoration level which indicates how deep the decoration takes effec
 * `false`: do not decorate
 
 See also: [Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
+
+### Collection
+A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
+
+See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
+
+### Direction
+Specifies the base direction of text to display. Some languages are read from left to right, while others are read from right to left.
+
+Possible values:
+* `auto` : the default value, supported by all HTML5-capable browsers
+* `rtl` : right-to-left
+* `ltr` : left-to-right
 
 ## Methods
 
