@@ -176,7 +176,7 @@ Possible values:
 * `rtl` : right-to-left
 * `ltr` : left-to-right
 
-Note: The default value `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
+Note: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
 ## Methods
 
