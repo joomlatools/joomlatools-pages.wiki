@@ -1,7 +1,10 @@
 **Table of Contents**
 * [Frontmatter](#fontmatter)
-* [Ordering](#ordering)
-* [Templates](#templates)
+* [Filtering](*filtering)
+    * [Ordering](#ordering)
+    * [Paginating](#paginating)
+    * [Sorting](#sorting)
+    * [Searching](#searching)
 * [Template Functions](#template-functions)
 
 A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
@@ -34,6 +37,16 @@ Following state properties are available for each collection source, some collec
 * **order**: the ordering of pages
 * **sort**: the sorting of the pages, receives a data column name. To sort by date, use 'date'.
 * **search**: search the collection for a specific value
+
+## Filtering 
+
+### Ordering
+
+### Paginating
+
+### Sorting
+
+### Searching
 
 ## Template Functions
 
