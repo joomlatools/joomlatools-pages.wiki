@@ -68,15 +68,17 @@ See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layout
 The name of the page used for example to generate a menu. The name should be one or two words maximum. By default the name is created from the slug.
 
 ### Title
-The title of the page used in html document metadata. 
+The title of the page used in html document metadata, and for [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) metadata.
 
 ### Summary
-The summary of the page. If not metadata description is defined the summary will be used for the metadata description.
+The summary of the page. If no metadata description is defined the summary will be used for the metadata description.
 
 ### Slug
 
+The slug is used when generating url's for the page. If no slug is defined a slug is created from the page title. 
+
 ### Content
-The content of the page. Calling this property will trigger the rendering of the page and return the rendered result.
+The rendered content of the page. If the page hasn't been rendered yet, the content will be empty.
 
 ### Text
 
@@ -87,7 +89,7 @@ The excerpt is the part of the page above the `<--more -!>` tag. If no tag exist
 
 ### Image
 
-The image of the page. Can be a absolute internal path or a external url. 
+The image for the page. Can be a absolute internal path or a external url. The image is used in the [Opengraph metadata](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph)
 
 ### Date
 The date the page was created. If not set, this defaults to the last modified time of the page file on disk.
@@ -102,6 +104,16 @@ Dates can be in different formats. The `m/d/y` or `d-m-y` formats are disambigua
 
 For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datetime.php#datetime.constants.types)
 
+#### Dynamic date properties
+
+A page also has following dynamic date properties:
+
+- `year`
+- `month``
+- `day`
+
+They give easy access to the year, month and day.
+
 ### Author
 
 The author of the page
@@ -110,7 +122,7 @@ The author of the page
 Valid values are `true` or `false`. By default, a page is published unless you explicitly set `published: false`. 
 
 ### Category
-The category for the page. Value should be a string.
+The category for the page. For collections that category reflects the directory the page is in.
 
 ### Access
 The access defines which user can access the page. This has two sub-properties:
