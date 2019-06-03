@@ -23,7 +23,7 @@ A lot! Joomlatools pages is more then just a static content generator, pages:
 
 - ... will automatically create opengraph and twitter metadata tags and add them to your page, helping you to improve your sites SEO.
 
-- ... cures moduli-tis with a complete new mechanism for template overrides that allows decorate the output any any component on one or more Joomla pages, allowing you to add modules, or other content around the component.
+- ... cures moduli-tis with a complete new mechanism for template overrides that allows to decorate the output any any component on one or more Joomla pages, allowing to add modules, or other content around the components output.
 
 - ... has advanced support for html caching, with out of the box support for CDN's like CloudFlare.
 
