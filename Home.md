@@ -1,6 +1,6 @@
 ## What is Joomlatools Pages?
 
-Joomlatools Pages is a static content generator for **[Joomla](http://www.joomla.org)** inspired by the ideas 
+Joomlatools Pages is a static content generator for [Joomla](http://www.joomla.org) inspired by the ideas 
 and concepts of flat-file CMS systems like [Jekhyll]( https://jekyllrb.com), [Grav](https://getgrav.org/), etc. Pages takes your html content or renders Markdown, Twig, Joomla templates, ... spits out the result and injects it in your site.
 
 ## Why Joomlatools Pages?
