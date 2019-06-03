@@ -1,3 +1,9 @@
+#### Table of contents
+
+- [Routes](#routes)
+- [Redirects](#redirects)
+- [Canonical Url](#canonical-url)
+
 ## Routes
 
 ### Defining routes
