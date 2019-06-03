@@ -17,17 +17,19 @@ A lot! Joomlatools pages is more then just a static content generator, pages:
 
 - ... offers a very simple and powerful way to use structured data files, with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
 
-- ... can retrieve content from local (filesystem, database) and remote sources. You can for example very easily get data out of any (Joomla) database table and or even from a headless CMS, or webservice.
+- ... can retrieve content from local (filesystem, database) and remote sources. Very easily get data out of any (Joomla) database table and or even from a headless CMS, or webservice.
 
-- ... can create modules on the fly and insert them into any module position defined by your template, or you can create new module positions on the fly.
+- ... can create modules on the fly and insert them into any module position defined by your template, and makes it possible to define new module positions on the fly.
 
-- ... will automatically create opengraph and twitter metadata tags and add them to your page, helping you to improve your sites SEO.
+- ... will automatically create Opengraph and Twitter metadata tags and add them to your page, helping to improve SEO.
 
 - ... cures moduli-tis with a complete new mechanism for template overrides that allows to decorate the output any any component on one or more Joomla pages, allowing to add modules, or other content around the components output.
 
 - ... has advanced support for html caching, with out of the box support for CDN's like CloudFlare.
 
-- ... had a completely re-build routing system to create internal links and handle external redirects. 
+- ... has a completely re-build routing system to create internal links and handle external redirects.
+
+And the best of all ... **doesn't need a database** to work, everything happens through the filesystem.
 
 ## Who is Joomlatools Pages for?
 
