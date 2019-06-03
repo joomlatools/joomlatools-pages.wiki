@@ -27,6 +27,8 @@ A collection can be retrieved from various sources:
 
 ### State
 
+Following state properties are available for each collection source, some collection sources define additional state properties you can use to filter the collection.
+
 * **limit**: the pagination limit
 * **offset**: the pagination offset
 * **order**: the ordering of pages
