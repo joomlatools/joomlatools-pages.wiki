@@ -28,17 +28,15 @@ A collection can be retrieved from various sources:
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created form any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created form any URL as long as the URL return structured data.
 
-### State
+## Filtering 
 
 Following state properties are available for each collection source, some collection sources define additional state properties you can use to filter the collection.
 
 * **limit**: the pagination limit
 * **offset**: the pagination offset
-* **order**: the ordering of pages
-* **sort**: the sorting of the pages, receives a data column name. To sort by date, use 'date'.
-* **search**: search the collection for a specific value
-
-## Filtering 
+* **sort**: the sorting of the pages, receives page property to sort on.
+* **order**: the order of pages, asc, desc
+* **search**: search the collection for a items with a specific value
 
 ### Ordering
 
