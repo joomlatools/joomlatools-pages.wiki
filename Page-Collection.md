@@ -34,15 +34,6 @@ A collection can be retrieved from various sources:
 * **sort**: the sorting of the pages, receives a data column name. To sort by date, use 'date'.
 * **search**: search the collection for a specific value
 
-## Templates
-A collection has two core templates:
-
-* `com:pages.collection.newsfeed.rss` to render an RSS feed
-* `com:pages.collection.sitemap.xml` to render a sitemap
-
-To define a template for a specific format, just add it to the page. 
-Example: `/blog/index.rss.php` for a page that returns rss, call it in the url as http://mysite.com/blog.rss
-
 ## Methods
 
 The `collection($source, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
