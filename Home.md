@@ -5,7 +5,9 @@ and concepts of flat-file CMS systems like [Jekhyll]( https://jekyllrb.com), [Gr
 
 ## Why Joomlatools Pages?
 
-For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that allowed us to easily include static content into the site. Using or modules would make the site very hard to manage and comes with many challenges, developing a custom component would be too much overhead. Pages solves this in an elegant and  simple way, and not to mention it's super fast too!
+For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that allowed us to easily include static content into the site. 
+
+Using or modules would make the site very hard to manage and comes with many challenges, developing a custom component would be too much overhead. Pages solves this in an elegant and  simple way, and not to mention it's super fast too!
 
 ## What can Joomlatools Pages do?
 
