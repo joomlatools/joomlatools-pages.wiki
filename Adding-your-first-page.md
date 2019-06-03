@@ -1,5 +1,12 @@
-### Creating the page file
-To create a new page, simply go to your `joomlatools-pages/pages` directory and create a new file. In this example, we'll use the file `newpage.html` but you can name it anything you like. Open the file in a text editor and paste the following snippet:
+### Create the root folder
+
+In the root folder of your Joomla installation, create the following folder structure:
+
+- joomlatools-pages
+   - pages
+
+### Create your first page 
+To create a new page, simply go to your `joomlatools-pages/pages` directory and add a new file. In this example, we'll use the file `newpage.html` but you can name it anything you like. Open the file in a text editor and paste the following snippet:
 ```
 <h3>Hello World!</h3>
 <p>Welcome to my new page.</p>
