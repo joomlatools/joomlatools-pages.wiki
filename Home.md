@@ -11,7 +11,7 @@ Using or modules would make the site very hard to manage and comes with many cha
 
 ## What can Joomlatools Pages do?
 
-A lot! Joomlatools pages is more then just a static content generator, it can do a lot more:
+A lot! Joomlatools pages is more then just a static content generator, pages:
 
 - ... includes a new PHP based template system that with support for hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
 
