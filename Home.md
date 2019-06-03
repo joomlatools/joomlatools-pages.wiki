@@ -37,7 +37,7 @@ Joomlatools Pages is for website developers and designers who create bespoke Joo
 
 We are currently working on:
 
-- v0.10: [Multi-site support](https://github.com/joomlatools/joomlatools-pages/issues/116) 
+- v0.10: [Multi-site support](https://github.com/joomlatools/joomlatools-pages/issues/116) and PR [#117](https://github.com/joomlatools/joomlatools-pages/pull/117)
 - v0.11: [Form support](https://github.com/joomlatools/joomlatools-pages/issues/80) 
 
 More ideas for future versions can be found in [the backlog](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog)
