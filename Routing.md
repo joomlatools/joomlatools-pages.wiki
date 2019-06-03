@@ -1,11 +1,13 @@
-## Defining routes
+## Routes
+
+### Defining routes
 Routes are defined in the page frontmatter using the `route` property.
 
 *Example:* `route: the-page-route`
 
 *Note:* If the route property is not defined, the default route will be set to the absolute path of the page.
 
-## Route Aliases
+### Route Aliases
 Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the canonical URL for the page.
 ```
 route:
@@ -15,7 +17,7 @@ route:
 
 *Note:* If multiple routes are defined and you wish to include the absolute page route, you need to manually add it again. If you define it first, it will be the canonical route.
 
-## Dynamic routes
+### Dynamic routes
 Wildcards let you capture multiple routes at once. Wildcards are available anywhere in your route pattern and there aren’t any limits to how many you can use.
 
 Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a match type. 
@@ -26,7 +28,7 @@ Wildcards can be made optional when they are appended with a `?`.
 
 *Example:* `/users/[digit:id]?`
 
-### Match Types
+#### Match Types
 You can use the following limits on your named parameters.
 ```
 - *                    // Match all request URIs
@@ -52,7 +54,7 @@ The character before the colon (the 'match type') is a shortcut for one of the f
 ```
 *Note:* You can define your own expressions for each resolver using the `types` resolver config option.
 
-## External Redirects
+## Redirects
 The router supplies a redirect resolver to handle permanent redirects. Redirects can be configured using 'redirects' config option and use the format: `array('/path' => '/target')`.
 
 A path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
