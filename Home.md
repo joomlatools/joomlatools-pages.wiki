@@ -17,7 +17,7 @@ A lot! Joomlatools pages is more then just a static content generator, pages:
 
 - ... offers a very simple and powerful way to use structured data files, with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
 
-- ... can retrieve content from local (filesystem, database) and remote sources. You can for example very easily get data out of any Joomla database table and or even from a headless CMS, or webservice.
+- ... can retrieve content from local (filesystem, database) and remote sources. You can for example very easily get data out of any (Joomla) database table and or even from a headless CMS, or webservice.
 
 - ... can create modules on the fly and insert them into any module position defined by your template, or you can create new module positions on the fly.
 
