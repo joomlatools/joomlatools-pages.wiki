@@ -21,7 +21,7 @@ The resulting URL would become `data://foo/bar/one/`.
 For more info see on using template URI's for filesystem collections please see: joomlatools/joomlatools-framework#262
 
 ### Data path
-If the path starts with `data://` it will be loaded through the data registry. More info about the data registry and loading data files see the #4.
+If the path starts with `data://` it will be loaded through the data registry. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
 ## Custom 
 The ability to create filesystem collections is provided through extending the `ComPagesModelFilesystem` class. See: https://github.com/joomlatools/joomlatools-pages/blob/0ade451702a23f5c6f5753564883cc1c1261ed72/code/site/components/com_pages/model/filesystem.php
