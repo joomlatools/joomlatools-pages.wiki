@@ -18,6 +18,7 @@
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
+    * [[Helpers]]
 * [[Data]]
 * [[Configuration]]
 * Advanced
