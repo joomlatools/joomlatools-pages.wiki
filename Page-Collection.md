@@ -3,7 +3,6 @@
 * [Ordering](#ordering)
 * [Templates](#templates)
 * [Template Functions](#template-functions)
-* [Example](#example-2)
 
 A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
 
@@ -36,8 +35,10 @@ A collection can be retrieved from various sources:
 
 ## Template Functions
 
-The `collection($source, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
-The `$state` method parameters can be a php array, or a use a shorthand syntax of 'option:value, option:value'. 
+If you are using the php engine and you want to get information about a page you can use the `collection($source, $state)` function to access the collection and  return an iterator or an iteratable object.
+
+The `$state` method parameters is a php array, with the state to be used to filter the collection.
+
 Example:
 ```
 collection('pages', ['path' => 'blog', limit' => 3, 'order' => 'shuffle');
