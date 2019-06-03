@@ -50,7 +50,7 @@ Following state properties are available for each collection source, some collec
 
 If you are using the php engine and you want to get information about a page you can use the `collection($source, $state)` function to access the collection and  return an iterator or an iteratable object.
 
-The `$state` method parameters is a php array, with the state to be used to filter the collection.
+The `$state` function parameter should be a php array that defines the specific state to be used to filter the collection.
 
 Example:
 ```
