@@ -1,14 +1,3 @@
-A route resolver follows a similar mechanism to a response transports. A resolver receives the router object which gives it access to the response and request, and allows it to resolve the request and modify the request and response accordingly.
-
-A resolver has two key methods:
-
-1. `resolve(DispatcherRouterInterface $router)` to resolve the request
-2. `generate($path, array $query)` to generate a new route based on a path and optional query info.
-
-The router implements a prioritized queue, where resolvers are called in FIFO order or based on their priority. If the resolver returns `TRUE`, the resolver queue will be halted and the result returned by the router.
-
-The router will always return a fully qualified route as a **HttpUrl** object. It's up the implementing code to render the route or just cast it to string.
-
 ## Defining routes
 Routes are defined in the page frontmatter using the `route` property.
 
