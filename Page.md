@@ -1,10 +1,8 @@
 #### Table of contents
 
-- [Page](#page)
+- [File Naming](#file-naming)
 - [Frontmatter](#frontmatter)
 - [Template Functions](#template-functions)
-
-## Page
 
 A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
 
@@ -12,16 +10,16 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 * PHP (.php)
 * Markdown (.md)
 
-### File Naming
+## File Naming
 The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
 
-#### Static page
+### Static page
 A static page will be included as is.
 
 * `mypage.html`
 * `mypage.json`
 
-#### Dynamic page
+### Dynamic page
 A dynamic page will be rendered using the specified template engine
 
 * `mypage.html.php` (php engine)
