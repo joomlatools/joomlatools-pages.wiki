@@ -1,7 +1,7 @@
 #### Table of contents
 
 - [Page](#page)
-- [Page Properties](#page-properties)
+- [Frontmatter](#frontmatter)
 - [Template Functions](#template-functions)
 
 ## Page
@@ -28,7 +28,7 @@ A dynamic page will be rendered using the specified template engine
 * `mypage.html.md` (markdown engine)
 
 
-## Page Properties
+## Frontmatter
 
 At the top of the page you can add a frontmatter block. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. The frontmatter block begins and ends with triple-dashed lines (`---`). 
 
