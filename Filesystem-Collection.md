@@ -1,4 +1,4 @@
-A collection can now easily be retrieved from any path in the filesystem.
+The filesystem collection allows to easily retrieve data from any path in the filesystem. The files should contain structured data. The supported data types are YAML, JSON, INI, PHP, XML and MD (markdown)
 
 ## Frontmatter
 A filesystem collection can be defined easily by specifying the path where the collection should be retrieved from. For example:
