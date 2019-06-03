@@ -10,13 +10,13 @@
        * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[OpenGraph]]
-    * [[RSS]]
-    * [[Sitemap]]
+    * [[Examples]]
+       * [[RSS]]
+       * [[Sitemap]]
 * Templates
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
-   
 * [[Data]]
 * [[Configuration]]
 * Advanced
