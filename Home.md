@@ -7,6 +7,26 @@ and concepts of flat-file CMS systems like [Jekhyll]( https://jekyllrb.com), [Gr
 
 For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that allowed us to easily include static content into the site. Using or modules would make the site very hard to manage and comes with many challenges, developing a custom component would be too much overhead. Pages solves this in an elegant and  simple way, and not to mention it's super fast too!
 
+## What can Joomlatools Pages do?
+
+A lot! Joomlatools pages is more then just a static content generator, it can do a lot more:
+
+- ... includes a new PHP based template system that with support for hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
+
+- ... offers a very simple and powerful way to use structured data files, with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
+
+- ... can retrieve content from local (filesystem, database) and remote sources. You can for example very easily get data out of any Joomla database table and or even from a headless CMS, or webservice.
+
+- ... can create modules on the fly and insert them into any module position defined by your template, or you can create new module positions on the fly.
+
+- ... will automatically create opengraph and twitter metadata tags and add them to your page, helping you to improve your sites SEO.
+
+- ... cures moduli-tis with a complete new mechanism for template overrides that allows decorate the output any any component on one or more Joomla pages, allowing you to add modules, or other content around the component.
+
+- ... has advanced support for html caching, with out of the box support for CDN's like CloudFlare.
+
+- ... had a completely re-build routing system to create internal links and handle external redirects. 
+
 ## Who is Joomlatools Pages for?
 
 Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with html, markdown, etc.
