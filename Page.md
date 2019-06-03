@@ -4,10 +4,6 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 * PHP (.php)
 * Markdown (.md)
 
-Although HTML and PHP files are supported out of the box, Markdown files require an external package in order for it to work. To enable support for Markdown files, run the following commands in the root of your Joomla installation:
-```
-sudo apt-get install php7.1-ldap
-composer require michelf/php-markdown
 ```
 ## File Naming
 The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
