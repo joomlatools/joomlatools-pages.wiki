@@ -34,7 +34,7 @@ A collection can be retrieved from various sources:
 * **sort**: the sorting of the pages, receives a data column name. To sort by date, use 'date'.
 * **search**: search the collection for a specific value
 
-## Template Fucntions
+## Template Functions
 
 The `collection($source, $state)` method can be used to access the collection and will return an iterator or an iteratable object.
 The `$state` method parameters can be a php array, or a use a shorthand syntax of 'option:value, option:value'. 
