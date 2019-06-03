@@ -33,6 +33,15 @@ A lot! Joomlatools pages is more then just a static content generator, pages:
 
 Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with html, markdown, etc.
 
+## Roadmap
+
+We are currently working on:
+
+- v0.10: [Multi-site support](https://github.com/joomlatools/joomlatools-pages/issues/116) 
+- v0.11: [Form support](https://github.com/joomlatools/joomlatools-pages/issues/80) 
+
+More ideas for future versions can be found in [the backlog](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog)
+
 ## Requirements
 
 * Joomla 3.6.5 
