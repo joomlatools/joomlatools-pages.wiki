@@ -148,7 +148,7 @@ See also: [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Open
 ### Redirect
 Redirects to another internal or external page. Accepts an external URL or a internal path.
 
-See also: [Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
+See also: [Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#redirects)
 
 ### Process
 
