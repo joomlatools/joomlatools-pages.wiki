@@ -1,26 +1,34 @@
+#### Table of contents
+
+- [Page](#page)
+- [Page Properties](#page-properties)
+- [Template Methods](#template-methods)
+
+## Page
+
 A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
 
 * HTML (.html)
 * PHP (.php)
 * Markdown (.md)
 
-## File Naming
+### File Naming
 The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
 
-### Static page
+#### Static page
 A static page will be included as is.
 
 * `mypage.html`
 * `mypage.json`
 
-### Dynamic page
+#### Dynamic page
 A dynamic page will be rendered using the specified template engine
 
 * `mypage.html.php` (php engine)
 * `mypage.html.md` (markdown engine)
 
 
-## Properties
+## Page Properties
 
 At the top of the page you can add a frontmatter block. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. The frontmatter block begins and ends with triple-dashed lines (`---`). 
 
@@ -156,7 +164,9 @@ Possible values:
 See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
 
 #### Filters
-Additional page filters can be specified. Filters are fired after the page has been rendered. See also [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+Additional page filters can be specified. Filters are fired after the page has been rendered. 
+
+See also [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 
 #### Decoration
 Specify the decoration level which indicates how deep the decoration takes effect. 
@@ -185,11 +195,11 @@ Possible values:
 
 Note: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
-## Methods
+## Template Methods
 
-If you want to get information about a page, you will need the `page()` method. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
+If you are using the php engine and you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
-You can use the `page()` method to target the current page or any active page. If a page path is not provided, the method will return the current page.
+You can use the `page()` function to target the current page or any active page. If a page path is not provided, the method will return the current page.
 
 Examples: 
 ```php
