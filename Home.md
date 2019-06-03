@@ -13,7 +13,7 @@ Using or modules would make the site very hard to manage and comes with many cha
 
 A lot! Joomlatools pages is more then just a static content generator, pages:
 
-- ... includes a new PHP based template system that with support for hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
+- ... includes a new PHP based template system that with supporting hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
 
 - ... offers a very simple and powerful way to use structured data files, with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
 
