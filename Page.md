@@ -2,7 +2,7 @@
 
 - [Page](#page)
 - [Page Properties](#page-properties)
-- [Template Methods](#template-methods)
+- [Template Functions](#template-functions)
 
 ## Page
 
@@ -195,7 +195,7 @@ Possible values:
 
 Note: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
-## Template Methods
+## Template Functions
 
 If you are using the php engine and you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
@@ -206,4 +206,6 @@ Examples:
 page()->title;                // This returns the title of the current page.
 page('path/to/page')->title;  // This returns the title of another page, not the current page.
 ```
+
+See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
 
