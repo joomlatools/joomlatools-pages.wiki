@@ -27,7 +27,7 @@ A lot! Joomlatools pages is more then just a static content generator, pages:
 
 - ... has advanced support for html caching, with out of the box support for CDN's like CloudFlare.
 
-- ... has a completely re-build routing system to create internal links and handle external redirects.
+- ... has a completely re-build routing system to create internal links and handle internal and external redirects.
 
 And the best of all ... **doesn't need a database** to work, everything happens through the filesystem.
 
