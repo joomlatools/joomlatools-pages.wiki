@@ -1,32 +1,49 @@
-Note: If you are not familiar with HTTP Caching, it's best to read up on [joomlatools/joomlatools-framework#36](joomlatools/joomlatools-framework#36).
+A key consideration in the design of Pages has been to implement different caching techniques on different levels. There are actually 3 types of caching happening in Pages. 
 
-## Browser Caching
-See: [joomlatools/joomlatools-framework#183](https://github.com/joomlatools/joomlatools-framework/pull/183).
+## 1. Object caching
 
-## Server caching
-Implemented a server side caching mechanism through the built-in Joomla caching adapters.
+Pages will transform page frontmatter, structured data files and remote collections into PHP arrays and cache them on the file system and in the opcode cache. Making them blazing fast.
+
+### Page caching
+
+### Data caching
+
+### Remote caching
+
+## 2. Template caching
+
+Pages will parse all templates and cache them as PHP files. This means that they next time they are loaded they don't need to be parsed again. By caching pages as PHP pages also makes use of the build-in PHP opcode cache.  
+
+## 3. Http caching
+
+Pages support http caching using weak Etag based cache validation. Depending on the cache setting pages can be cached on the server, in a proxy (CDN) or in the browser.
 
 ### Cache key
-The server side cache key is based on the URL, user and format, by not using the contents of the page we can return the response from cache for subsequent requests for the same resource. The longer our max-age, the longer the resource will remain valid in our server cache.
+The cache key is based on the URL, user and format, by not using the contents of the page Pages can return the response from cache for subsequent requests for the same resource. The longer the `http_cache_time`, the longer the page will remain valid in our cache.
 
 ### Invalidation
-Using a passive cache cleanup mechanism. Files are stored on disk for a maximum of 1 week. After which, they are garbage collected. This ensure that local cache is cleared for URL's that are not requested, or no longer exists.
+Pages uses passive cache cleanup mechanism. Files are stored on disk for a maximum of 1 week. After which, they are garbage collected. This ensure that local cache is cleared for URL's that are not requested, or no longer exists.
 
-## Configuration
+### Configuration
 Configuration is provided at two levels:
 
-### 1. Global
-The cache can be globally configured by adding a `docman.php` file to the `/joomlatools-pages` root folder with the following config options:
+#### 1. Global
+The cache can be globally configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
 ```
 <?php
   return array(
-     'cache'         => true,
-     'cache_time'    => 7200, //(seconds)
-     'cache_private' => false,
+     'http_cache'             => true,
+     'http_cache_time'        => 60*15, (15min)   //browser cache time
+     'http_cache_time_proxy'  => 86400*7,(1 week) //proxy cache time
 );
 ```
-### 2. Frontmatter
-The cache can be disabled per page and the cache time can also be set. The frontmatter property is:
+
+The `http_cache_time` defines the time a page can be cached by a proxy server (CDN) or by a browser. In case you want to use a longer cache time for the proxy server you can specify this using the `http_cache_time_proxy`. If the `http_cache_time_proxy` < `http_cache_time` it will not be used.
+
+If you set the `http_cache_time` to 0 the page will still be cached but it will be re-validated on each request. Only if the page has changed it will be send back. This is slightly faster, but still requires Pages to re-render the page. 
+
+#### 2. Frontmatter
+The http cache can be disabled per page and the cache time can also be set. The frontmatter property is:
 ```
 process:
      cache: [true, false,  time]
