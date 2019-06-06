@@ -21,6 +21,8 @@ The page cache can be configured by adding a `config.php` file to the `/joomlato
 );
 ```
 
+See also: [[Page]]
+
 ### Data caching
 
 The data cache can be configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
@@ -33,6 +35,8 @@ The data cache can be configured by adding a `config.php` file to the `/joomlato
      'data_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
 );
 ```
+
+See also: [[Data]]
 
 ### Remote caching
 
@@ -47,6 +51,8 @@ The remote cache can be configured by adding a `config.php` file to the `/joomla
 );
 ```
 
+See also: [Page > Collections > Webservice](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
+
 ## 2. Template caching
 
 Pages will parse all templates and cache them as PHP files. This means that they next time they are loaded they don't need to be parsed again. By caching pages as PHP pages also makes use of the build-in PHP opcode cache. 
@@ -58,6 +64,8 @@ Pages will parse all templates and cache them as PHP files. This means that they
      'template_cache_path'  => JPATH_ADMINISTRATOR.'/cache/koowa.templates'
 );
 ``` 
+
+See also: [[Templates]]
 
 ## 3. Http caching
 
