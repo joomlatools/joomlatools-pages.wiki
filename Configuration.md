@@ -16,23 +16,28 @@ Example:
 ```php
 <?php
 return array(
+    //Http Caching
     'http_cache'            => DEBUG ? false : true,
     'http_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
     'http_cache_time'       => 900, // 15 minutes
     'http_cache_time_proxy' => 60*60*24, // 1 day 
 
+    //Page caching
     'page_cache'            => DEBUG ? false : true,
     'page_cache_time'       => 60*60*24, // 1 day
     'page_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
 
+     //Data caching
     'data_cache'            => DEBUG ? false : true,
     'data_cache_time'       => 60*60*24, // 1 day
     'data_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
 
+    //Remote caching
     'remote_cache'          => DEBUG ? false : true,
     'remote_cache_time'     => 60*60*24, // 1 day
     'remote_cache_path'     => JPATH_ROOT.'/joomlatools-pages/cache',
 
+    //Template caching
     'template_cache'        => DEBUG ? false : true,
     'template_cache_path'   => JPATH_ADMINISTRATOR.'/cache/koowa.templates',
 
