@@ -20,7 +20,7 @@ The page cache can be configured by adding a `config.php` file to the `/joomlato
 <?php
   return array(
      'page_cache'       => JDEBUG ? false : true,
-     'page_cache_time'  => 60*60*24, (1day) 
+     'page_cache_time'  => 60*60*24, // 1 day 
      'page_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
 );
 ```
@@ -35,7 +35,7 @@ The data cache can be configured by adding a `config.php` file to the `/joomlato
 <?php
   return array(
      'data_cache'       => JDEBUG ? false : true,
-     'data_cache_time'  => 60*60*24, (1day) 
+     'data_cache_time'  => 60*60*24, // 1 day 
      'data_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
 );
 ```
@@ -50,7 +50,7 @@ The remote cache can be configured by adding a `config.php` file to the `/joomla
 <?php
   return array(
      'remote_cache'       => JDEBUG ? false : true,
-     'remote_cache_time'  => 60*60*24, (1day) 
+     'remote_cache_time'  => 60*60*24, // 1 day 
      'remote_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
 );
 ```
