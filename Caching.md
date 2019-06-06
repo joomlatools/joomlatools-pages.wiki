@@ -10,28 +10,73 @@ Pages will transform page frontmatter, structured data files and remote collecti
 
 ### Page caching
 
+The page cache can be configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
+
+```
+<?php
+  return array(
+     'page_cache'       => JDEBUG ? false : true,
+     'page_cache_time'  => 60*60*24, (1day) 
+     'page_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
+);
+```
+
 ### Data caching
+
+The data cache can be configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
+
+```
+<?php
+  return array(
+     'data_cache'       => JDEBUG ? false : true,
+     'data_cache_time'  => 60*60*24, (1day) 
+     'data_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
+);
+```
 
 ### Remote caching
 
+The remote cache can be configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
+
+```
+<?php
+  return array(
+     'remote_cache'       => JDEBUG ? false : true,
+     'remote_cache_time'  => 60*60*24, (1day) 
+     'remote_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
+);
+```
+
 ## 2. Template caching
 
-Pages will parse all templates and cache them as PHP files. This means that they next time they are loaded they don't need to be parsed again. By caching pages as PHP pages also makes use of the build-in PHP opcode cache.  
+Pages will parse all templates and cache them as PHP files. This means that they next time they are loaded they don't need to be parsed again. By caching pages as PHP pages also makes use of the build-in PHP opcode cache. 
+
+```
+<?php
+  return array(
+     'template_cache'       => JDEBUG ? false : true,
+     'template_cache_path'  => JPATH_ADMINISTRATOR.'/cache/koowa.templates'
+);
+``` 
 
 ## 3. Http caching
 
 Pages support http caching using weak Etag based cache validation. Depending on the cache setting pages can be cached on the server, in a proxy (CDN) or in the browser.
 
 ### Cache key
-The cache key is based on the URL, user and format, by not using the contents of the page Pages can return the response from cache for subsequent requests for the same resource. The longer the `http_cache_time`, the longer the page will remain valid in our cache.
+
+The cache key is based on the URL, user and format, by not using the contents of the page Pages can return the response from cache for subsequent requests for the same resource. The longer the `http_cache_time`, the longer the page will remain valid in the cache.
 
 ### Invalidation
+
 Pages uses passive cache cleanup mechanism. Files are stored on disk for a maximum of 1 week. After which, they are garbage collected. This ensure that local cache is cleared for URL's that are not requested, or no longer exists.
 
 ### Configuration
+
 Configuration is provided at two levels:
 
 #### 1. Global
+
 The cache can be globally configured by adding a `config.php` file to the `/joomlatools-pages` root folder with the following config options:
 ```
 <?php
@@ -45,6 +90,7 @@ The cache can be globally configured by adding a `config.php` file to the `/joom
 If you set the `http_cache_time` to 0 the page will still be cached but it will be re-validated on each request. Only if the page has changed it will be send back. This is slightly faster, but still requires Pages to re-render the page. 
 
 ##### http_cache_time
+
 The `http_cache_time` defines the time a page can be cached by a proxy server (CDN) or by a browser and it allows to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
 
 > The max-age directive states the maximum amount of time in seconds that fetched responses are allowed to be used again (from the time when a request is made). For instance, “max-age=900” indicates that an asset can be reused (remains in the browser cache) for the next 900 seconds.
@@ -74,6 +120,7 @@ Example:
 _Note_: If the `http_cache_time_proxy` < `http_cache_time` it will not be used.
 
 #### 2. Page Frontmatter
+
 The http cache can be disabled per page and the cache time can also be set. The frontmatter property is:
 ```
 process:
