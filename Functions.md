@@ -1,4 +1,4 @@
-Pages comes out of the box with template functions that help you to easily customize your template.
+Pages comes out of the box with template functions that help you to easily customise your template. Of course you can use any PHP function in your templates too. 
 
 ## page()
 
