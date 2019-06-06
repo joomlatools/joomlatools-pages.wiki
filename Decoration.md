@@ -1,4 +1,4 @@
-Page decoration allows you to add modules and other elements around your active component's output. The Joomla rendering cycle is intercepted after the active component has been dispatched. Whatever is returned by the component is then injected in a page to be decorated.
+Page decoration allows you to add modules and other elements around your active component's output. When decoration is enabled the Joomla rendering cycle will be intercepted after the active component has been dispatched. Whatever is returned by the component is then injected in your page to be decorated.
 
 ## Setup
 To decorate an existing menu item or page, create a page with the same name as the menu item alias or the page route.
