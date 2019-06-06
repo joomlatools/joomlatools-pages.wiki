@@ -46,7 +46,7 @@ The `http_cache_time` defines the time a page can be cached by a proxy server (C
 
 If you set the `http_cache_time` to 0 the page will still be cached but it will be re-validated on each request. Only if the page has changed it will be send back. This is slightly faster, but still requires Pages to re-render the page. 
 
-#### 2. Frontmatter
+#### 2. Page Frontmatter
 The http cache can be disabled per page and the cache time can also be set. The frontmatter property is:
 ```
 process:
