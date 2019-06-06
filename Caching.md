@@ -38,13 +38,40 @@ The cache can be globally configured by adding a `config.php` file to the `/joom
   return array(
      'http_cache'             => true,
      'http_cache_time'        => 60*15, (15min)   //browser cache time
-     'http_cache_time_proxy'  => 86400*7,(1 week) //proxy cache time
+     'http_cache_time_proxy'  => 60*60*24,(1 day) //proxy cache time
 );
 ```
 
-The `http_cache_time` defines the time a page can be cached by a proxy server (CDN) or by a browser. In case you want to use a longer cache time for the proxy server you can specify this using the `http_cache_time_proxy`. If the `http_cache_time_proxy` < `http_cache_time` it will not be used.
-
 If you set the `http_cache_time` to 0 the page will still be cached but it will be re-validated on each request. Only if the page has changed it will be send back. This is slightly faster, but still requires Pages to re-render the page. 
+
+##### http_cache_time
+The `http_cache_time` defines the time a page can be cached by a proxy server (CDN) or by a browser and it allows to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
+
+> The max-age directive states the maximum amount of time in seconds that fetched responses are allowed to be used again (from the time when a request is made). For instance, “max-age=900” indicates that an asset can be reused (remains in the browser cache) for the next 900 seconds.
+
+Example:
+```php
+<?php
+    return array(
+        'http_cache_time' => 900 // equivalent to 15 minutes 
+    );
+?>
+````
+#### http_cache_time_proxy
+
+In case you want to use a longer cache time for the proxy server you can specify this using the `http_cache_time_proxy`. This setting to allows you to define the `s-maxage`cache directive which is only used by proxy server. This accepts values in seconds. The default proxy cache time is set to 120 minutes or 2 hours.
+
+> The “s-” stands for shared as in “shared cache”. This directive is explicitly for CDNs among other intermediary caches. This directive overrides the max-age directive and expires header field when present.
+
+Example:
+```php
+<?php
+    return array(
+        'http_cache_time_proxy' => 7200 // equivalent to 120 minutes or 2 hours.
+    );
+?>
+```
+_Note_: If the `http_cache_time_proxy` < `http_cache_time` it will not be used.
 
 #### 2. Page Frontmatter
 The http cache can be disabled per page and the cache time can also be set. The frontmatter property is:
