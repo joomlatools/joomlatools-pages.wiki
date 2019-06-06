@@ -204,7 +204,7 @@ Note: `auto` is supported by all HTML5-capable browsers. With this setting, the 
 
 If you want to information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
-You can use the `page()` function to retrieve the current page. If a page path is not provided, the method will return the current page.
+
 
 Examples: 
 ```php
@@ -212,5 +212,9 @@ page()->title;                // Return the title of the current page.
 page('path/to/page')->title;  // Return the title of another page, not the current page.
 ```
 
+You can use the `page()` function with any arguments to retrieve the active page, from any template or layout.
+
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
+
+
 
