@@ -6,7 +6,7 @@ A key consideration in the design of Pages has been to implement different cachi
 
 1. [Object caching](1-object-caching)
 2. [Template caching](2-template-caching)
-3. [Http caching](3-template-caching)
+3. [Http caching](3-http-caching)
 
 ## 1. Object caching
 
