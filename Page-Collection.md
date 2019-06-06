@@ -80,3 +80,5 @@ collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
 You can use the `collection()` without any arguments to retrieve the active collection defined through the active page frontmatter.
+
+See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
