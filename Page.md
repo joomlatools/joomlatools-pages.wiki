@@ -202,7 +202,7 @@ Note: `auto` is supported by all HTML5-capable browsers. With this setting, the 
 
 ## Template Functions
 
-If you are using the php engine and you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
+If you want to information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
 You can use the `page()` function to retrieve the current page. If a page path is not provided, the method will return the current page.
 
