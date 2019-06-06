@@ -1,9 +1,8 @@
 **Table of Contents**
 * [Frontmatter](#fontmatter)
 * [Filtering](*filtering)
-    * [Ordering](#ordering)
-    * [Paginating](#paginating)
     * [Sorting](#sorting)
+    * [Paginating](#paginating)
     * [Searching](#searching)
 * [Template Functions](#template-functions)
 
@@ -35,16 +34,39 @@ Following state properties are available for each collection source, some collec
 * **limit**: the pagination limit
 * **offset**: the pagination offset
 * **sort**: the sorting of the pages, receives page property to sort on.
-* **order**: the order of pages, asc, desc
+* **order**: the order of pages [asc|desc|shuffle]
 * **search**: search the collection for a items with a specific value
-
-### Ordering
-
-### Paginating
 
 ### Sorting
 
+A collection can be ordered using the `sort` and `order` states.  You can use any [page property](https://github.com/joomlatools/joomlatools-pages/wiki/Page#frontmatter) to sort on including custom properties.
+
+Example:
+```
+collection('pages', ['sort' => 'title' , 'order' => 'desc']);
+```
+
+It's also possible to retrieve the collection in a random order by setting order to `shuffle`.
+
+### Paginating
+
+A collection can be paginated using the `limit' and `offset`states. Offset defines the item to start from and limit the max amount of items to retrieve from the collection. By default limit will be set to `List limit` you configured in the [Joomla global configuration](https://docs.joomla.org/Help39:Site_Global_Configuration).
+
+Example:
+```
+collection('pages', ['offset' => 10 , 'limit' => 10]);
+```
+
+See also: [Templates > Helpers > Pagination](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers#pagination)
+
 ### Searching
+
+A collection can be searched using the 'search' state. The state value needs should be formatted as follows: `[column]:[value]` You can use [any page property](https://github.com/joomlatools/joomlatools-pages/wiki/Page#frontmatter) to search on including custom properties.
+
+Example:
+```
+collection('pages', ['search' => 'published:1']);
+```
 
 ## Template Functions
 
@@ -54,5 +76,5 @@ The `$state` function parameter should be a php array that defines the specific 
 
 Example:
 ```
-collection('pages', ['path' => 'blog', limit' => 3, 'order' => 'shuffle');
+collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
