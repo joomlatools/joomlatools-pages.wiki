@@ -14,7 +14,7 @@
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[OpenGraph]]
    
-* Templates
+* [[Templates]]
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
