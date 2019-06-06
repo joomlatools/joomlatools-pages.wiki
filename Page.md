@@ -1,7 +1,7 @@
 #### Table of contents
 
 - [File Naming](#file-naming)
-- [Frontmatter](#frontmatter)
+- [Properties](#properties)
 - [Template Functions](#template-functions)
 
 A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
@@ -26,13 +26,16 @@ A dynamic page will be rendered using the specified template engine
 * `mypage.html.md` (markdown engine)
 
 
-## Frontmatter
+## Properties
 
 At the top of the page you can add a frontmatter block. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. The frontmatter block begins and ends with triple-dashed lines (`---`). 
 
-Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`. The page object supports the following properties: 
+Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`.
 
-#### Example:
+#### Default properties
+
+The page object supports the following build-in properties: 
+
 ```yaml
 ----
 layout: default
@@ -64,6 +67,10 @@ direction: rtl
 ---
 ```
 All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
+
+#### Customer properties
+
+Custom properties can be defined in the frontmatter and become available in the page. If they page is part of a collection the property can also be used to filter (See: [Page > Collections > Filtering](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection#filtering))
 
 ### Layout
 This is used to render a page. By default, the built in default layout is used. You can create your own layouts as template overrides and then set them here.
