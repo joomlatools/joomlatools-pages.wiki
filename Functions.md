@@ -12,7 +12,7 @@ page()->title;                // Return the title of the current page.
 page('path/to/page')->title;  // Return the title of another page, not the current page.
 ```
 
-See also: [Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
+See also: [[Page]]
 
 ## collection()
 
