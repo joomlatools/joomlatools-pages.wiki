@@ -124,7 +124,7 @@ This setting to allows you to define the cache lifetime. This accepts values in 
 #### remote_cache_path
 This setting defines the path used to store the remote cache. The filename is composed as follows `remote_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
 
-See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
 ### Template Caching
 
