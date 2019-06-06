@@ -61,30 +61,79 @@ return array(
 ```
 
 ### Http Caching
+
+#### http_cache
+This setting allows to enable or disable the http cache. By default the cache is disabled if Joomla debug is enabled. 
+
+#### http_cache_path
+This setting defines the path used to store the http cache. The filename is composed as follows `document_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+
 #### http_cache_time
 This setting to allows you to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
 
 > The max-age directive states the maximum amount of time in seconds that fetched responses are allowed to be used again (from the time when a request is made). For instance, “max-age=900” indicates that an asset can be reused (remains in the browser cache) for the next 900 seconds.
 
-Example:
-```php
-<?php
-    return array(
-        'http_cache_time' => 900 // equivalent to 15 minutes o
-    );
-?>
-````
 #### http_cache_time_proxy
 
 This setting to allows you to define the `s-maxage`cache directive. This accepts values in seconds. The default proxy cache time is set to 120 minutes or 2 hours.
 
 > The “s-” stands for shared as in “shared cache”. This directive is explicitly for CDNs among other intermediary caches. This directive overrides the max-age directive and expires header field when present.
 
-Example:
-```php
-<?php
-    return array(
-        'http_cache_time_proxy' => 7200 // equivalent to 120 minutes or 2 hours.
-    );
-?>
-```
+See also: [Caching > Http]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching)
+
+### Data Caching
+
+The data cache auto-refreshes itself if a data file is modified, or if the cache has expired.
+
+#### data_cache
+This setting allows to enable or disable the data cache. By default the cache is disabled if Joomla debug is enabled. 
+
+#### data_cache_time
+This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+
+#### data_cache_path
+This setting defines the path used to store the data cache. The filename is composed as follows `data_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+
+See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+
+### Page Caching
+
+The page cache auto-refreshes itself if a page is modified, or of the cache has expired.
+
+#### page_cache
+This setting allows to enable or disable the page cache. By default the cache is disabled if Joomla debug is enabled. 
+
+#### page_cache_time
+This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+
+#### page_cache_path
+This setting defines the path used to store the page cache. The filename is composed as follows `page_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`
+
+See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+
+### Remote Caching
+
+The remote cache cannot auto-refresh itself, the cache will only be re-freshed if it has expired.
+
+#### remote_cache
+This setting allows to enable or disable the remote cache. By default the cache is disabled if Joomla debug is enabled. 
+
+#### remote_cache_time
+This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+
+#### remote_cache_path
+This setting defines the path used to store the remote cache. The filename is composed as follows `remote_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+
+See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+
+### Template Caching
+
+The template cache auto-refreshes itself if a template file was modified. It doesn't have a setting to define the cache lifetime.
+
+#### template_cache
+This setting allows to enable or disable the template cache. By default the cache is disabled if Joomla debug is enabled. 
+
+#### template_cache_path
+This setting defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+
+See also: [Caching > Template]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
