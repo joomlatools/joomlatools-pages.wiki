@@ -34,7 +34,16 @@ process:
 ---
 ```
 
-You can also use the frontmatter to overwrite the Joomla menu item settings. Settings defined in the frontmatter will override the Joomla menu item settings.
+## Overrides 
+
+You can also use the frontmatter to overwrite the Joomla menu item settings. Parameters defined in the frontmatter will override the Joomla menu item settings.
+
+Following menu item settings can be overridden:
+
+- Title
+- Description
+- Metadata
+- Direction
 
 Example:
 ```
@@ -43,4 +52,7 @@ title: Title override
 summary: Description override
 ---
 ```
-For all the page properties please see the [[Page Object]] documentation.
+
+Pages offers out of the box support for Opengraph and opengraph metadata will automatically be added to your page if you are decorating it. 
+
+See also: [[Page]] documentation.
