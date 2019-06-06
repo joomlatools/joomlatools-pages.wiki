@@ -12,7 +12,7 @@ The first step is to create a file called `config.php` in the root of your pages
 Now that you have created your configuration file, you can go ahead and add the settings you need.
 
 ## Configuration settings
-Defaults:
+Example:
 ```php
 <?php
 return array(
