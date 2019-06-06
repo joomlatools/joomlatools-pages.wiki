@@ -1,7 +1,7 @@
 #### Table of contents
 
 - [File Naming](#file-naming)
-- [Properties](#properties)
+- [Frontmatter](#frontmatter)
 - [Template Functions](#template-functions)
 
 A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
@@ -26,7 +26,7 @@ A dynamic page will be rendered using the specified template engine
 * `mypage.html.md` (markdown engine)
 
 
-## Properties
+## Frontmatter
 
 At the top of the page you can add a frontmatter block. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. The frontmatter block begins and ends with triple-dashed lines (`---`). 
 
