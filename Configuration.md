@@ -16,25 +16,25 @@ Example:
 ```php
 <?php
 return array(
-    'http_cache'            => true,
-    'http_cache_path'       => __DIR__.'/cache/documents',
+    'http_cache'            => DEBUG ? false : true,
+    'http_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
     'http_cache_time'       => 900, // 15 minutes
-    'http_cache_time_proxy' => 86400*7, // 1week
+    'http_cache_time_proxy' => 60*60*24, // 1 day 
 
-    'page_cache'            => false,
+    'page_cache'            => DEBUG ? false : true,
     'page_cache_time'       => 60*60*24, // 1 day
-    'page_cache_path'       => __DIR__.'/cache/pages',
+    'page_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
 
-    'data_cache'            => true,
+    'data_cache'            => DEBUG ? false : true,
     'data_cache_time'       => 60*60*24, // 1 day
-    'data_cache_path'       => __DIR__.'/cache/data',
+    'data_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
 
-    'remote_cache'          => false,
+    'remote_cache'          => DEBUG ? false : true,
     'remote_cache_time'     => 60*60*24, // 1 day
-    'remote_cache_path'     => __DIR__.'/cache/remote',
+    'remote_cache_path'     => JPATH_ROOT.'/joomlatools-pages/cache',
 
-    'template_cache'        => true,
-    'template_cache_path'   => __DIR__.'/cache/templates',
+    'template_cache'        => DEBUG ? false : true,
+    'template_cache_path'   => JPATH_ADMINISTRATOR.'/cache/koowa.templates',
 
     'collections' => [
         'pages' => [
@@ -55,7 +55,7 @@ return array(
 );
 ```
 
-### Caching
+### Http Caching
 #### http_cache_time
 This setting to allows you to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
 
