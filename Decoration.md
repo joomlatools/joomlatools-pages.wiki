@@ -53,6 +53,6 @@ summary: Description override
 ---
 ```
 
-Pages offers out of the box support for Opengraph and opengraph metadata will automatically be added to your page if you are decorating it. 
+Pages offers out of the box support for [[Opengraph]] and opengraph metadata will automatically be added to your page if you are decorating it. 
 
 See also: [[Page]] documentation.
