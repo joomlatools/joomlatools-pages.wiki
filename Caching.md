@@ -1,4 +1,8 @@
-A key consideration in the design of Pages has been to implement different caching techniques on different levels. There are actually 3 types of caching happening in Pages. 
+Caching for Pages is critical to make it run fast. Without caching enabled Pages might feel slow and sluggish, especially if there is a lot going on to render a single page.
+
+PHP caching is critical. You should run a PHP opcache and usercache in order to get the best performance out of Pages. Pages requires PHP7 and makes full use of the build-in Opcode cache.
+
+A key consideration in the design of Pages has been to implement different caching techniques on different levels. There are 3 types of caching happening in Pages. 
 
 ## 1. Object caching
 
