@@ -70,7 +70,7 @@ collection('pages', ['search' => 'published:1']);
 
 ## Template Functions
 
-If you are using the php engine and you want to get information about a page you can use the `collection($source, $state)` function to access the collection and  return an iterator or an iteratable object.
+If you are using the php engine and you want to get information about a page you can use the `collection($source, $state)` function to access the collection and it will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
 
 The `$state` function parameter should be a php array that defines the specific state to be used to filter the collection.
 
