@@ -208,8 +208,8 @@ You can use the `page()` function to target the current page or any active page.
 
 Examples: 
 ```php
-page()->title;                // This returns the title of the current page.
-page('path/to/page')->title;  // This returns the title of another page, not the current page.
+page()->title;                // Return the title of the current page.
+page('path/to/page')->title;  // Return the title of another page, not the current page.
 ```
 
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
