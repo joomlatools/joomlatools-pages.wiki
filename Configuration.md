@@ -79,7 +79,7 @@ This setting to allows you to define the `s-maxage`cache directive. This accepts
 
 > The “s-” stands for shared as in “shared cache”. This directive is explicitly for CDNs among other intermediary caches. This directive overrides the max-age directive and expires header field when present.
 
-See also: [Caching > Http]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching)
+See also: [Caching > Http](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching)
 
 ### Data Caching
 
@@ -94,7 +94,7 @@ This setting to allows you to define the cache lifetime. This accepts values in 
 #### data_cache_path
 This setting defines the path used to store the data cache. The filename is composed as follows `data_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
 
-See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
 ### Page Caching
 
@@ -109,7 +109,7 @@ This setting to allows you to define the cache lifetime. This accepts values in 
 #### page_cache_path
 This setting defines the path used to store the page cache. The filename is composed as follows `page_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`
 
-See also: [Caching > Object]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
+See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
 ### Remote Caching
 
@@ -136,4 +136,4 @@ This setting allows to enable or disable the template cache. By default the cach
 #### template_cache_path
 This setting defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
 
-See also: [Caching > Template]https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
+See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
