@@ -29,7 +29,7 @@ $ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
 
 ## Installation with Console 
 
-This installation procedure is intended for if you want to contribute to Pages development.
+This installation procedure is intended for if you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PR's. 
 
 1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
