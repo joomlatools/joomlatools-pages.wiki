@@ -205,6 +205,8 @@ See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wi
 
 Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
 
+If the redirect is an internal path it will use a 302 temporary redirect, if the redirect is an external url it will use a 301 permanent redirect.
+
 ````php
 'redirects' => 
    '/path/to/foo' => '/path/to/other/foo'  
