@@ -171,7 +171,7 @@ See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wi
 
 The `collections` setting allows you to define named collections which you can then access anywhere in your code using the `collection([name])`methods. 
 
-````
+````php
 'collections' => [
    'pages' => [
       'state' => ['level' => 1, 'visible' => true]
