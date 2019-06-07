@@ -29,7 +29,7 @@ Page properties are defined in the front matter using YAML. All properties are l
 
 #### Default properties
 
-The page object supports the following build-in properties: 
+The page object supports the following built-in properties: 
 
 ```yaml
 ----
@@ -37,7 +37,7 @@ layout: default
 name: Page
 title: The title of the page
 summary: A super duper summary for this page.
-slug: The slug of the page used in url's
+slug: The slug of the page used in URLs
 content: The content of the page
 text: The text of the page
 excerpt: The excerpt of the page
@@ -63,17 +63,17 @@ direction: rtl
 ```
 All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
 
-#### Customer properties
+#### Custom properties
 
-Custom properties can be defined in the frontmatter and become available in the page. If they page is part of a collection the property can also be used to filter (See: [Page > Collections > Filtering](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection#filtering))
+Custom properties can be defined in the frontmatter and become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Page > Collections > Filtering](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection#filtering))
 
 ### Layout
-This is used to render a page. By default, the built in default layout is used. You can create your own layouts as template overrides and then set them here.
+This is used to render a page. By default, the built-in default layout is used. You can create your own layouts as template overrides then set them here.
 
 See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
 ### Name
-The name of the page used for example to generate a menu. The name should be one or two words maximum. By default the name is created from the slug.
+The name of the page used for example to generate a menu. The name should be one or two words maximum. By default, the name is created from the slug.
 
 ### Title
 The title of the page used in html document metadata, and for [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) metadata.
@@ -83,7 +83,7 @@ The summary of the page. If no metadata description is defined the summary will 
 
 ### Slug
 
-The slug is used when generating url's for the page. If no slug is defined a slug is created from the page title. 
+The slug is used when generating URLs for the page. If no slug is defined a slug is created from the page title. 
 
 ### Content
 The rendered content of the page. If the page hasn't been rendered yet, the content will be empty.
@@ -97,7 +97,7 @@ The excerpt is the part of the page above the `<--more -!>` tag. If no tag exist
 
 ### Image
 
-The image for the page. Can be a absolute internal path or a external url. The image is used in the [Opengraph metadata](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph)
+The image for the page. Can be an absolute internal path or an external URL. The image is used in the [Opengraph metadata](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph)
 
 ### Date
 The date the page was created. If not set, this defaults to the last modified time of the page file on disk.
@@ -114,7 +114,7 @@ For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datet
 
 #### Dynamic date properties
 
-A page also has following dynamic date properties:
+A page also has the following dynamic date properties:
 
 - `year`
 - `month``
@@ -130,12 +130,12 @@ The author of the page
 Valid values are `true` or `false`. By default, a page is published unless you explicitly set `published: false`. 
 
 ### Category
-The category for the page. For collections that category reflects the directory the page is in.
+The category for the page. For collections, the category reflects the directory that the page is in.
 
 ### Access
 The access defines which user can access the page. This has two sub-properties:
 
-* Groups: an array of users groups the user need to be part of. Default: `[public, guest]`
+* Groups: an array of users groups the user needs to be part of. Default: `[public, guest]`
 * Roles: an array of access levels the user needs to be part of. Default: `[public]`
 
 If the user is not part of any of the roles and groups, access is denied.
@@ -146,7 +146,7 @@ Meta headers allow you to set the standard set of HTML tags for each page as wel
 See also: [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
 
 ### Redirect
-Redirects to another internal or external page. Accepts an external URL or a internal path.
+Redirects to another internal or external page. Accepts an external URL or an internal path.
 
 See also: [Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
 
@@ -181,12 +181,12 @@ Possible values:
 See also: [Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
 
 ### Collection
-A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
+A collection is a list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
 
 See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
 
 ### Direction
-Specifies the base direction of text to display. Some languages are read from left to right, while others are read from right to left.
+Specifies the base direction that text should be displayed in. Some languages are read from left to right, while others are read from right to left.
 
 Possible values:
 * `auto` : the default value
@@ -197,7 +197,7 @@ Note: `auto` is supported by all HTML5-capable browsers. With this setting, the 
 
 ## Template Functions
 
-If you want to information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
+If you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
 
 
