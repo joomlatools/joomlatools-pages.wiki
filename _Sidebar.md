@@ -15,14 +15,19 @@
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[OpenGraph]]
    
-* [[Templates]]
+* Templates
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
     * [[Helpers]]
 * [[Data]]
+* URL's and Routing
+    * [[How URLs Work]]
+    * [[Routing]]
+    * [[Redirects]]
+
 * [[Configuration]]
 * Advanced
     * [[Caching]]
     * [[Decoration]] 
-    * [[Routing]]
+   
