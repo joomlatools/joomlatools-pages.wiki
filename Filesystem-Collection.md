@@ -18,7 +18,7 @@ collection:
 ```
 The resulting URL would be `data://foo/bar/one/`.
 
-For more info on using template URI's for filesystem collections please see: joomlatools/joomlatools-framework#262
+For more info on using template URIs for filesystem collections please see: joomlatools/joomlatools-framework#262
 
 ### Data path
 If the path starts with `data://` it will be loaded through the data registry. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
