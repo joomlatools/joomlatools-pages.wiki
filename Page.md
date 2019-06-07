@@ -8,7 +8,7 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 - [Template Functions](#template-functions)
 
 ## File Naming
-The file extension should include the content type and an optional suffix to define the template engine used to render the page.
+The file extension should include the content type and an optional suffix to define the template engine used to process and the page.
 
 - mypage.html _(static html page)_
 - mypage.json _(static json page)_
