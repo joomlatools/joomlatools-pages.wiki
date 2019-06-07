@@ -29,7 +29,7 @@ In the configuration redirects can be configured using `redirects` setting and u
 ````php
 'redirects' => 
    '/path/to/foo' => '/path/to/other/foo'  //internal
-   '/path/to/bar' => 'http://example.com/path/to/bar' //external  
+   '/path/to/bar' => 'https://example.com/path/to/bar' //external  
 ]
 ````
 
@@ -45,11 +45,17 @@ A path and/or target can be dynamic in which case named path arguments will be r
 ]
 ````
 
+````php
+'redirects' => 
+  '/oldblog/[digit:year]' => 'https://example.com/newblog/[:year]' //external
+]
+````
+
 See also: [URL's and Routing > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#configuring-routes)
 
 ## Internal Redirects
 
-An internal redirect is a dummy, easy to remember URL that redirects you to a permanent URL. It informs search engines and browsers that the changes is only temporary and might change in the future.
+An internal redirect is a dummy, easy to remember URL hat it sends a “temporarily gone” signal to the search engines, which in effect tells them “This URL has moved for now, but keep it around and keep crawling it because it will likely be coming back pretty soon.
 
 ### Use cases 
 
