@@ -1,5 +1,6 @@
 Joomlatools Pages gives you a lot of flexibility to customise, lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
 
+#### Table of Contents
 - [Caching Options](#caching-options)
 - [Page Options](#page-options)
 - [Collection Options](#collection-options)
