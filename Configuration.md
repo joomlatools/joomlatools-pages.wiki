@@ -182,7 +182,7 @@ The `collections` setting allows you to define named collections which you can t
 ],
 ````
 
-Named colletions can be accessed anywhere in a template or a page, for example:
+Named collections can be accessed anywhere in a template or a page, for example:
 
 `<? $collection = collection('respositories') ?>` 
 
