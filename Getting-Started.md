@@ -18,4 +18,7 @@ For example:
 * Title: `New Page`
 * Alias: `newpage`
 
-Now save this, and check out your brand new page on the frontend.
+Now save this, and in your browser go to http://example.com/newpage
+
+
+
