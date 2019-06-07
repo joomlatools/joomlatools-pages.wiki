@@ -41,6 +41,7 @@ return array(
     'template_cache'        => DEBUG ? false : true,
     'template_cache_path'   => JPATH_ADMINISTRATOR.'/cache/koowa.templates',
 
+    //Named Collections
     'collections' => [
         'pages' => [
             'state' => ['level' => 1, 'visible' => true]
@@ -49,7 +50,8 @@ return array(
             'source' => 'webservice?url=https://api.github.com/path/to/repo',
         ]
     ],
-
+    
+    //Page metadata
     'metadata' => [
         'og:site_name' => 'My Site',
         'og:image'     => '/images/layout/card.jpg',
