@@ -1,8 +1,14 @@
 Joomlatools Pages can be installed in two ways, using Composer or using our Joomlatools Console.  
 
 #### Table of contents
+- [Requirements](#requirements)
 - [Installing with Composer](#installing-with-composer) (for testing)
 - [Installing with Console ](#installing-with-console)  (for development)
+
+## Requirements
+
+* Joomla 3.6.5 
+* PHP7 or newer
 
 ## Installing with Composer
 
@@ -54,3 +60,14 @@ $ joomla extension:register mysite pages component
 7. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
+
+
+## Installation
+
+Go to the root directory of your Joomla installation in the command line and execute this command:
+
+```
+composer require joomlatools/pages --ignore-platform-reqs
+```
+
+Note: You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
