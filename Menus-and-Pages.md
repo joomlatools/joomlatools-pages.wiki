@@ -10,7 +10,7 @@ When using pages there are two types of scenario's, either you want to use Pages
 
 ### Creating a Page Menu Item
 
-Example, to create a company about page that has the following URL `http://example.com/company/about`, in the menu manager you require following menu item structure: 
+To create a company about page that has the following URL `http://example.com/company/about`, in the menu manager you require following menu item structure: 
 
 ```
 /
