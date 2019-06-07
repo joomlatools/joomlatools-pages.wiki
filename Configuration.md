@@ -142,7 +142,7 @@ The template cache auto-refreshes itself if a template file was modified. It doe
 This setting allows to enable or disable the template cache. By default the cache is disabled if Joomla debug is enabled. 
 
 #### template_cache_path
-This setting defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+This option defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
 
 See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
 
@@ -150,7 +150,7 @@ See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/
 
 ### metadata
 
-The metadata config option allows you to define default page metadata. You can for example use this to set your Opengraph defaults, and if you are using Facebook insert the Facebook pixel for each page.
+The `metadata` setting allows you to define default page metadata. You can for example use this to set your Opengraph defaults, and if you are using Facebook insert the Facebook pixel for each page.
 
 ```
 'metadata' => [
@@ -167,4 +167,19 @@ See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wi
 
 ## Collection Options
 
+### collections
+
+The `collections` setting allows you to define named collections which you can then access anywhere in your code using the `collection([name])`methods.
+
+````
+//Named Collections
+'collections' => [
+   'pages' => [
+      'state' => ['level' => 1, 'visible' => true]
+    ],
+    'repositories' => [
+       'source' => 'webservice?url=https://api.github.com/path/to/repo',
+    ]
+],
+````
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
