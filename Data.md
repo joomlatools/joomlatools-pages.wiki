@@ -2,7 +2,9 @@ Data is structured content you can use in your pages. These might be values like
 
 By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, and data can also be loaded from any URL making data very flexible and powerful.
 
-The supported data types are YAML, JSON, INI, PHP, XML and MD (markdown)
+Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) located in the /data directory. 
+
+This powerful feature allows you to avoid repetition in your pages and templates and to set site specific options without changing config.php.
 
 ## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
