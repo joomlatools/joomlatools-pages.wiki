@@ -2,6 +2,7 @@
 * Basics
     * [[Installation]]
     * [[Getting Started]]
+    * [[Folder Structure]]
 * [[Page]]
    * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
        * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
