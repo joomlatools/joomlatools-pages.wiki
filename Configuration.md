@@ -1,4 +1,4 @@
-Joomlatools Pages lets you create a config file where you can define settings for caching, metadata, and more.
+Joomlatools Pages gives you a lot of flexibility to customise lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
 
 ## Creating a configuration file
 The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
