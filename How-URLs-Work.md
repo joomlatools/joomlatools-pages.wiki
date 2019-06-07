@@ -3,7 +3,7 @@ Joomlatools Pages offers three ways to generate URl's: Pages, Routes and Redirec
 #### Table of Contents
 * [Pages](#pages)
 * [Routes](#routes)
-* [Redirects)(#redirects)
+* [Redirects](#redirects)
 
 ## Pages
 
