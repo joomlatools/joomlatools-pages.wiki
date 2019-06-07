@@ -31,6 +31,8 @@ The slugs used to generate the URL are based on the page file name. To change th
 
 Slugs are primarily used to make URLs more user-friendly, easy to remember and help your users know what to expect before clicking a link. Search engines will rank pages higher if the search word is in the URL.
 
+See also: [Page > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
+
 ## Canonical 
 A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URLs. Pages handles this out-of-the-box for you.
 
