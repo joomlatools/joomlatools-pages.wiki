@@ -1,5 +1,5 @@
 ## Creating the sitemap
-Joomlatools Pages has a built-in template for sitemaps. To create your own page, all you need to do is import the built-in template.
+Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is import the built-in template.
 ```yaml
 ---
 title: Sitemap
