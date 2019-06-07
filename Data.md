@@ -88,4 +88,4 @@ Notes: This only works for page frontmatter. It doesn't work when using markdown
 
 ## Notes
 * Data objects are cached per request to increase performance. You can change a data object in request scope, changes you make will be persistent for the request cycle.
-* If the format of the data file is markdown (.md) the contents of the file will be available as `data('file')->content`.
+* If the format of the data file is Markdown (.md) the contents of the file will be available as `data('file')->content`.
