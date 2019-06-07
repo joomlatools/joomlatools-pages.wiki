@@ -10,10 +10,10 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 ## File Naming
 The file extension should include the content type and an optional suffix to define the template engine used to render the page.
 
-- mypage.html (static html page)
-- mypage.json (static json page)   
-- mypage.html.php (html page, to be processed by the php engine)
-- mypage.html.md  (html page, to be processed by the markdown engine)
+- mypage.html _(static html page)_
+- mypage.json _(static json page)   _
+- mypage.html.php _(html page, to be processed by the php engine)_
+- mypage.html.md  _(html page, to be processed by the markdown engine)_
 
 ### Content Type
 
