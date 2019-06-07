@@ -182,8 +182,12 @@ The `collections` setting allows you to define named collections which you can t
 ],
 ````
 
-For example, to retrieve a list of Github repositories:
+For example, to retrieve the stargazer count for each Github repository you could do
 
-`<? $collection = collection('respositories') ?>` 
+```
+<? foreach(collection('respositories') as $respository): ?>
+<?= $repository->stargazers_count ?>
+<? endforeach ?>
+```
 
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
