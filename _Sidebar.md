@@ -7,6 +7,7 @@
     * [[Folder Structure]]
     * [[Menus and Pages]]
 * [[Page]]
+    * [Ordering](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Ordering)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[OpenGraph]]
 
