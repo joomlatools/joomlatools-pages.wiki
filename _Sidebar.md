@@ -1,7 +1,7 @@
 * [[Home]]
-* Getting started
+* Basics
     * [[Installation]]
-    * [[Adding your first page]]
+    * [[Getting Started]]
 * [[Page]]
    * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
        * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
