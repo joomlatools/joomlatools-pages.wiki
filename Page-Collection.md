@@ -1,4 +1,4 @@
-Collections are simply a group of items. While each Item tends to be unique, Items all share the same data structure. Collections are very powerful and they can retrieved from different sources: pages, filesystem, database, or webservice.
+Collections are simply a group of items. While each Item tends to be unique, Items all share the same data structure. Collections are very powerful and they can be retrieved from different sources: pages, filesystem, database, or webservice.
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
@@ -24,18 +24,18 @@ collection:
 A collection can be retrieved from various sources:
 1. Pages (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be created from one or more data files in the filesystem. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
-3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created form any database table.
-4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created form any URL as long as the URL return structured data.
+3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created from any database table.
+4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created from any URL as long as the URL returns structured data.
 
 ## Filtering 
 
-Following state properties are available for each collection source, some collection sources define additional state properties you can use to filter the collection.
+The following state properties are available for each collection source, some collection sources define additional state properties that you can use to filter the collection.
 
 * **limit**: the pagination limit
 * **offset**: the pagination offset
-* **sort**: the sorting of the pages, receives page property to sort on.
+* **sort**: the sorting of the pages, receives the page property to sort on.
 * **order**: the order of pages [asc|desc|shuffle]
-* **search**: search the collection for a items with a specific value
+* **search**: search the collection for an item(s) with a specific value
 
 ### Sorting
 
@@ -46,11 +46,11 @@ Example:
 collection('pages', ['sort' => 'title' , 'order' => 'desc']);
 ```
 
-It's also possible to retrieve the collection in a random order by setting order to `shuffle`.
+It's also possible to retrieve the collection in random order by setting the order to `shuffle`.
 
 ### Paginating
 
-A collection can be paginated using the `limit' and `offset`states. Offset defines the item to start from and limit the max amount of items to retrieve from the collection. By default limit will be set to `List limit` you configured in the [Joomla global configuration](https://docs.joomla.org/Help39:Site_Global_Configuration).
+A collection can be paginated using the `limit' and `offset` states. Offset defines the item to start from and limit the max amount of items to retrieve from the collection. By default limit will be set to the `List limit` that you have configured in the [Joomla global configuration](https://docs.joomla.org/Help39:Site_Global_Configuration).
 
 Example:
 ```
@@ -79,6 +79,6 @@ Example:
 collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
-You can use the `collection()` without any arguments to retrieve the active collection defined through the active page frontmatter, from any template or layout.
+You can use the `collection()` function without any arguments to retrieve the active collection defined through the active page frontmatter, from any template or layout.
 
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
