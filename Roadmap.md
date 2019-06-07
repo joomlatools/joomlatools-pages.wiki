@@ -1,4 +1,4 @@
-You can follow the development of Joomlatools Pages through Github. Following is a list of releases we have done and an overview of features that are being planned.
+You can follow the development of Joomlatools Pages through Github. The following is a list of releases we have done and an overview of features that are being planned.
 
 #### Planned
 
