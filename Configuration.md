@@ -3,7 +3,7 @@ Joomlatools Pages gives you a lot of flexibility to customise lets you create a 
 - [Caching Options](#caching-options)
 - [Page Options](#page-options)
 - [Collection Options](#collection-options)
-- [Routing Options)(#routing-options)
+- [Routing Options](#routing-options)
 
 ## Creating a configuration file
 The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
