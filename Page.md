@@ -1,14 +1,9 @@
-#### Table of contents
+A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types: HTML (.html), PHP (.php), Markdown (.md)
 
+#### Table of contents
 - [File Naming](#file-naming)
 - [Frontmatter](#frontmatter)
 - [Template Functions](#template-functions)
-
-A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend. A page can be one of the following file types:
-
-* HTML (.html)
-* PHP (.php)
-* Markdown (.md)
 
 ## File Naming
 The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
