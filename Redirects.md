@@ -1,6 +1,49 @@
-Joomlatools Pages supports 2 methods of redirecting routes. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. They both have their pros and cons.
+Joomlatools Pages supports 2 methods of redirecting. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. They both have their pros and cons.
 
-## Internal
+Redirect can be defined either in the page frontmatter or in the configuration. Through the configuration it's possible to create routed redirects that will match multiple url's. 
+
+#### Table of Contents
+* [Defining Redirects](#defining-redirects)
+* [Routing Redirects](#routing-redirects)
+* [Internal Redirects](#internal-redirects)
+* [External Redirects](#external-redirects)
+
+## Defining Redirects
+
+Redirects can be defined in your configuration or in the page frontmatter. 
+
+### Page Frontmatter
+
+To redirect a specific page you can set the `redirect` property to the internal path or the external url to redirect the page too.
+
+```yaml
+----
+redirect: path/to/page
+---
+```
+
+### Configuration
+
+In the configuration redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
+
+````php
+'redirects' => 
+   '/path/to/foo' => '/path/to/other/foo'  //internal
+   '/path/to/bar' => 'http://example.com/path/to/bar' //external  
+]
+````
+
+A path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
+
+*Example:* `array('/oldblog/[digit:year]' => '/newblog/[:year]')`
+
+The target can be a local route, or an external URL.
+
+*Example:* `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
+
+See also: [Configuration > Routing Options](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration#routing-options)
+
+## Internal Redirects
 
 An internal redirect is a dummy, easy to remember URL that redirects you to a permanent URL. It informs search engines and browsers that the changes is only temporary and might change in the future.
 
@@ -11,7 +54,7 @@ A perfect use case would be to create a example.com/promo URL that redirects you
 ### Best Practices
 Internal routes are temporary 302s and should not be used as permanent redirects, to generate a permanent redirect always use a fully qualified URL. 
 
-## External 
+## External Redirects
 
 An external redirect is a permanent redirect from one URL to another. It sends the page visitors and search engines to a different URL than the one they originally typed into their browser or selected from a search engine results page. 
 
@@ -25,18 +68,8 @@ These redirects also link various URLs under one umbrella so search engines rank
 ### Best Practices
 Browsers cache 301 redirects aggressively, so use these accordingly. Ideally 301 redirects should be handled via rules in an .htaccess file or nginx conf rule. Server level redirects are faster because the requests don’t have to run Pages to find where to send the request to.
 
-### Configuring
 
 
 
 
 
-Redirects can be configured using 'redirects' config option and use the format: `array('/path' => '/target')`.
-
-A path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
-
-*Example:* `array('/oldblog/[digit:year]' => '/newblog/[:year]')`
-
-The target can be a local route, or an external URL.
-
-*Example:* `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
