@@ -1,19 +1,22 @@
 #### Table of contents
-
-- [Routes](#routes)
-- [Canonical Url](#canonical-url)
-
-## Routes
+- [Defining Routes](#defining-routes)
+- [Aliasing Routes](#aliasing-routes)
+- [Configuring Routes][#configuring-routes)
 
 ### Defining routes
 Routes are defined in the page frontmatter using the `route` property.
 
-*Example:* `route: the-page-route`
+```yaml
+----
+route:  the-page-route
+---
+```
 
 *Note:* If the route property is not defined, the default route will be set to the absolute path of the page.
 
-### Route Aliases
-Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the canonical URL for the page.
+### Aliasing routes
+Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the [canonical URL](https://github.com/joomlatools/joomlatools-pages/wiki/How-URLs-Work#canonical-url) for the page.
+
 ```
 route:
 - page/route
@@ -22,7 +25,7 @@ route:
 
 *Note:* If multiple routes are defined and you wish to include the absolute page route, you need to manually add it again. If you define it first, it will be the canonical route.
 
-### Dynamic routes
+### Configuring routes
 Wildcards let you capture multiple routes at once. Wildcards are available anywhere in your route pattern and there aren’t any limits to how many you can use.
 
 Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a match type. 
