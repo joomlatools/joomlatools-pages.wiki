@@ -1,7 +1,7 @@
 ## What is Joomlatools Pages?
 
 Joomlatools Pages is a static content generator for [Joomla](http://www.joomla.org) inspired by the ideas 
-and concepts of flat-file CMS systems like [Jekhyll]( https://jekyllrb.com), [Grav](https://getgrav.org/), etc. 
+and concepts of flat-file CMS systems like [Jekyll]( https://jekyllrb.com), [Grav](https://getgrav.org/), etc. 
 
 Pages takes your HTML or Markdown based content, and it churns through layouts to create a static page and inject that back in your site.  Throughout that process you can tweak how you want the site URLs to look, what data gets displayed in the layout, and more.
 
@@ -48,7 +48,7 @@ Go to the root directory of your Joomla installation in command line and execute
 composer require joomlatools/pages --ignore-platform-reqs
 ```
 
-Note: You need to use the --ignore-platform-reqs flag if not the installation will fail due to a mismatch in the platform constraint. Joomla's requires PHP 5.3.10 as minimum while Joomlatools Pages is set to minimum PHP7
+Note: You need to use the --ignore-platform-reqs flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as minimum while Joomlatools Pages is set to minimum PHP7
 
 ## Contributing
 
