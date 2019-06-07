@@ -32,7 +32,7 @@ Wildcards need to be placed between `[...]` and can contain a named parameter pr
 
 *Example:* `/users/[digit:id]`
 
-Wildcards can be made optional when they are appended with a `?`. 
+Wildcards can be made optional by appending them with a `?`. 
 
 *Example:* `/users/[digit:id]?`
 
