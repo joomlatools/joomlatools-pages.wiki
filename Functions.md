@@ -1,4 +1,4 @@
-Pages comes out of the box with template functions that help you to easily customise your template. Functions are only supported for `php` templates. Of course you can use any PHP function in your templates too. 
+Joomlatools Pages comes out-of-the-box with template functions that help you to easily customise your template. Functions are only supported for `php` templates. Of course, you can, however, use any PHP function in your templates. 
 
 ## page()
 
@@ -28,7 +28,7 @@ collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
 ## attributes()
-The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute can be empty and you don't want to render its name. For example:
+The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute could be empty and you don't want to render its name. For example:
 ```html
 <a <?= attribute('class', $classes);?> <!-- if $classes is empty, it will not generate anything.-->
 ```
