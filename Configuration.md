@@ -169,7 +169,7 @@ See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wi
 
 ### collections
 
-The `collections` setting allows you to define named collections which you can then access anywhere in your code using the `collection([name])`methods. Instead of needing to redefine the collection each time in your code you can just call it by the alias name. 
+The `collections` setting allows you to define named collections which you can then access anywhere in your code using the `collection([name])`methods. 
 
 ````
 'collections' => [
