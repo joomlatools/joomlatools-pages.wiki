@@ -182,10 +182,8 @@ The `collections` setting allows you to define named collections which you can t
 ],
 ````
 
-You can now access the Github webservice collection as 
+Named colletions can be accessed anywhere in a template or a page, for example:
 
 `<? $collection = collection('respositories') ?>` 
-
-anywhere in your templates or pages. 
 
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
