@@ -10,7 +10,7 @@ visible: false
 ```
 
 ## Adding pages to the sitemap
-By default, all pages will be added to the sitemap. To exclude a certain page from the sitemap, simply add the `robots: noindex` to the page's frontmatter.
+By default, all pages will be added to the sitemap. To exclude a certain page from the sitemap, simply add `robots: noindex` to the page's frontmatter.
 ```yaml
 ---
 title: My Page
