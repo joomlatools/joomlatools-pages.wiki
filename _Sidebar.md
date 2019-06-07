@@ -1,4 +1,6 @@
 * [[Home]]
+   * [[Community]]
+   * [[Roadmap]]
 * Basics
     * [[Installation]]
     * [[Getting Started]]
