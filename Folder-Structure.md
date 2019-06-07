@@ -20,17 +20,23 @@ The cache folder is used to store temporary cached files that are automatically 
 
 This folder should not be used to store any user data, as it is routinely flushed of all data.
 
+See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching)
+
 ### /data
 
 The data folder is where you can store additional data for Pages to use when generating your pages. These files must be YAML, JSON, INI, PHP, XML or MD (markdown) (using either the .yml, .yaml, .json, .ini, .php, .xml, md, or extension), and they will be accessible via site.data.
 
 The data folder is used to store structured data. Pages offers support for different types of files YAML, JSON, INI, PHP, XML and MD (markdown). 
 
+See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
+
 ### /layouts
 
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things on every page.
 
 Layouts live in the /layouts directory. The convention is to have a base template called default.html.php and have other layouts inherit from this as needed.
+
+See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layout)
 
 ### /pages
 This is the heart of Pages. The pages folder is where you create and edit your content. Pages are the most basic building block for content, they have the ability to create URLs based on how they are arranged in your folder tree. 
@@ -43,4 +49,6 @@ The simplest way of adding a page is to add an HTML file in the root directory w
 └── index.html        # => http://example.com/
 ````
 
-If you have a lot of pages, you can organize them into subfolders, a subfolder will become a subpath in your site. 
+If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site. 
+
+See also: [Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
