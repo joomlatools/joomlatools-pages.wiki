@@ -67,7 +67,7 @@ Note: The TOC filter will only create links from within the `<article>` tag of a
 ## Code highlighter
 To use the code highlighter either use:
 
-1. The default markdown approach using triple backticks (```` ``` ````)
+1. The default Markdown approach using triple backticks (```` ``` ````)
 2. The advanced way using [fenced code blocks](https://michelf.ca/projects/php-markdown/extra/#fenced-code-blocks). This is a feature of PHP Markdown Extra.
 3. The html way using `<pre><code class="[language]"></code></pre>`. The default language is PHP.
 
