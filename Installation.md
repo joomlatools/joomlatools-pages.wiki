@@ -1,8 +1,8 @@
 Joomlatools Pages can be installed in two ways, using Composer or using our Joomlatools Console.  
 
 #### Table of contents
-- [Installing with Composer](#installing-with-composer)
-- [Installation with Console ](#installing-with-console)
+- [Installing with Composer](#installing-with-composer) (for testing)
+- [Installing with Console ](#installing-with-console)  (for development)
 
 ## Installing with Composer
 
