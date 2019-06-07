@@ -1,4 +1,4 @@
-Joomlatools Pages gives you a lot of flexibility to customise lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
+Joomlatools Pages gives you a lot of flexibility to customise, lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
 
 - [Caching Options](#caching-options)
 - [Page Options](#page-options)
@@ -6,7 +6,7 @@ Joomlatools Pages gives you a lot of flexibility to customise lets you create a 
 - [Routing Options](#routing-options)
 
 ## Creating a configuration file
-The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
+The first step is to create a file named `config.php` in the root of your pages directory. In this file, place the following:
 ```php
 <?php
     return array(
@@ -78,19 +78,19 @@ return array(
 ### Http Caching
 
 #### http_cache
-This setting allows to enable or disable the http cache. By default the cache is disabled if Joomla debug is enabled. 
+This setting allows you to enable or disable the http cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### http_cache_path
-This setting defines the path used to store the http cache. The filename is composed as follows `document_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+This setting defines the path used to store the http cache. The filename is composed as follows `document_[key]` The key is then calculated as follows `crc32($key.PHP_VERSION)`;
 
 #### http_cache_time
-This setting to allows you to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
+This setting allows you to define the `max-age` cache directive. This accepts values in seconds. The default cache time is set to 15 minutes.
 
 > The max-age directive states the maximum amount of time in seconds that fetched responses are allowed to be used again (from the time when a request is made). For instance, “max-age=900” indicates that an asset can be reused (remains in the browser cache) for the next 900 seconds.
 
 #### http_cache_time_proxy
 
-This setting to allows you to define the `s-maxage`cache directive. This accepts values in seconds. The default proxy cache time is set to 120 minutes or 2 hours.
+This setting allows you to define the `s-maxage` cache directive. This accepts values in seconds. The default proxy cache time is set to 120 minutes or 2 hours.
 
 > The “s-” stands for shared as in “shared cache”. This directive is explicitly for CDNs among other intermediary caches. This directive overrides the max-age directive and expires header field when present.
 
@@ -101,13 +101,13 @@ See also: [Caching > Http](https://github.com/joomlatools/joomlatools-pages/wiki
 The data cache auto-refreshes itself if a data file is modified, or if the cache has expired.
 
 #### data_cache
-This setting allows to enable or disable the data cache. By default the cache is disabled if Joomla debug is enabled. 
+This setting allows you to enable or disable the data cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### data_cache_time
-This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+This setting allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
 
 #### data_cache_path
-This setting defines the path used to store the data cache. The filename is composed as follows `data_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+This setting defines the path used to store the data cache. The filename is composed as follows `data_[key]` The key is then calculated as follows `crc32($key.PHP_VERSION)`;
 
 See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
@@ -116,28 +116,28 @@ See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wi
 The page cache auto-refreshes itself if a page is modified, or of the cache has expired.
 
 #### page_cache
-This setting allows to enable or disable the page cache. By default the cache is disabled if Joomla debug is enabled. 
+This setting allows to enable or disable the page cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### page_cache_time
-This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+This setting allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
 
 #### page_cache_path
-This setting defines the path used to store the page cache. The filename is composed as follows `page_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`
+This setting defines the path used to store the page cache. The filename is composed as follows `page_[key]` The key is then calculated as follows `crc32($key.PHP_VERSION)`
 
 See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
 ### Remote Caching
 
-The remote cache cannot auto-refresh itself, the cache will only be re-freshed if it has expired.
+The remote cache cannot auto-refresh itself, the cache will only be refreshed if it has expired.
 
 #### remote_cache
-This setting allows to enable or disable the remote cache. By default the cache is disabled if Joomla debug is enabled. 
+This setting allows you to enable or disable the remote cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### remote_cache_time
-This setting to allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
+This setting allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
 
 #### remote_cache_path
-This setting defines the path used to store the remote cache. The filename is composed as follows `remote_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+This setting defines the path used to store the remote cache. The filename is composed as follows `remote_[key]` The key is then calculated as follows `crc32($key.PHP_VERSION)`;
 
 See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#1-object-caching)
 
@@ -146,10 +146,10 @@ See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wi
 The template cache auto-refreshes itself if a template file was modified. It doesn't have a setting to define the cache lifetime.
 
 #### template_cache
-This setting allows to enable or disable the template cache. By default the cache is disabled if Joomla debug is enabled. 
+This setting allows you to enable or disable the template cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### template_cache_path
-This option defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
+This option defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is then calculated as follows `crc32($key.PHP_VERSION)`;
 
 See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
 
@@ -157,7 +157,7 @@ See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/
 
 ### metadata
 
-The `metadata` setting allows you to define default page metadata. You can for example use this to set your Opengraph defaults, and if you are using Facebook insert the Facebook pixel for each page.
+The `metadata` setting allows you to define default page metadata. You can, for example, use this to set your Opengraph defaults and, if you are using Facebook, insert the Facebook pixel for each page.
 
 ```
 'metadata' => [
@@ -203,9 +203,9 @@ See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wi
 
 ### redirects
 
-Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
+Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
 
-If the redirect is an internal path it will use a 302 temporary redirect, if the redirect is an external url it will use a 301 permanent redirect.
+If the redirect is an internal path it will use a 302 temporary redirect, if the redirect is an external URL it will use a 301 permanent redirect.
 
 ````php
 'redirects' => 
@@ -214,4 +214,4 @@ If the redirect is an internal path it will use a 302 temporary redirect, if the
 ]
 ````
 
-See also: [URL's and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
+See also: [URLs and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
