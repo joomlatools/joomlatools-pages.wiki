@@ -24,7 +24,7 @@ This folder should not be used to store any user data, as it is routinely flushe
 
 The data folder is where you can store additional data for Pages to use when generating your pages. These files must be YAML, JSON, INI, PHP, XML or MD (markdown) (using either the .yml, .yaml, .json, .ini, .php, .xml, md, or extension), and they will be accessible via site.data.
 
-The data folder is used to store structured data. Pages offers support for different type of files YAML, JSON, INI, PHP, XML and MD (markdown). 
+The data folder is used to store structured data. Pages offers support for different types of files YAML, JSON, INI, PHP, XML and MD (markdown). 
 
 ### /layouts
 
@@ -43,4 +43,4 @@ The simplest way of adding a page is to add an HTML file in the root directory w
 └── index.html        # => http://example.com/
 ````
 
-If you have a lot of pages, you can organize them into subfolders, a sub folder will become a subpath in your site. 
+If you have a lot of pages, you can organize them into subfolders, a subfolder will become a subpath in your site. 
