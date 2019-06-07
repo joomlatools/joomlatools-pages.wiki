@@ -1,4 +1,4 @@
-OpenGraph makes it so much easier and more convenient to share your pages on social networks such as Facebook and Twitter. With Joomlatools Pages, OpenGraph support is provided out of the box. You can also override or define custom tags for [OpenGraph](http://ogp.me/#metadata) and [Twitter Cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) from within your pages.
+OpenGraph makes it so much easier and more convenient to share your pages on social networks such as Facebook and Twitter. With Joomlatools Pages, OpenGraph support is provided out-of-the-box. You can also override or define custom tags for [OpenGraph](http://ogp.me/#metadata) and [Twitter Cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) from within your pages.
 
 ## Default properties
 
@@ -10,10 +10,10 @@ Default properties are taken from the page frontmatter.
 * `og:description` defaults to `page >> summary`
 * `og:url` defaults to the page URL
 
-To add OpenGraph metadata to a page, you need to define both the `og:type` and `og:image` properties.
+To add OpenGraph metadata to a page you need to define, at least, both the `og:type` and `og:image` properties.
 
 ## Custom properties
-Properties can be added or custom values for defaults defined by specifying them in the page frontmatter `metadata`
+Properties can be added, or custom values for defaults can be defined, by specifying them in the page frontmatter `metadata`
 
 Example:
 ```yaml
@@ -37,7 +37,7 @@ return array(
 );
 ```
 
-The image should be a site absolute image path or a URL. If it's a path, the path transformed into a URL when the metadata is being rendered.
+The image should be a site absolute image path or an URL. If it's a path, the path will be transformed into an URL when the metadata is being rendered.
 
 ## Disabling OpenGraph
 OpenGraph support can be disabled by setting the `'og:type'` metadata property to false.
@@ -53,4 +53,4 @@ return array(
 ## Using Twitter Cards
 We make use of the OpenGraph properties supported by Twitter. For more info, please see [this guide] (https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup).
 
-Specific Twitter properties need to be defined either in the page frontmatter of in the global configuration.
+Specific Twitter properties need to be defined either in the page frontmatter or in the global configuration.
