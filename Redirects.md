@@ -33,15 +33,19 @@ In the configuration redirects can be configured using `redirects` setting and u
 ]
 ````
 
+See also: [Configuration > Routing Options](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration#routing-options)
+
 A path and/or target can be dynamic in which case named path arguments will be replaced in the target (if they exist).
 
-*Example:* `array('/oldblog/[digit:year]' => '/newblog/[:year]')`
+*Example:* 
 
-The target can be a local route, or an external URL.
+````php
+'redirects' => 
+  '/oldblog/[digit:year]' => '/newblog/[:year]' //internal
+]
+````
 
-*Example:* `array('/blog/[digit:year]' => 'http://blog.site.com/[:year]')`
-
-See also: [Configuration > Routing Options](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration#routing-options)
+See also: [URL's and Routing > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#configuring-routes)
 
 ## Internal Redirects
 
