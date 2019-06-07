@@ -6,7 +6,7 @@ Joomlatools Pages can be installed in two ways, using Composer or using our Joom
 
 ## Installing with Composer
 
-This is the default and recommended installation procedure and is intended if you want to start using pages for your own Joomla sites. 
+This is the default and recommended installation procedure and is intended if you want to start exploring pages for your own Joomla sites. 
 
 1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
