@@ -6,6 +6,7 @@
     * [[Getting Started]]
     * [[Folder Structure]]
     * [[Menus and Pages]]
+    * [[Frontmatter]]
 * [[Page]]
    * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
        * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
