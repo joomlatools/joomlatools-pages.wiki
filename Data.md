@@ -1,10 +1,10 @@
-Data is structured content you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
+Data is structured content that you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
 By default, data files are loaded from `/joomlatools-pages/data`. This folder is configurable, and data can also be loaded from any URL making data very flexible and powerful.
 
 Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) located in the /data directory. 
 
-This powerful feature allows you to avoid repetition in your pages and templates and to set site specific options without changing config.php.
+This powerful feature allows you to avoid repetition in your pages and templates and to set site-specific options without changing config.php.
 
 ## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
@@ -14,7 +14,7 @@ Examples:
 * `data('http://myurl/company/team.json')` would load from this URL
 * `data('http://myurl/company/team', 'json')` would load from this URL
 
-A file type is only required when loading from a URL. Otherwise, it's handled transparently. In case the URL doesn't include a file type, it can be specified as the second argument of the data method.
+A file type is only required when loading from an URL. Otherwise, it's handled transparently. In case the URL doesn't include a file type, it can be specified as the second argument of the data method.
 
 The `data` method returns a `ComPagesDataObject` which can be iterated in the template.
 
@@ -49,27 +49,27 @@ Inspired by Jekyll you can not only load data from a single file but also data f
 
 Example: `data('company/members')` 
 
-If `/joomlatools-files/data/company/members/` exists, then all the files in the folder will be loaded and the data merged into one large data object. This also works if the data types are different so you use different data file formats to create one data object.
+If `/joomlatools-files/data/company/members/` exists, then all the files in the folder will be loaded and the data merged into one large data object. This also works if the data types are different so you can use different data file formats to create one data object.
 
 ### List
-You can not only load data from a list of locations, either a file or a folder.
+You can only load data from a list of locations, either a file or a folder.
 
 Example: `data(['company/members', company/vendors'])` 
 
 All the files and folders will be loaded and appended into one big data object. This also works if the data types are different so you use different data file formats to create one data object.
 
 ### Aliases
-Inspired by [Jekyll Get](https://github.com/18F/jekyll-get), you can also alias a URL. We use a by-convention approach. Instead of using a config file, you just put the URL as the first line of the data file, the data in the url will then be loaded.
+Inspired by [Jekyll Get](https://github.com/18F/jekyll-get), you can also alias an URL. We use a by-convention approach. Instead of using a config file, you just put the URL as the first line of the data file, the data in the URL will then be loaded.
 
 Example:
-In file `/joomlatools-files/data/company/team.json` add `http://myurl/company/team.json` on first line.
+In file `/joomlatools-files/data/company/team.json` add `http://myurl/company/team.json` on the first line.
 
 Use with: `data('company/team')`
 
-This also works when loading from folder, if a file in the folder contains a URL instead of data, the data will be loaded from that URL and merged.
+This also works when loading from a folder, if a file in the folder contains an URL instead of data, the data will be loaded from that URL and merged.
 
 ### Ordering
-Data can be ordered per folder by adding a .order.[format] file to the folder that specifies the specific ordering of all the data files, both files and directories can be ordered. Type can be any data format: YAML, JSON, INI, PHP, and XML.
+Data can be ordered per folder by adding a `.order.[format]` file to the folder that specifies the specific ordering of all the data files, both files and folders can be ordered. Type can be any data format: YAML, JSON, INI, PHP, and XML.
 
 Example with YAML:
 ```
@@ -88,4 +88,4 @@ Notes: This only works for page frontmatter. It doesn't work when using markdown
 
 ## Notes
 * Data objects are cached per request to increase performance. You can change a data object in request scope, changes you make will be persistent for the request cycle.
-* If the format of the data file is is markdown (.md) the contents of the file will be available as `data('file')->content`.
+* If the format of the data file is markdown (.md) the contents of the file will be available as `data('file')->content`.
