@@ -1,7 +1,7 @@
 The page file name defines both the content type of the page as the rendering used to process and the page. A page file without a rendering engine is considered a static page and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
 #### Table of contents
-- [Content Format](#content-format)
+- [Content Type](#content-format)
 - [Rendering Engine](#rendering-engine)
 
 ### Content Type
