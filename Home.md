@@ -35,27 +35,6 @@ And the best of all ... **doesn't need a database** to work, everything happens 
 
 Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with html, markdown, etc.
 
-## Roadmap
-
-#### Planned
-
-- v0.11: [Form support](https://github.com/joomlatools/joomlatools-pages/issues/80) 
-
-#### Released
-
-- v0.10 - Multi-site [#121](https://github.com/joomlatools/joomlatools-pages/issues/121)
-- v0.9 - Opengraph [#89](https://github.com/joomlatools/joomlatools-pages/issues/89)
-- v0.8 - Filesystem, database, remote collections [#77](https://github.com/joomlatools/joomlatools-pages/issues/77)
-- v0.7 - Bug fixes [#62](https://github.com/joomlatools/joomlatools-pages/issues/62)
-- v0.6 - Routing and dynamic collections [#57](https://github.com/joomlatools/joomlatools-pages/issues/57)
-- v0.5 - Performance improvements [#53](https://github.com/joomlatools/joomlatools-pages/issues/53)
-- v0.4 - Page decoration[#42](https://github.com/joomlatools/joomlatools-pages/issues/42)
-- v0.3 - Http Caching [#23](https://github.com/joomlatools/joomlatools-pages/issues/23)
-- v0.2 - Collections [#20](https://github.com/joomlatools/joomlatools-pages/issues/20)
-- v0.1 - Initial release
-
-More ideas for future versions can be found in [the backlog](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog)
-
 ## Requirements
 
 * Joomla 3.6.5 
