@@ -117,7 +117,7 @@ For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datet
 A page also has the following dynamic date properties:
 
 - `year`
-- `month``
+- `month`
 - `day`
 
 They give easy access to the year, month and day.
