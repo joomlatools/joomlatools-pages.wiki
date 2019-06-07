@@ -38,7 +38,7 @@ Joomlatools Pages is for website developers and designers who create bespoke Joo
 ## Contributing
 
 Joomlatools Pages is an open source, community-driven project. Contributions are welcomed from everyone. 
-We have [contributing guidelines](CONTRIBUTING.md) to help you get started.
+We have [contributing guidelines](https://github.com/joomlatools/joomlatools-pages/wiki/Community#ways-to-contribute) to help you get started.
 
 ## Contributors
 
