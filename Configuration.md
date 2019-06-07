@@ -201,6 +201,8 @@ See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wi
 
 ## Routing Options
 
+### redirects
+
 Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
 
 ````php
