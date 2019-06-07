@@ -3,6 +3,7 @@ Joomlatools Pages gives you a lot of flexibility to customise lets you create a 
 - [Caching Options](#caching-options)
 - [Page Options](#page-options)
 - [Collection Options](#collection-options)
+- [Routing Options)(#routing-options)
 
 ## Creating a configuration file
 The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
@@ -66,7 +67,8 @@ return array(
 
     //Redirects
     'redirects' => [
-        '/path/to/page' => 'http://example.com/path/to/page'  
+        '/path/to/foo' => '/path/to/other/foo'  
+        '/path/to/bar' => 'http://example.com/path/to/bar'  
      ]
 );
 ```
@@ -196,3 +198,16 @@ For example, to retrieve the stargazer count for each Github repository you coul
 ```
 
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
+
+## Routing Options
+
+Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
+
+````php
+'redirects' => 
+   '/path/to/foo' => '/path/to/other/foo'  
+   '/path/to/bar' => 'http://example.com/path/to/bar'  
+]
+````
+
+See also: [URL's and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
