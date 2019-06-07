@@ -3,6 +3,13 @@ Joomlatools Pages has a built-in template for sitemaps. To create your own sitem
 ```yaml
 ---
 title: Sitemap
+collection:
+    state:
+        path: .
+        limit: 0
+        sort: date
+        order: desc
+        recurse: false
 visible: false
 ---
 
