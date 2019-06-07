@@ -2,10 +2,11 @@ Joomlatools Pages is build to be extremely flexible, and it has a close relation
 
 To work Pages requires at least one menu item. The menu item can be defined anywhere in the menu structure, only requirement is the that complete menu item hierarchical path matches your page directory path.
 
-When using pages there are two types of scenario's:
+When using pages there are two types of scenario's, either you want to use Pages to manage specific pages on your site or you can use Pages to manage your whole site. 
 
-1. You want to use Pages to manage specific pages on your site.
-2. You want to use Pages to manage your whole site
+#### Table of Contents
+* [Creating a Page Menu Item](#creating-a-page-menu-item)
+* [Creating a Site Menu Item](#creating-a-site-menu-item)
 
 ### Creating a Page Menu Item
 
@@ -34,7 +35,7 @@ You can also put the page in a subfolder as follows:
        └── index.html.php
 ```
 
-The page is now accessible from `http://example.com/company/about
+The page is now accessible from `http://example.com/company/about`
 
 Any pages you now add as children of your about page will also become available, without the need to define additional menu items in Joomla. 
 
@@ -47,7 +48,7 @@ Any pages you now add as children of your about page will also become available,
        └── contact.html.php
 ```
 
-The team page is now accessible from `http://example.com/company/about/team and the contact page from The page is now accessible from `http://example.com/company/about/contact. 
+The team page is now accessible from `http://example.com/company/about/team` and the contact page from The page is now accessible from `http://example.com/company/about/contact`. 
 
 If you want menu items to be added to your menu structure you still need to create menu items for the team and contact pages in the menu manager. 
 
@@ -55,4 +56,4 @@ If you want menu items to be added to your menu structure you still need to crea
 
 You can also configure Pages as the root menu item of your site. In this case Pages acted as the base component for your site. 
 
-In this scenario you probably don't want to let Joomla render the menu items through a menu module but instead you can create your own navigation in Pages. 
+In this scenario Joomla wouldn't be able to create the navigation elements on your site, through menu modules. Instead you can create your navigation yourself in Pages, this gives you a lot of flexibility! 
