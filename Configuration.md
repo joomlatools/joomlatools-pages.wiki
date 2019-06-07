@@ -62,6 +62,11 @@ return array(
         'twitter:site' => '@mysite',
         'twitter:card' => 'summary_large_image',
         'fb:pages'     => '12341245437655'
+     ],
+
+    //Redirects
+    'redirects' => [
+        '/path/to/page' => 'http://example.com/path/to/page'  
      ]
 );
 ```
