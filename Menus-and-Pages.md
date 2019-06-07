@@ -35,7 +35,7 @@ You can also define the page as a subfolder as follows:
        └── index.html.php
 ```
 
-The page is now accessible from `http://example.com/company/about`
+### Child Pages
 
 Any pages you now add as children of your about page will also become available, without the need to define additional menu items in Joomla. 
 
@@ -56,4 +56,4 @@ If you want menu items to be added to your menu structure you still need to crea
 
 You can also configure Pages as the root menu item of your site. In this case Pages acted as the base component for your site. 
 
-In this scenario Joomla wouldn't be able to create the navigation elements on your site, through menu modules. Instead you can create your navigation yourself in Pages, this gives you a lot of flexibility! 
+In this scenario however Joomla wouldn't be able to create the navigation elements on your site, through it's build in menu modules. Instead you will need to create your navigation yourself in Pages, this is a little bit of extra work but gives you a lot of flexibility! 
