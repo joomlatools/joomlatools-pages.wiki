@@ -6,7 +6,7 @@ At the root of your Joomla site, edit `composer.json` and add the following:
 
 In your terminal, go to your Joomla site folder and run the following command:
 ```bash
-$ composer require joomlatools/pages:v0.9.4 --ignore-platform-reqs
+$ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
 ```
 
 ## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
