@@ -30,7 +30,7 @@ The data folder is used to store structured data. Pages offers support for diffe
 
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things on every page.
 
-Layouts live in the /layouts directory. The convention is to have a base template called default.html and have other layouts inherit from this as needed.
+Layouts live in the /layouts directory. The convention is to have a base template called default.html.php and have other layouts inherit from this as needed.
 
 ### /pages
 This is the heart of Pages. The pages folder is where you create and edit your content. Pages are the most basic building block for content, they have the ability to create URLs based on how they are arranged in your folder tree. 
