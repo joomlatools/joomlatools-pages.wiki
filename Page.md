@@ -23,7 +23,9 @@ A dynamic page will be rendered using the specified template engine
 
 ## Frontmatter
 
-At the top of the page you can add a frontmatter block. This contains useful information about your page such as the `title`, `description`, `layout`, and so on. The frontmatter block begins and ends with triple-dashed lines (`---`). 
+The headers (alternatively known as frontmatter) at the top of a page are completely optional, you do not need them at all for a page to display. 
+
+The page frontmatter contains useful information about your page such as the `title`, `description`, `layout`, and so on.  The frontmatter block begins and ends with triple-dashed lines (`---`).
 
 Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`.
 
