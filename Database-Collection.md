@@ -1,7 +1,7 @@
 A collection can easily be retrieved from any database table.
 
 ## Frontmatter
-A database collection can be defined easily by specifying the table where the collection should be retrieved from. For example:
+A database collection can be simply defined by specifying the table where the collection should be retrieved from, for example:
 ```yaml
 collection:
    source: database?table=users
