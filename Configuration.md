@@ -172,7 +172,6 @@ See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wi
 The `collections` setting allows you to define named collections which you can then access anywhere in your code using the `collection([name])`methods.
 
 ````
-//Named Collections
 'collections' => [
    'pages' => [
       'state' => ['level' => 1, 'visible' => true]
@@ -182,4 +181,7 @@ The `collections` setting allows you to define named collections which you can t
     ]
 ],
 ````
+
+You can now access the Github webservice collection as `collection('respositories');` anywhere in your templates or pages. 
+
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
