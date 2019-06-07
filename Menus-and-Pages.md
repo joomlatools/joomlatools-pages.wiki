@@ -35,6 +35,8 @@ You can also define the page as a subfolder as follows:
        └── index.html.php
 ```
 
+See also: [Page > File Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page#file-naming)
+
 ### Child Pages
 
 Any pages you now add as children of your about page will also become available, without the need to define additional menu items in Joomla. 
