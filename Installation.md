@@ -1,34 +1,56 @@
+Joomlatools Pages can be installed in two ways, using Composer or using our Joomlatools Console.  
+
+#### Table of contents
+- [Installing with Composer](#installing-with-composer)
+- [Installation with Console ](#installing-with-console)
+
 ## Installing with Composer
-At the root of your Joomla site, edit `composer.json` and add the following:
-```
-"minimum-stability": "dev"
-```
 
-In your terminal, go to your Joomla site folder and run the following command:
-```bash
-$ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
-```
+This is the default and recommended installation procedure and is intended if you want to start using pages for your own Joomla sites. 
 
-## Installation for development within [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
-1. In your Joomlatools Box, create your site.
+3. In your Joomlatools Box, create your site.
 ```
 $ joomla site:create mysite
 ```
 
-2. Clone or download [Joomlatools Framework](https://github.com/joomlatools/joomlatools-framework) and [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) into your Projects folder.
+3. At the root of your Joomla site, edit `composer.json` and add the following:
+```
+"minimum-stability": "dev"
+```
 
-3. Symlink `joomlatools-framework` and `joomlatools-pages` into your site.
+3. In your terminal, go to your Joomla site folder and run the following command:
+```bash
+$ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
+```
+4. Login to your site administrator with the login details `admin`/`admin`. 
+5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
+
+## Installation with Console 
+
+This installation procedure is intended for if you want to contribute to Pages development.
+
+1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+
+2. In your Joomlatools Box, create your site.
+```
+$ joomla site:create mysite
+```
+
+3. Clone or download [Joomlatools Framework](https://github.com/joomlatools/joomlatools-framework) and [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) into your Projects folder.
+
+4. Symlink `joomlatools-framework` and `joomlatools-pages` into your site.
 ```
 $ joomla extension:symlink mysite joomlatools-framework
 $ joomla extension:symlink mysite joomlatools-pages
 ```
-4. Register the framework and the pages component:
+5. Register the framework and the pages component:
 ```
 $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
-5. Login to your site administrator with the login details `admin`/`admin`. 
-6. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
+6. Login to your site administrator with the login details `admin`/`admin`. 
+7. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
