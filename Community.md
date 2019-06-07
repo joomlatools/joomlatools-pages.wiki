@@ -10,13 +10,13 @@ If you’re looking for support, there are plenty of options:
 
 ## How to follow us
 
-We highly recommend you follow us on one of the following developer only channels to stay updated on news and events related to our Joomlatools developer tools.  Rest assured, only developer info goes here, no marketing or commercial related announcements.
+We highly recommend you follow us on one of the following developer only channels. Stay updated on news and events related to Joomlatools' developer tools.  Rest assured, only developer info goes here, no marketing or commerce related announcements.
 
 1. You can follow our [developer Twitter account](http://twitter.com/joomlatoolsdev).
 2. You can like our [developer Facebook page](http://facebook.com/joomlatoolsdev). 
 3. You can subscribe to [our developer blog](https://www.joomlatools.com/blog/developer) feed.
 
-We will post all the major news and information on all channels, as well as useful posts about development in general. We also have plans to share tutorials and hints on how to get the most out of Joomlatools Pages.
+We will post all the major news and information on every channel, as well as useful posts about development in general. We also have plans to share tutorials and hints on how to get the most out of Joomlatools Pages.
 
 ## Ways to contribute 
 
@@ -24,4 +24,4 @@ We will post all the major news and information on all channels, as well as usef
 2. [How to report a bug](https://www.joomlatools.com/developer/contribute)
 3. [How to submit a pull request](https://www.joomlatools.com/developer/contribute)
 
-Friendly reminder. The Github issue tracker is not a support channel. If you find a bug, have a general question or even want to contribute to Joomlatools Pages as a whole, we ask you to use the forums or chat first. We will guide you with the creation of a Github issue from there.
+A friendly reminder: The Github issue tracker is not a support channel. If you find a bug, have a general question or want to contribute to Joomlatools Pages, we ask you to use the forums or chat first. We will guide you through the creation of a Github issue from there.
