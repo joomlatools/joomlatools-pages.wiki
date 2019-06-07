@@ -1,6 +1,6 @@
-Joomlatools Pages supports 2 methods of redirecting. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. They both have their pros and cons.
+Joomlatools Pages supports two methods of redirecting. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. Both have their pros and cons.
 
-Redirect can be defined either in the page frontmatter or in the configuration. Through the configuration it's possible to create routed redirects that will match multiple url's. 
+Redirects can be defined either in the page frontmatter or in the configuration. Through the configuration, it's possible to create routed redirects that will match multiple URLs. 
 
 #### Table of Contents
 * [Defining Redirects](#defining-redirects)
@@ -14,7 +14,7 @@ Redirects can be defined in your configuration or in the page frontmatter.
 
 ### Page Frontmatter
 
-To redirect a specific page you can set the `redirect` property to the internal path or the external url to redirect the page too.
+To redirect a specific page you can set the `redirect` property to the internal path or the external URL to redirect the page too.
 
 ```yaml
 ----
@@ -24,7 +24,7 @@ redirect: path/to/page
 
 ### Configuration
 
-In the configuration redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external url.
+In the configuration redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
 
 ````php
 'redirects' => 
@@ -51,15 +51,15 @@ A path and/or target can be dynamic in which case named path arguments will be r
 ]
 ````
 
-See also: [URL's and Routing > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#configuring-routes)
+See also: [URLs and Routing > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#configuring-routes)
 
 ## Internal Redirects
 
-An internal redirect is a dummy, easy to remember URL hat it sends a “temporarily gone” signal to the search engines, which in effect tells them “This URL has moved for now, but keep it around and keep crawling it because it will likely be coming back pretty soon.
+An internal redirect is a dummy, easy to remember URL that sends a "temporarily gone" signal to the search engines, which in effect tells them "This URL has moved for now, but keep it around and keep crawling it because it will likely be coming back pretty soon".
 
 ### Use cases 
 
-A perfect use case would be to create a example.com/promo URL that redirects you to example.com/blog/2016/09-this-months-promo. You can change this redirect to any URL, any time, and never have to update your marketing material, ad buy, ad so on.
+A perfect use case would be to create an example.com/promo URL that redirects you to example.com/blog/2016/09-this-months-promo. You can change this redirect to any URL, any time, and never have to update your marketing material, advertising buy, and so on.
 
 ### Best Practices
 Internal routes are temporary 302s and should not be used as permanent redirects, to generate a permanent redirect always use a fully qualified URL. 
@@ -73,10 +73,10 @@ These redirects also link various URLs under one umbrella so search engines rank
 ### Use cases
 
 - To rebrand or rename a website with a different URL
-- To direct traffic to a website from other URLs owned by the same organization
+- To direct traffic to a website from other URLs owned by the same organisation
 
 ### Best Practices
-Browsers cache 301 redirects aggressively, so use these accordingly. Ideally 301 redirects should be handled via rules in an .htaccess file or nginx conf rule. Server level redirects are faster because the requests don’t have to run Pages to find where to send the request to.
+Browsers cache 301 redirects aggressively, so use these accordingly. Ideally, 301 redirects should be handled via rules in a .htaccess file or nginx conf rule. Server level redirects are faster because the requests don’t have to run Pages to find where to send the request to.
 
 
 
