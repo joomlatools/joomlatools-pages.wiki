@@ -1,6 +1,6 @@
 Collections are simply a group of items. While each Item tends to be unique, Items all share the same data structure. Collections are very powerful and they can retrieved from different sources: pages, filesystem, database, or webservice.
 
-**Table of Contents**
+#### Table of Contents
 * [Frontmatter](#fontmatter)
 * [Filtering](*filtering)
     * [Sorting](#sorting)
