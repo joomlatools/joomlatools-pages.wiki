@@ -1,4 +1,4 @@
-Joomlatools Pages comes with template filters which allow you process the content of the page.  These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
+Joomlatools Pages comes with template filters which allow you to process the content of the page.  These filters are applied to the current page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
 
 **Contents**
 * [Inline partial](#inline-partial)
@@ -9,7 +9,7 @@ Joomlatools Pages comes with template filters which allow you process the conten
 * [Multiple filters](multiple-filters)
 
 ## Inline partial
-To render an inline partial that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
+To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
 
 Example:
 ```html
@@ -26,12 +26,12 @@ To insert your module, all you need to do is use the following code:
 
 `<ktml:module position="[position]">[content]</ktml:module>`
 
-where `[positions]` is the name of the position and `[content]` is the content you wish to insert.
+where `[position]` is the name of the position and `[content]` is the content you wish to insert.
 
 *Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
 
 ## Plugins
-To pass content to the content plugins for processing, wrap it in a `<ktml:plugins>[...]</ktml:plugins>` block. 
+To pass content to the content plugins for processing, wrap the content in a `<ktml:plugins>[...]</ktml:plugins>` block. 
 
 Example:
 ```html
