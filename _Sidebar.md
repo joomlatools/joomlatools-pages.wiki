@@ -26,7 +26,6 @@
 * [[Data]]
 * URL's and Routing
     * [[How URLs Work]]
-    * [[Content Types]]
     * [[Routing]]
     * [[Redirects]]
 
