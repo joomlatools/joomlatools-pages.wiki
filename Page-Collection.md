@@ -6,7 +6,7 @@
     * [Searching](#searching)
 * [Template Functions](#template-functions)
 
-A collection is list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
+Collections are simply a group of items. While each Item tends to be unique, Items all share the same data structure. Collections are very powerful and they can retrieved from different sources: pages, filesystem, database, or webservice.
 
 ## Frontmatter
 A collection is defined in the frontmatter of the page.
