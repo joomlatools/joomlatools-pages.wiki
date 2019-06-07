@@ -30,6 +30,9 @@ $ joomla site:create mysite
 ```bash
 $ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
 ```
+
+You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
+
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
@@ -60,14 +63,3 @@ $ joomla extension:register mysite pages component
 7. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
-
-
-## Installation
-
-Go to the root directory of your Joomla installation in the command line and execute this command:
-
-```
-composer require joomlatools/pages --ignore-platform-reqs
-```
-
-Note: You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
