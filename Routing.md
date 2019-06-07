@@ -1,7 +1,7 @@
 #### Table of contents
 - [Defining Routes](#defining-routes)
 - [Aliasing Routes](#aliasing-routes)
-- [Configuring Routes][#configuring-routes)
+- [Configuring Routes](#configuring-routes)
 
 ### Defining routes
 Routes are defined in the page frontmatter using the `route` property.
