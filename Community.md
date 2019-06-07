@@ -14,7 +14,7 @@ We highly recommend you follow us on one of the following developer only channel
 
 1. You can follow our [developer Twitter account](http://twitter.com/joomlatoolsdev).
 2. You can like our [developer Facebook page](http://facebook.com/joomlatoolsdev). 
-3. You can subscribe to [our developer blog](https://www.joomlatools.com/blog/developer).
+3. You can subscribe to [our developer blog](https://www.joomlatools.com/blog/developer) feed.
 
 We will post all the major news and information on all channels , as well as useful posts about development in general. We also have plans to share tutorials and hints on how to get the most out of Joomlatools Pages.
 
