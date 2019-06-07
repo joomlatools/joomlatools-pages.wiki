@@ -2,24 +2,34 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 
 #### Table of contents
 - [File Naming](#file-naming)
+    - [Content Format](#content-format)
+    - [Rendering Engine](#rendering-engine)
 - [Frontmatter](#frontmatter)
 - [Template Functions](#template-functions)
 
 ## File Naming
-The file extension should be the layout format. An optional suffix should include the template engine used to render the page.
+The file extension should include the content and an optional suffix could include the template engine used to render the page.
 
-### Static page
-A static page will be included as is.
+### Content Format
 
-* `mypage.html`
-* `mypage.json`
+As is typical with most web platforms, Joomlatools Pages default content type is HTML. This means that when a user requests a page in their browser, for example: `/blog/new-product-launched`, because there is no file extension Pages assumes an HTML page is being requested.
 
-### Dynamic page
-A dynamic page will be rendered using the specified template engine
+Pages will look for a file that matches the format, in case of `/blog/new-product-launched` it will look for 
 
-* `mypage.html.php` (php engine)
-* `mypage.html.md` (markdown engine)
+````
+/pages
+ └──blog
+    └── new-product-launched.html
+`````
 
+If the user requested the type explicitly via `/blog/new-product-launched.html`, Pages would still look for that same file.
+
+### Rendering Engine
+
+An optional second suffix defines the rendering engine that Pages should use to render the page. Out of the box Pages offers support for two rendering engines:
+
+1. PHP Engine: `mypage.html.php`
+2. Markdown: `mypage.html.md`
 
 ## Frontmatter
 
