@@ -168,5 +168,3 @@ See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wi
 ## Collection Options
 
 See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
-
-https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection
