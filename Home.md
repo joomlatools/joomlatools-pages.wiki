@@ -35,21 +35,6 @@ And best of all ... Pages **doesn't need a database** to work, everything happen
 
 Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with HTML, Markdown, etc.
 
-## Requirements
-
-* Joomla 3.6.5 
-* PHP7 or newer
-
-## Installation
-
-Go to the root directory of your Joomla installation in the command line and execute this command:
-
-```
-composer require joomlatools/pages --ignore-platform-reqs
-```
-
-Note: You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
-
 ## Contributing
 
 Joomlatools Pages is an open source, community-driven project. Contributions are welcomed from everyone. 
