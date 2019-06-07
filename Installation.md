@@ -26,15 +26,16 @@ $ joomla site:create mysite
 "minimum-stability": "dev"
 ```
 
-3. In your terminal, go to your Joomla site folder and run the following command:
+3. In your terminal, go to your Joomla site folder and run the following command (*):
 ```bash
 $ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
 ```
 
-You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
-
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
+
+(*) You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the 
+platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
 
 ## Installation with Console 
 
