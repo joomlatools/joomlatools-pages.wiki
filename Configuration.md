@@ -1,5 +1,9 @@
 Joomlatools Pages gives you a lot of flexibility to customise lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
 
+- [Caching Options](#caching-options)
+- [Page Options](#page-options)
+- [Collection Options](#collection-options)
+
 ## Creating a configuration file
 The first step is to create a file called `config.php` in the root of your pages directory. In this file, place the following:
 ```php
@@ -11,8 +15,8 @@ The first step is to create a file called `config.php` in the root of your pages
 ```
 Now that you have created your configuration file, you can go ahead and add the settings you need.
 
-## Configuration settings
-Example:
+## Example configuration settings
+
 ```php
 <?php
 return array(
@@ -61,6 +65,8 @@ return array(
      ]
 );
 ```
+
+## Caching Options
 
 ### Http Caching
 
@@ -139,3 +145,28 @@ This setting allows to enable or disable the template cache. By default the cach
 This setting defines the path used to store the template cache. The filename is composed as follows `template_[key]` The key is the calculated as follows `crc32($key.PHP_VERSION)`;
 
 See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
+
+## Page Options
+
+### metadata
+
+The metadata config option allows you to define default page metadata. You can for example use this to set your Opengraph defaults, and if you are using Facebook insert the Facebook pixel for each page.
+
+```
+'metadata' => [
+   'og:site_name' => 'My Site',
+   'og:image'     => '/images/layout/card.jpg',
+   'twitter:site' => '@mysite',
+   'twitter:card' => 'summary_large_image',
+   'fb:pages'     => '12341245437655'
+]
+);
+```
+
+See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) 
+
+## Collection Options
+
+See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
+
+https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection
