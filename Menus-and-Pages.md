@@ -26,7 +26,7 @@ In Pages the directory structure for the about page would look as follows:
     └── about.html.php
 ```
 
-You can also put the page in a subfolder as follows:
+You can also define the page as a subfolder as follows:
 
 ```
 /pages
