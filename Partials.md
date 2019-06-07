@@ -1,4 +1,4 @@
-Partials are generally small and reusable chunks of code. You can build sections of a page and reuse them on different pages without the needing to repeat yourself. In other words, partials help you keep your templates clean and DRY.
+Partials are generally small and reusable chunks of code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
 By default, you can import partials relative to the root pages folder (`joomlatools-pages/pages`). If you want to change this, you can easily configure the root folder in the `page://` locator.
 
@@ -38,7 +38,7 @@ To import the partials, use:
 ```
 ## Importing a partial from a Joomla Template
 
-Joomlatools Pages allows you to import partial from within the active Joomla theme. This can be done by using `theme://` which is equivalent to the actual path of your active Joomla template.
+Joomlatools Pages allows you to import a partial from within the active Joomla theme. This can be done by using `theme://` which is equivalent to the actual path of your active Joomla template.
 
 #### Example:
 
