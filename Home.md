@@ -3,7 +3,7 @@
 Joomlatools Pages is a static content generator for [Joomla](http://www.joomla.org) inspired by the ideas 
 and concepts of flat-file CMS systems like [Jekyll]( https://jekyllrb.com), [Grav](https://getgrav.org/), etc. 
 
-Pages takes your HTML or Markdown based content, churns through layouts to create a static page, then injects that back into your site.  Throughout that process you can tweak how you want the site URLs to look, what data gets displayed in the layout, and more.
+Pages takes your HTML or Markdown-based content and churns through layouts to create a static page, then injects that back into your site.  Throughout that process, you can tweak how you want the site URLs to look, what data gets displayed in the layout, and more.
 
 ## Why Joomlatools Pages?
 
@@ -23,9 +23,9 @@ A lot! Joomlatools Pages is more than just a static content generator, Pages:
 
 - ... will automatically create Opengraph and Twitter meta data tags and add them to your page, helping to improve SEO.
 
-- ... cures moduli-tis with a new mechanism for template overrides that allows to decorate the output in any component, on one or more Joomla pages, allowing to add modules or other content around the component's output.
+- ... cures module-itis with a new mechanism for template overrides that lets you decorate the output in any component, on one or more Joomla pages, allowing to add modules or other content around the component's output.
 
-- ... has advanced support for html caching, with out-of-the-box support for CDNs.
+- ... has advanced support for HTML caching, with out-of-the-box support for CDNs.
 
 - ... has a completely re-built routing system to create internal links and handle both internal and external redirects.
 
@@ -33,7 +33,7 @@ And best of all ... Pages **doesn't need a database** to work, everything happen
 
 ## Who is Joomlatools Pages for?
 
-Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with html, markdown, etc.
+Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with HTML, Markdown, etc.
 
 ## Requirements
 
@@ -42,13 +42,13 @@ Joomlatools Pages is for website developers and designers who create bespoke Joo
 
 ## Installation
 
-Go to the root directory of your Joomla installation in command line and execute this command:
+Go to the root directory of your Joomla installation in the command line and execute this command:
 
 ```
 composer require joomlatools/pages --ignore-platform-reqs
 ```
 
-Note: You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as minimum while Joomlatools Pages is set to minimum PHP7
+Note: You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
 
 ## Contributing
 
