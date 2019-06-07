@@ -1,4 +1,4 @@
-Joomlatools Pages offers three ways to generate URl's: Pages, Routes and Redirects. Page URL's are generated for you out of the box, routes allow you to customise the URL's and define multiple URL's for a single page and redirects allow you to direct a url to a different url.
+Joomlatools Pages offers three ways to generate URLs: Pages, Routes and Redirects. Page URLs are generated for you out-of-the-box, routes allow you to customise the URLs and define multiple URLs for a single page and redirects allow you to direct an URL to a different URL.
 
 #### Table of Contents
 * [Pages](#pages)
@@ -7,9 +7,9 @@ Joomlatools Pages offers three ways to generate URl's: Pages, Routes and Redirec
 
 ## Pages
 
-Pages are a literal representation of your site’s URL structures. Each Page lives in hierarchy among other Pages. Together they form a logical tree structure made of parents, children, and siblings.
+Pages are a literal representation of your site’s URL structures. Each Page lives in a hierarchy among other Pages. Together they form a logical tree structure made of parents, children, and siblings.
 
-Each page has its own slug, in a hierarchical structure the slugs of each pages combined create create the page URL. Example:
+Each page has its own slug, in a hierarchical structure, the slugs of each page are combined to create the page URL. Example:
 
 ````
 /pages
@@ -28,10 +28,10 @@ Because of that parent/child relationship, the following URLs are now available 
 
 The slugs used to generate the URL are based on the page file name. To change the page slug, simply change the filename to match it. 
 
-Slugs are primarily used to make URLs more user-friendly, easy to remember, and help your users know what to expect before clicking a link. Search engines will rank pages higher if the search word is in the URL.
+Slugs are primarily used to make URLs more user-friendly, easy to remember and help your users know what to expect before clicking a link. Search engines will rank pages higher if the search word is in the URL.
 
 ## Page Canonical 
-A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URL's. Pages handles this out of the box for you.
+A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URLs. Pages handles this out-of-the-box for you.
 
 See also: [Using Rel Canonical on All Pages for Duplicate Content Protection](http://www.thesempost.com/using-rel-canonical-on-all-pages-for-duplicate-content-protection/)
 
@@ -42,9 +42,9 @@ See also: [URL's and Routing > Routing](https://github.com/joomlatools/joomlatoo
 
 ## Redirects
 
-Joomlatools Pages supports 2 methods of redirecting. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects.
+Joomlatools Pages supports two methods of redirecting. “External” (ie. permanent) redirects, and "Internal" (ie. temporary) redirects.
 
-Redirect can be defined either in the page frontmatter or in the configuration. Through the configuration it's possible to create routed redirects that will match multiple url's.
+Redirects can be defined either in the page frontmatter or in the configuration. Through the configuration, it's possible to create routed redirects that will match multiple URLs.
 
-See also: [URL's and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
+See also: [URLs and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
 
