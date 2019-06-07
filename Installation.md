@@ -28,6 +28,7 @@ $ joomla extension:symlink mysite joomlatools-pages
 $ joomla extension:register mysite joomlatools plugin
 $ joomla extension:register mysite pages component
 ```
-5. Login to your site administrator with the login details `admin`/`admin`. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
+5. Login to your site administrator with the login details `admin`/`admin`. 
+6. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to create your first page.
