@@ -4,7 +4,7 @@ Although we have done our best to cover as much as possible here in the document
 
 If you’re looking for support, there are a lot of options:
 
-1.Read the [Pages Documentation](https://github.com/joomlatools/joomlatools-pages/wiki)
+1. Read the [Pages Documentation](https://github.com/joomlatools/joomlatools-pages/wiki)
 2. We have a [forum on Google Groups](https://groups.google.com/forum/#!forum/joomlatools-dev) to provide a simple way to get your Pages questions answered quickly.
 3. You can [chat with us live on Gitter](http://gitter.im/joomlatools/dev).  
 
