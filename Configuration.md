@@ -184,7 +184,7 @@ The `collections` setting allows you to define named collections which you can t
 
 For example, to retrieve the stargazer count for each Github repository you could do
 
-```
+```php
 <? foreach(collection('respositories') as $respository): ?>
 <?= $repository->stargazers_count ?>
 <? endforeach ?>
