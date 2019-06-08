@@ -6,7 +6,7 @@ The page file name defines both the content type of the page as the rendering en
 
 ## Content Type
 
-Joomlatools Pages supports different content type, allowing to render a page in multiple formats. For example, /blog could be a HTML page a listing of the posts, and /blog.rss an RSS feed of the posts. 
+Joomlatools Pages supports different content types, allowing to render a page in multiple formats. For example, /blog could be a HTML page with a listing of the posts, and /blog.rss the RSS feed of the posts. 
 
 ### Default Content Type
 
