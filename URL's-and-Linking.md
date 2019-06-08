@@ -1,4 +1,4 @@
-Joomlatools Pages offers three ways to generate URLs: Pages, Routes and Redirects. Page URLs are generated for you out-of-the-box, routes allow you to customise the URLs and define multiple URLs for a single page and redirects allow you to direct an URL to a different URL.
+Joomlatools Pages offers three ways to define URLs: Pages, Routes and Redirects. Page URLs are generated for you out-of-the-box, routes allow you to customise the URLs and define multiple URLs for a single page and redirects allow you to direct an URL to a different URL.
 
 #### Table of Contents
 * [Pages](#pages)
