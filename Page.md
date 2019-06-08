@@ -55,7 +55,7 @@ Custom properties can be defined in the frontmatter and become available in the 
 ### Layout
 This is used to render a page. By default, the built-in default layout is used. You can create your own layouts as template overrides then set them here.
 
-See also: [Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
+See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
 ### Name
 The name of the page used for example to generate a menu. The name should be one or two words maximum. By default, the name is created from the slug.
@@ -128,12 +128,12 @@ If the user is not part of any of the roles and groups, access is denied.
 ### Metadata
 Meta headers allow you to set the standard set of HTML tags for each page as well as OpenGraph, Facebook, and Twitter. Valid value is a named array of headers to set.
 
-See also: [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
+See also: [Page > Metadata > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
 
 ### Redirect
 Redirects to another internal or external page. Accepts an external URL or an internal path.
 
-See also: [Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
+See also: [URL's and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
 
 ### Process
 
@@ -146,12 +146,12 @@ Possible values:
 * `false`: disables caching for the page
 * `x`: enables caching for the page and sets cache time to x seconds
 
-See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/HTTP-Caching)
+See also: [Advanced > Caching > HTTP Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#http-caching)
 
 #### Filters
 Additional page filters can be specified. Filters are fired after the page has been rendered. 
 
-See also [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+See also [Page > Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
 
 #### Decoration
 Specify the decoration level which indicates how deep the decoration takes effect. 
@@ -163,7 +163,7 @@ Possible values:
 * `true`: decorate all (default)
 * `false`: do not decorate
 
-See also: [Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
+See also: [Advanced > Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
 
 ### Collection
 A collection is a list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
