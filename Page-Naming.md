@@ -43,6 +43,8 @@ Pages offers support for the following formats with their corresponding mime typ
 - atom => application/atom+xml
 - rss  => application/xml
 
+See also: [URL's and Linking > Pages](https://github.com/joomlatools/joomlatools-pages/wiki/URL%27s-and-Linking#pages)
+
 ## Engines
 
 An optional second suffix defines the rendering engine that Pages should use to render the page. Out of the box Pages offers support for two rendering engines:
