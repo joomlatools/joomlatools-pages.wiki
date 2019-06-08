@@ -21,7 +21,7 @@
        * [[RSS Newsfeed]]
        * [[XML Sitemap]]
    
-* Templates
+* [[Templates]]
     * [[Layout]]
     * [[Partials]]
     * [[Functions]]
