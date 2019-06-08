@@ -8,6 +8,7 @@
     * [[Menus and Pages]]
 * [[Page]]
     * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
+    * [Linking](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Linking)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[OpenGraph]]
 
