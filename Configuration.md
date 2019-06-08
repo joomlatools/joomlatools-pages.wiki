@@ -171,7 +171,7 @@ The `metadata` setting allows you to define default page metadata. You can, for 
 );
 ```
 
-See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) 
+See also: [Page > Metadat > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) 
 
 ## Collection Options
 
@@ -198,7 +198,7 @@ For example, to retrieve the stargazer count for each Github repository you coul
 <? endforeach ?>
 ```
 
-See also: [Page > Colection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
+See also: [Page > Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) 
 
 ## Routing Options
 
@@ -215,4 +215,4 @@ If the redirect is an internal path it will use a 302 temporary redirect, if the
 ]
 ````
 
-See also: [URLs and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
+See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
