@@ -3,12 +3,13 @@ The page file name defines both the content type of the page as the rendering en
 #### Table of contents
 - [Content Type](#content-format)
 - [Rendering Engine](#rendering-engine)
+- [Example with JSON](#example-with-json)
 
-### Content Type
+## Content Type
 
 Pages supports different content type, allowing to render a page in multiple formats. For example, /blog could be a HTML page a listing of the posts, and /blog.rss an RSS feed of the posts. 
 
-#### Default Content Type
+### Default Content Type
 
 As is typical with most web platforms, the default content type is HTML. This means that when a user requests a page in their browser, for example: `/blog/new-product-launched`, because there is no file extension Pages assumes an HTML page is being requested.
 
@@ -22,7 +23,7 @@ Pages will look for a file that matches the format, in case of `/blog/new-produc
 
 If the user requested the type explicitly via `/blog/new-product-launched.html`, Pages would still look for that same file.
 
-#### Other Content Types
+### Other Content Types
 
 Pages is a flexible platform however, and can actually serve up any content type you could wish for (xml, rss, json, pdf, etc.), you just have to provide a way to render it appropriately.
 
@@ -41,7 +42,7 @@ Pages offers support for the following content types
 - atom => application/atom+xml
 - rss  => application/xml
 
-### Rendering Engine
+## Rendering Engine
 
 An optional second suffix defines the rendering engine that Pages should use to render the page. Out of the box Pages offers support for two rendering engines:
 
