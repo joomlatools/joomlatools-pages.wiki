@@ -41,14 +41,32 @@ See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages
 ### /pages
 This is the heart of Pages. The pages folder is where you create and edit your content. Pages are the most basic building block for content, they have the ability to create URLs based on how they are arranged in your folder tree. 
 
-The simplest way of adding a page is to add an HTML file in the root directory with a suitable filename. You can also write a page in Markdown using a .md extension which converts to HTML on build. For a site with a homepage, an about page, and a contact page, here’s what the root directory and associated URLs might look like:
+The simplest way of adding a page is to add an HTML file in the root directory with a suitable filename. You can also write a page in Markdown using a .md extension which converts to HTML on build. For a simple company site here’s what your directory structure and associated URLs might look like:
 
 ````
-├── about.md          # => http://example.com/about
-├── contact.html.php  # => http://example.com/contact
 └── index.html        # => http://example.com/
+├── contact.html.php  # => http://example.com/contact
+└── company
+      └── index.html.php    # => http://example.com/company
+      └── about             
+        └── index.html.php  # => http://example.com/company/about
+        └── team.html.php   # => http://example.com/company/team
+     
 ````
 
-If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site. 
+If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site and the index file in the folder represent the content for the folder path. For example:
 
-See also: [Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
+````
+└── company.html.php  # => http://example.com/contact
+````
+
+is the same as
+
+````
+└── company
+      └── index.html.php # => http://example.com/company
+````
+
+File and folder names should also be valid slugs. Slugs are entirely lowercase, with accented characters replaced by letters from the Latin alphabet and whitespace characters replaced by a dash or an underscore, to avoid being encoded.
+
+See also: [Page > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
