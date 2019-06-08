@@ -1,4 +1,4 @@
-Joomlatools Pages comes with template filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
+Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the page, its layout, and any partials that are loaded within the page itself. Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
 
 **Contents**
 * [Inline partial](#inline-partial)
@@ -8,8 +8,8 @@ Joomlatools Pages comes with template filters which allow you to process the con
 * [Code highlighter](code-highlighter)
 * [Multiple filters](multiple-filters)
 
-## Inline partial
-To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. 
+## Partial
+To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. This can for example by used to render a piece of markdown inline.
 
 Example:
 ```html
@@ -18,6 +18,8 @@ Example:
 </ktml:partial> 
 ```
 *Note:* Partial rendering is enabled by default and doesn't need to be added to the page filters.
+
+See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
 ## Module
 This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly. You can create your own modules and module positions, or you can instantiate modules by name. 
