@@ -27,7 +27,7 @@
     * [[Functions]]
     * [[Helpers]]
 * [[Data]]
-* [[URL's and Routing]]
+* [[URL's and Linking]]
     * [[Routing]]
     * [[Redirects]]
 
