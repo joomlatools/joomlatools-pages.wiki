@@ -68,7 +68,7 @@ Example:
 collection('pages', ['search' => 'published:1']);
 ```
 
-## Template Functions
+## The collection() function
 
 If you want to retrieve a collection can use the `collection($source, $state)` function and it will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
 
