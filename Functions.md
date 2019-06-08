@@ -27,6 +27,22 @@ Example:
 collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
+## route()
+
+The 'route()' template function accepts either a absolute page path or a page object and will return a the fully qualified path or url for the page.
+
+Example:
+
+```
+route('path/to/page');
+```
+
+or 
+
+```
+route(page());
+```
+
 ## attributes()
 The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute could be empty and you don't want to render its name. For example:
 ```html
