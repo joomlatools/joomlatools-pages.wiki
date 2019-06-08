@@ -22,7 +22,7 @@ Pages will look for a file that matches the format, in case of `/blog/new-produc
     └── new-product-launched.html
 `````
 
-If the user requested the type explicitly via `/blog/new-product-launched.html`, Pages would still look for that same file.
+If the user requested the format explicitly via `/blog/new-product-launched.html`, Pages would still look for that same file.
 
 ### Other Formats
 
