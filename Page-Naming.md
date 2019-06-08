@@ -1,4 +1,4 @@
-The page file name defines both the format of the page as the rendering engine used to render and process the page, for example mypage.html, the html defines the format, and mypage.html.php, defines the php engine to pre-process the page.
+The page file name defines both the format of the page as the rendering engine used to render and process the page, for example mypage.html, the html defines the format, and mypage.html.php, defines the php template engine to pre-process the page.
 
 A page file without a rendering engine is a static page and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
@@ -51,3 +51,5 @@ An optional second suffix defines the rendering engine that Pages should use to 
 - Markdown: `mypage.html.md`
 
 Without a rendering engine the page content will be returned as is and will not be pre-processed. 
+
+See also: [[Templates]]
