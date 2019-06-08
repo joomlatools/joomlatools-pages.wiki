@@ -36,4 +36,5 @@
 * Advanced
     * [[Caching]]
     * [[Decoration]] 
+    * [[Debugging]]
    
