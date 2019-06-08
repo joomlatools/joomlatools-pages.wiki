@@ -5,7 +5,7 @@
     * [[Installation]]
     * [[Getting Started]]
     * [[Folder Structure]]
-    * [[Menus and Pages]]
+    * [[Using Menus]]
 * [[Page]]
     * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
