@@ -10,7 +10,8 @@
     * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
     * [Linking](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Linking)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
-    * [[OpenGraph]]
+    * Metadata
+        * [[OpenGraph]]
 
 * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
     * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
