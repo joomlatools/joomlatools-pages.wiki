@@ -54,7 +54,9 @@ The simplest way of adding a page is to add an HTML file in the root directory w
      
 ````
 
-If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site and the index file in the folder represent the content for the folder path. For example:
+If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site and the index file in the folder represent the content for the folder path. 
+
+For example:
 
 ````
 └── company.html.php  # => http://example.com/contact
