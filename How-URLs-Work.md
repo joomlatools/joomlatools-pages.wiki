@@ -35,7 +35,7 @@ Slugs are primarily used to make URLs more user-friendly, easy to remember and h
 
 ### Format
 
-The format of the page can be defined through the url extension, or by adding `?format=[format] to the url. For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type rss. 
+The format of the page can be defined through the url extension, or by adding `?format=[format] to the url. For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type RSS. 
 
 See also: [Page > Naming > Content Types](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
 
