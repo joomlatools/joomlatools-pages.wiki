@@ -28,7 +28,6 @@
     * [[Helpers]]
 * [[Data]]
 * [[URL's and Routing]]
-    * [[How URLs Work]]
     * [[Routing]]
     * [[Redirects]]
 
