@@ -1,10 +1,10 @@
 The page file name defines both the content type of the page as the rendering engine used to render and process the page. A page file without a rendering engine is considered a static page and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
 #### Table of contents
-- [Content Type](#content-format)
+- [Content Types](#content-types)
 - [Rendering Engine](#rendering-engine)
 
-## Content Type
+## Content Types
 
 Joomlatools Pages supports different content types, allowing to render a page in multiple formats. For example, /blog could be a HTML page with a listing of the posts, and /blog.rss the RSS feed of the posts. 
 
