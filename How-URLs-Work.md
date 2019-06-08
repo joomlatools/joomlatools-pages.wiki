@@ -2,6 +2,8 @@ Joomlatools Pages offers three ways to generate URLs: Pages, Routes and Redirect
 
 #### Table of Contents
 * [Pages](#pages)
+   * [Slugs](#slugs)
+   * [Format](#format)
 * [Canonical](#canonical)
 * [Routes](#routes)
 * [Redirects](#redirects)
@@ -25,13 +27,17 @@ Because of that parent/child relationship, the following URLs are now available 
 - http://example.com/menu/specials
 - http://example.com/menu/wine-list
 
-### Page Slugs
+### Slugs
 
 The slugs used to generate the URL are based on the page file name. To change the page slug, simply change the filename to match it. 
 
 Slugs are primarily used to make URLs more user-friendly, easy to remember and help your users know what to expect before clicking a link. Search engines will rank pages higher if the search word is in the URL.
 
-See also: [Page > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
+### Format
+
+The format of the page can be defined through the url extension, or by adding `?format=[format] to the url. For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type rss. The default page format is HTML and this can be omitted from the URL.
+
+See also: [Page > Naming > Content Types](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
 
 ## Canonical 
 A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URLs. Pages handles this out-of-the-box for you.
