@@ -28,6 +28,7 @@
     * [[Helpers]]
 * [[Data]]
 * [[URL's and Linking]]
+    * [[Linking]]
     * [[Routing]]
     * [[Redirects]]
 
