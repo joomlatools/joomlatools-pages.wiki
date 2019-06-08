@@ -1,4 +1,4 @@
-The page file name defines both the content type of the page as the rendering used to process and the page. A page file without a rendering engine is considered a static page and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
+The page file name defines both the content type of the page as the rendering engine used to render and process the page. A page file without a rendering engine is considered a static page and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
 #### Table of contents
 - [Content Type](#content-format)
@@ -48,4 +48,4 @@ An optional second suffix defines the rendering engine that Pages should use to 
 - PHP Engine: `mypage.html.php`
 - Markdown: `mypage.html.md`
 
-Without a rendering engine the page content will be returned as is and will not be processed. 
+Without a rendering engine the page content will be returned as is and will not be pre-processed. 
