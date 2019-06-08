@@ -6,7 +6,7 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
     * [Sorting](#sorting)
     * [Paginating](#paginating)
     * [Searching](#searching)
-* [Template Functions](#template-functions)
+* [The collection() function](#the-collection-function)
 
 ## Frontmatter
 A collection is defined in the frontmatter of the page.
