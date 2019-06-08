@@ -3,7 +3,6 @@ The page file name defines both the content type of the page as the rendering en
 #### Table of contents
 - [Content Type](#content-format)
 - [Rendering Engine](#rendering-engine)
-- [Example with JSON](#example-with-json)
 
 ## Content Type
 
