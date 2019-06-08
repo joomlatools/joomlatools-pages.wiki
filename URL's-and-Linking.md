@@ -47,7 +47,7 @@ See also: [Using Rel Canonical on All Pages for Duplicate Content Protection](ht
 ## Routes
 Routes are rules that map URL patterns to pages. They might be explicitly defined — like an exact URL pointing to an exact page — or they might contain variables to create dynamic routing rules. 
 
-See also: [URL's and Routing > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing) 
+See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing) 
 
 ## Redirects
 
@@ -55,5 +55,5 @@ Joomlatools Pages supports two methods of redirecting. “External” (ie. perma
 
 Redirects can be defined either in the page frontmatter or in the configuration. Through the configuration, it's possible to create routed redirects that will match multiple URLs.
 
-See also: [URLs and Routing > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
+See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
 
