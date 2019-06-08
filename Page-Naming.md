@@ -24,9 +24,9 @@ If the user requested the type explicitly via `/blog/new-product-launched.html`,
 
 ### Other Content Types
 
-Pages is a flexible platform however, and can actually serve up any content type you could wish for (xml, rss, json, pdf, etc.), you just have to provide a way to render it appropriately.
+Pages is a flexible platform however, and can actually serve up any content type you could wish for (htmk, xml, rss, json, etc.), you just have to provide a way to render it appropriately.
 
-If you were to request a page with a .rss extension, for example: /blog.ress, instead of using the regular blog.html file template to render it, Pages would look for a file called blog.rss. 
+If you were to request a page with a .rss extension, for example: /blog.rss, instead of using the regular blog.html file to render it, Pages would look for a file called blog.rss. 
 
 Pages offers support for the following content types
 
