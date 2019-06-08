@@ -2,7 +2,7 @@ A page is the fundamental building block of Joomlatools Pages. This is where you
 
 #### Table of contents
 - [Frontmatter](#frontmatter)
-- [Template Functions](#template-functions)
+- [The page() function](#the-page-function)
 
 ## Frontmatter
 
@@ -180,7 +180,7 @@ Possible values:
 
 Note: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
-## Template Functions
+## The page() function
 
 If you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
 
