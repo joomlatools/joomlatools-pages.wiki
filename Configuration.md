@@ -171,7 +171,7 @@ The `metadata` setting allows you to define default page metadata. You can, for 
 );
 ```
 
-See also: [Page > Metadat > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) 
+See also: [Page > Metadata > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) 
 
 ## Collection Options
 
