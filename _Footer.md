@@ -1,1 +1,1 @@
-Got a question? We have a [forum on Google Groups](https://groups.google.com/forum/#!forum/joomlatools-dev) where you can get in touch with us, or you can [live chat with us on Gitter](http://gitter.im/joomlatools/dev).
+Got a question or need help? We have a [forum on Google Groups](https://groups.google.com/forum/#!forum/joomlatools-dev) where you can get in touch with us, or you can [live chat with us on Gitter](http://gitter.im/joomlatools/dev).
