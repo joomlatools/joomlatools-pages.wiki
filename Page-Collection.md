@@ -27,6 +27,39 @@ A collection can be retrieved from various sources:
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created from any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created from any URL as long as the URL returns structured data.
 
+#### Source URL
+
+The source string is a url of the format collection?query and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
+
+For example:
+
+```yaml
+collection:
+   source: collection?{?a,b}
+   state:
+     a: hi
+     b: there
+```
+
+The resulting collection source would be `collection?a=hi&b=there`. URI templates aren't limited to just simple variable replacements; URI templates can provide an enormous amount of flexibility when creating request URIs.
+
+```yaml
+collection:
+   source: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
+   state:
+     path: /foo/bar
+     segments: ['one', 'two']
+     query:  test
+     data: 
+        more: value
+```
+
+The resulting collection source would be `webservice?http://example.com/foo/bar/one/two?query=test&more=value`.
+
+Note: URI template expressions need to be enclosed in an opening and closing brace (e.g. {var}). You can learn about all of the different features of URI templates by reading the [URI templates RFC][https://tools.ietf.org/html/rfc6570)
+
+The query parameters of the source are used to configure the collection object on the fly and are injected when the collection object is instantiated. For more info about the specific config options for each collection please check the collection documentation.
+
 ## Filtering 
 
 The following state properties are available for each collection source, some collection sources define additional state properties that you can use to filter the collection.
