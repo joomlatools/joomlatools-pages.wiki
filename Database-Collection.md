@@ -12,7 +12,9 @@ collection:
 ```
 *Note:* `database` is a shortcut for the `com:pages.model.database` identifier
 
-The `table` parameter defines the name of the table and also accepts a table identifier.
+### Query table
+
+The `table` query parameter defines the name of the table and also accepts a table identifier, in the form of com:[component].database.table.[name].
 
 ## Custom Collections
 
