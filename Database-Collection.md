@@ -1,5 +1,9 @@
 A collection can easily be retrieved from any database table.
 
+#### Table of contents
+- [Frontmatter](#frontmatter)
+- [Custom Collections](#custom-collections)
+
 ## Frontmatter
 A database collection can be simply defined by specifying the table where the collection should be retrieved from, for example:
 ```yaml
