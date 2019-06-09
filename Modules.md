@@ -2,6 +2,10 @@ Joomlatools Pages has build in support for Joomla modules.  Modules no longer ne
 
 Pages allows to dynamically inject content into any module position, can create modules on the fly and allows to define custom module positions. 
 
+#### Table of Contents
+* [Injecting in a module position](#injecting-in-a-module-position)
+* [Defining module positions ](#defining-module-positions)
+
 ## Injecting in a module position
 
 You can either create a "virtual" module and inject the content into the position you specify, or you can define a module name (which needs to exist in Joomla) and instantiate the module.
