@@ -16,7 +16,7 @@ See also: [URL's and Linking > Links](https://github.com/joomlatools/joomlatools
 ## Routing
 Routes are rules that map URL patterns to pages. They might be explicitly defined — like an exact URL pointing to an exact page — or they might contain variables to create dynamic routing rules. 
 
-See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) 
+See also: [URL's and Linking > Routes](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) 
 
 ## Redirecting
 
