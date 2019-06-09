@@ -42,7 +42,9 @@ To define a module position use the following syntax:
 
 where `[position]` is the name of the position and `[condition]` is an optional condition attribute that defines a more advanced condition as to when the placeholder should be rendered. The modules will not be rendered if there are no position defined.
 
-Only if the condition evaluates to TRUE the modules will be rendered. A condition uses position names and supports following logic operators: `+ | - | * | / | == | != | <> | < | > | <= | >= | and | or | xor`. For example
+Only if the condition evaluates to TRUE the modules will be rendered. A condition uses position names and supports following logic operators: `+ | - | * | / | == | != | <> | < | > | <= | >= | and | or | xor`. 
+
+For example
 
 ```html
 <html:modules position="sidebar" condition="sidebar >=2 and menu != 0">
