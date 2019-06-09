@@ -29,8 +29,8 @@
     * [[Modules]]
 * [[Data]]
 * [[URL's and Linking]]
-    * [[Pages]]
-    * [[Routing]]
+    * [[Links]]
+    * [[Routes]]
     * [[Redirects]]
 
 * [[Configuration]]
