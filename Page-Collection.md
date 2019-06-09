@@ -57,7 +57,7 @@ collection:
 
 The resulting collection source would be `webservice?http://example.com/foo/bar/one/two?query=test&more=value`.
 
-_Note_: URI template expressions need to be enclosed in an opening and closing brace (e.g. {var}). You can learn about all of the different features of URI templates by reading the [URI templates RFC][https://tools.ietf.org/html/rfc6570)
+_Note_: URI template expressions need to be enclosed in an opening and closing brace (e.g. {var}). You can learn about all of the different features of URI templates by reading the [URI templates RFC](https://tools.ietf.org/html/rfc6570)
 
 ## State
 
