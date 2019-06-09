@@ -24,4 +24,4 @@ The resulting URL would be `http://example.com/foo/bar/one/two?query=test&more=v
 For more info on using template URIs for webservice collections, please see: joomlatools/joomlatools-framework#262.
 
 ## Custom 
-The ability to create custom collections is provided through extending the [`ComPagesModelWebservice` class](https://github.com/joomlatools/joomlatools-pages/blob/44fd7e712ec4360617f08ced57f7dfefc3c0d710/code/site/components/com_pages/model/remote.php).
+To create custom webservice collections you need to extend the [`ComPagesModelWebservice` class](https://github.com/joomlatools/joomlatools-pages/blob/44fd7e712ec4360617f08ced57f7dfefc3c0d710/code/site/components/com_pages/model/remote.php).
