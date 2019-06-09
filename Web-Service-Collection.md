@@ -3,6 +3,7 @@ A collection can easily be retrieved from any URL.
 #### Table of contents
 - [Frontmatter](#frontmatter)
 - [Custom Collections](#custom-collections)
+- [Example](#example)
 
 ## Frontmatter
 A web service collection is defined by specifying the URL where the collection should be retrieved from, for example:
@@ -27,3 +28,7 @@ The resulting URL would be `http://example.com/foo/bar/one/two?query=test&more=v
 
 ## Custom Collections
 To create custom webservice collections you need to extend the [`ComPagesModelWebservice` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/webservice.php).
+
+## Example
+
+[todo]
