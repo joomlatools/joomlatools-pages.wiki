@@ -2,7 +2,8 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
-* [Filtering](*filtering)
+* [Source](#source)
+* [State](*state)
     * [Sorting](#sorting)
     * [Paginating](#paginating)
     * [Searching](#searching)
@@ -20,18 +21,18 @@ collection:
         sort: string, order
 ```
 
-### Source
 A collection can be retrieved from various sources:
 1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be created from one or more data files in the filesystem. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created from any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created from any URL as long as the URL returns structured data.
 
-#### Source URL
 
-The source string is a url of the format collection?query and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
+## Source
 
-For example:
+The source string is a url of the format collection[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
+
+### URI Templates
 
 ```yaml
 collection:
@@ -56,11 +57,9 @@ collection:
 
 The resulting collection source would be `webservice?http://example.com/foo/bar/one/two?query=test&more=value`.
 
-Note: URI template expressions need to be enclosed in an opening and closing brace (e.g. {var}). You can learn about all of the different features of URI templates by reading the [URI templates RFC][https://tools.ietf.org/html/rfc6570)
+_Note_: URI template expressions need to be enclosed in an opening and closing brace (e.g. {var}). You can learn about all of the different features of URI templates by reading the [URI templates RFC][https://tools.ietf.org/html/rfc6570)
 
-The query parameters of the source are used to configure the collection object on the fly and are injected when the collection object is instantiated. For more info about the specific config options for each collection please check the collection documentation.
-
-## Filtering 
+## State
 
 The following state properties are available for each collection source, some collection sources define additional state properties that you can use to filter the collection.
 
