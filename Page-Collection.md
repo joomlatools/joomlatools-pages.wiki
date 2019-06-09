@@ -25,7 +25,7 @@ collection:
 
 - **Source**: The source string is a url of the format identifier[?query]. The identifier defines the collection name of for custom collections the object identifier. The query is optional, not every collection supports it. 
 
-- **State**:  The state is an associative array that allows to filter the collection to retrieve a specific subset of the items. Each collection has specific state options. 
+- **State**:  The state is an associative property array that allows to filter the collection to retrieve a specific subset of the items. 
 
 ## Source
 
@@ -71,7 +71,7 @@ _Note_: URI template expressions need to be enclosed in an opening and closing b
 
 ## State
 
-The following state properties are available for each collection source, some collection sources define additional state properties that you can use to filter the collection.
+The following state properties are available for each collection, some collections define additional state properties that you can use to filter the collection.
 
 * **limit**: the pagination limit
 * **offset**: the pagination offset
