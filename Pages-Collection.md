@@ -1,7 +1,6 @@
 **Table of Contents**
 * [Definition](#definition)
 * [Ordering](#ordering)
-* [Templates](#templates)
 * [Methods](#methods)
 * [Example](#example-2)
 
