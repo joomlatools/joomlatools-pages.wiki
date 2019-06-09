@@ -36,8 +36,7 @@ collection:
 ### Page
 The page option sets the default global properties for all the pages in the collection. For example, it sets the default layout or visibility state for all pages in the collection.
 
-#### Layout
-The layout allows you to specify the layout that should be used for each of the pages returned. The layout is only used if the page doesn't have it's own layout defined.
+* **Layout**: The layout allows you to specify the layout that should be used for each of the pages returned. The layout is only used if the page doesn't have it's own layout defined.
 
 ## Ordering
 By default, files and folders are sorted alphabetically. But if you want to set a custom order for your files and folders, all you need is a `.order.[format]` file. Inside this file, you can specify the order of all the data files of a folder.
