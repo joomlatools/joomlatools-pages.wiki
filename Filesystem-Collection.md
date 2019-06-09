@@ -3,7 +3,7 @@ The filesystem collection allows you to easily retrieve data from any path in th
 #### Table of contents
 - [Frontmatter](#frontmatter)
 - [Custom Collections](#custom-collections)
-- [Example][#example)
+- [Example](#example)
 
 ## Frontmatter
 A filesystem collection can be defined easily by specifying the path where the collection should be retrieved from, for example:
