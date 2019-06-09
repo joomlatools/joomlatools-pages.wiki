@@ -3,6 +3,7 @@ The filesystem collection allows you to easily retrieve data from any path in th
 #### Table of contents
 - [Frontmatter](#frontmatter)
 - [Custom Collections](#custom-collections)
+- [Example]
 
 ## Frontmatter
 A filesystem collection can be defined easily by specifying the path where the collection should be retrieved from, for example:
@@ -30,3 +31,9 @@ See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 ## Custom Collections
 
 To create custom filesystem collections you need to extend the [`ComPagesModelFilesystem` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/filesystem.php).
+
+## Example
+
+## Example
+
+[todo]
