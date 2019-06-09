@@ -23,5 +23,6 @@ If the path starts with `data://` it will be loaded through the data registry. I
 
 See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
-## Custom 
-The ability to create filesystem collections is provided through extending the `ComPagesModelFilesystem` class. See: https://github.com/joomlatools/joomlatools-pages/blob/0ade451702a23f5c6f5753564883cc1c1261ed72/code/site/components/com_pages/model/filesystem.php
+## Custom Collections
+
+To create custom filesystem collections you need to extend the [`ComPagesModelFilesystem` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/filesystem.php).
