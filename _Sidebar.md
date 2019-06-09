@@ -26,6 +26,7 @@
     * [[Partials]]
     * [[Functions]]
     * [[Helpers]]
+    * [[Modules]]
 * [[Data]]
 * [[URL's and Linking]]
     * [[Linking]]
