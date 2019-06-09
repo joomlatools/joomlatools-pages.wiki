@@ -12,7 +12,7 @@
     * Metadata
         * [[OpenGraph]]
 
-* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
+* [Collections](https://github.com/joomlatools/joomlatools-pages/wiki/Collections)
     * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
     * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
     * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
