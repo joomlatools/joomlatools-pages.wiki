@@ -1,7 +1,6 @@
 **Table of Contents**
 * [Frontmatter](#frontmatter)
 * [Ordering](#ordering)
-* [Methods](#methods)
 * [Example](#example-2)
 
 A pages collection defines a list of pages based on a path and additional state filters. If you want to create a blog, a page collection is just what you need.
