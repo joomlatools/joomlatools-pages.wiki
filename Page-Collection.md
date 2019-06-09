@@ -25,7 +25,7 @@ collection:
 
 ## Source
 
-The source string is a url of the format identifier[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
+The source string is a url of the format identifier[?query]. The query is optional and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
 
 ### Identifier
 
