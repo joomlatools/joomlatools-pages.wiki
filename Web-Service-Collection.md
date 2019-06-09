@@ -1,5 +1,9 @@
 A collection can easily be retrieved from any URL.
 
+#### Table of contents
+- [Frontmatter](#frontmatter)
+- [Custom Collections](#custom-collections)
+
 ## Frontmatter
 A web service collection can be simply defined by specifying the URL where the collection should be retrieved from, for example:
 ```yaml
