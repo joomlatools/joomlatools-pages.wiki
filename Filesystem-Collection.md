@@ -22,8 +22,8 @@ collection:
 ```
 The resulting source would be filesystem?path=data://foo/bar/one/`.
 
-### Data path
-If the path starts with `data://` it will be loaded through the data registry. If not the file will be loaded directly.
+### Query path
+If the `path` starts with `data://` it will be loaded through the data registry. If not the file will be loaded directly.
 
 See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
