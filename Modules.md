@@ -6,9 +6,11 @@ Pages can create custom module positions, allows to dynamically inject content i
 * [Injecting in a module position](#injecting-in-a-module-position)
    * [Creating a virtual module](#creating-a-virtual-module)
    * [Instantiating a Joomla module](#instantiating-a-joomla-module)
+   * [Module parameters](#module-parameters)
 * [Defining module positions ](#defining-module-positions)
    * [Using conditions](#using-conditions)
    * [Wrapping modules](#wrapping-modules)
+   * [Modules parameters](#modules-parameters)
 
 ## Injecting in a module position
 
@@ -36,7 +38,7 @@ To instantiate an installed Joomla module use the following syntax:
 
 where `[position]` is the name of the position and `[name]` is the module name to be created. 
 
-### Module Parameters
+### Specifying Parameters
 
 The `<ktml:module>` syntax allows to define additional module parameters as xml-style attributes. 
 
@@ -102,7 +104,7 @@ If you want to wrap the modules inside a html element to apply additional stylin
 
 The `<ktml:modules:content>`element will be replaced with the modules, and it allows you to wrap the modules with additional html that only be rendered if the sidebar contains at least two modules.
 
-### Modules Attributes
+### Specifying Parameters
 
 The `<ktml:module>`syntax allows to define additional module parameters as xml-style attributes. 
 
