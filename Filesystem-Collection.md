@@ -19,7 +19,9 @@ collection:
 The resulting source would be filesystem?path=data://foo/bar/one/`.
 
 ### Data path
-If the path starts with `data://` it will be loaded through the data registry. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
+If the path starts with `data://` it will be loaded through the data registry. If not the file will be loaded directly.
+
+See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
 ## Custom 
 The ability to create filesystem collections is provided through extending the `ComPagesModelFilesystem` class. See: https://github.com/joomlatools/joomlatools-pages/blob/0ade451702a23f5c6f5753564883cc1c1261ed72/code/site/components/com_pages/model/filesystem.php
