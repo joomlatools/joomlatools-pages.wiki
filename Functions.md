@@ -1,5 +1,10 @@
 Joomlatools Pages comes out-of-the-box with template functions that help you to easily customise your template. Functions are only supported for `php` templates. Of course, you can, however, use any PHP function in your templates. 
 
+#### Table of contents
+- [page()](#page)
+- [collection()](#collection) 
+- [attributes()](#attributes)
+
 ## page()
 
 The `page()` template function allows you to retrieve a page object which contains the page [properties](#properties) such as title, content, layout, etc.
