@@ -11,7 +11,7 @@ Pages are a literal representation of your site’s URL structures. Each Page li
 
 Each page has its own slug, in a hierarchical structure, the slugs of each page are combined to create the page URL.
 
-See also: [URL's and Linking > Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Links) 
+See also: [URL's and Linking > Links](https://github.com/joomlatools/joomlatools-pages/wiki/Links) 
 
 ## Routing
 Routes are rules that map URL patterns to pages. They might be explicitly defined — like an exact URL pointing to an exact page — or they might contain variables to create dynamic routing rules. 
