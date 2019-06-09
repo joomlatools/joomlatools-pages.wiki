@@ -1,6 +1,6 @@
-Joomlatools Pages has build in support for Joomla modules, with Pages Modules no longer need to instantiate and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
+Joomlatools Pages has build in support for Joomla Modules, with Pages modules no longer need to instantiate and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
 
-Pages can create module positions on the fly, allows to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
+Pages can create module positions, allows to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
 
 #### Table of Contents
 * [Injecting in a module position](#injecting-in-a-module-position)
