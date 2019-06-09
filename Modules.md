@@ -10,7 +10,7 @@ Pages can create custom module positions, allows to dynamically inject content i
 * [Defining module positions ](#defining-module-positions)
    * [Using conditions](#using-conditions)
    * [Wrapping modules](#wrapping-modules)
-   * [Modules parameters](#modules-parameters)
+   * [Position parameters](#position-parameters)
 
 ## Injecting in a module position
 
@@ -104,9 +104,9 @@ If you want to wrap the modules inside a html element to apply additional stylin
 
 The `<ktml:modules:content>`element will be replaced with the modules, and it allows you to wrap the modules with additional html that only be rendered if the sidebar contains at least two modules.
 
-### Specifying Parameters
+### Position parameters
 
-The `<ktml:module>`syntax allows to define additional module parameters as xml-style attributes. 
+The `<ktml:module>`syntax allows to define additional position parameters as xml-style attributes. 
 
 #### Style
 
