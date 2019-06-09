@@ -38,7 +38,7 @@ Out of the box Pages offers support different collections. It's also possible to
 
 ### Query 
 
-The source query is optional and offer support for the [URI template standard](https://tools.ietf.org/html/rfc6570). Query template place holders are replaced with state variables to generate the source url.
+The source query is optional and makes use of [URI template standard](https://tools.ietf.org/html/rfc6570). Query template place holders are replaced with state variables to generate the source url.
 
 ```yaml
 collection:
