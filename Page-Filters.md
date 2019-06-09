@@ -2,8 +2,7 @@ Joomlatools Pages comes with page filters which allow you to process the content
 
 **Contents**
 * [Inline partial](#inline-partial)
-* [Modules](#modules)
-* [Plugins](#plugins)
+* [Content Plugins](#content-plugins)
 * [Table of contents](#table-of-contents)
 * [Code highlighter](code-highlighter)
 * [Multiple filters](multiple-filters)
@@ -21,18 +20,7 @@ Example:
 
 See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
-## Module
-This filter allows you to dynamically inject content into any Joomla module position or define your own module positions on the fly. You can create your own modules and module positions, or you can instantiate modules by name. 
-
-To insert your module, all you need to do is use the following code:
-
-`<ktml:module position="[position]">[content]</ktml:module>`
-
-where `[position]` is the name of the position and `[content]` is the content you wish to insert.
-
-*Note:* Module rendering is enabled by default and doesn't need to be added to the page filters.
-
-## Plugins
+## Content Plugins
 To pass content to the content plugins for processing, wrap the content in a `<ktml:plugins>[...]</ktml:plugins>` block. 
 
 Example:
