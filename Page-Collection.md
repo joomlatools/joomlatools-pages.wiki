@@ -25,11 +25,11 @@ collection:
 
 ## Source
 
-The source string is a url of the format identifier[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
+The source string is a url of the format identifier[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
 
 ### Identifier
 
-Out of the box Pages offers support for different collections. It's also possible to create your own custom collections.
+Out of the box Pages offers support different collections. It's also possible to create your own custom collections.
 
 1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be created from one or more data files in the filesystem. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
