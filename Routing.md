@@ -2,6 +2,7 @@
 - [Defining Routes](#defining-routes)
 - [Aliasing Routes](#aliasing-routes)
 - [Configuring Routes](#configuring-routes)
+- [The route() function](#the-route-function)
 
 ### Defining routes
 Routes are defined in the page frontmatter using the `route` property.
@@ -61,3 +62,6 @@ The character before the colon (the 'match type') is a shortcut for one of the f
 '' => '[^/.]++'
 ```
 *Note:* You can define your own expressions for each resolver using the `types` resolver config option.
+
+## The route() function
+
