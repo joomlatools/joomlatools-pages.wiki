@@ -10,7 +10,6 @@ collection:
 
 The `table` parameter defines the name of the table and also accepts a table identifier.
 
-## Custom 
-The ability to create custom collections is provided through extending the `ComPagesModelDatabase` class.
+## Custom Collections
 
-See: https://github.com/joomlatools/joomlatools-pages/blob/c3e516af66532aae19ab7d561aea0bea70196ab6/code/site/components/com_pages/model/database.php
+To create custom filesystem collections you need to extend the [`ComPagesModelDatabase` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/database.php).
