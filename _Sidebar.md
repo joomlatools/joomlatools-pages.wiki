@@ -29,7 +29,7 @@
     * [[Modules]]
 * [[Data]]
 * [[URL's and Linking]]
-    * [[Linking]]
+    * [[Pages]]
     * [[Routing]]
     * [[Redirects]]
 
