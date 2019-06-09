@@ -3,6 +3,8 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
 #### Table of Contents
 * [Frontmatter](#fontmatter)
 * [Source](#source)
+   * [Identifier](#identifier)
+   * [Query](#query)
 * [State](*state)
     * [Sorting](#sorting)
     * [Paginating](#paginating)
@@ -21,18 +23,22 @@ collection:
         sort: string, order
 ```
 
-A collection can be retrieved from various sources:
+## Source
+
+The source string is a url of the format identifier[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
+
+### Identifier
+
+Out of the box Pages offers support for different collections. It's also possible to create your own custom collections.
+
 1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be created from one or more data files in the filesystem. See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created from any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created from any URL as long as the URL returns structured data.
 
+### Query 
 
-## Source
-
-The source string is a url of the format collection[?query] and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to source that replace template place holders with state variables.
-
-### URI Templates
+The source query is optional and offer support for the [URI template standard](https://tools.ietf.org/html/rfc6570). Query template place holders are replaced with state variables to generate the source url.
 
 ```yaml
 collection:
