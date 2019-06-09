@@ -23,6 +23,10 @@ collection:
         sort: string, order
 ```
 
+- **Source**: The source string is a url of the format identifier[?query]. The identifier defines the collection name of for custom collections the object identifier. The query is optional, not every collection supports it. 
+
+- **State**:  The state is an associative array that allows to filter the collection to retrieve a specific subset of the items. Each collection has specific state options. 
+
 ## Source
 
 The source string is a url of the format identifier[?query]. The query is optional and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
