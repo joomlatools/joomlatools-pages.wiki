@@ -67,14 +67,6 @@ But if we want the home page to go first, we could create a file called `.order.
 - folder1
 - folder2
 ```
-
-## Methods
-
-It's possible to only retrieve the folders and not the pages by calling `getFolders()` on the returned entity. Example: 
-```
-collection('pages', ['recurse' => true])->getFolders()
-```
-
 ## Example
 The following example will render a list of the titles of the different posts. The files are fetched from the same folder as the page.
 ```
