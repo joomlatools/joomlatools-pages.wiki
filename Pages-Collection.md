@@ -28,7 +28,6 @@ collection:
 ### State
 
 * **category**: return pages from a specific category only. By default, the category is the name of the folder the pages are nested in.
-* **sitemap**: if true, the page will only return pages that have sitemap set to 'true'. This is used to create a sitemap.
 * **path**: the base path to use for the collection, default is the path where the collection is defined in.
 * **visible**: Indicates if the page should appear in the navigation or not
 * **recurse**: Recurse child folders, default 1
