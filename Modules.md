@@ -57,7 +57,7 @@ For example
 If you want to wrap the modules inside a html element to apply additional styling you can for example do the following: 
 
 ```html
-<html:modules position="sidebar" condition="sidebar >= 2">
+<khtml:modules position="sidebar" condition="sidebar >= 2">
 <div class="modules">   
    <ktml:modules:content>
 </div>
