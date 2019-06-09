@@ -1,5 +1,13 @@
 Pages are a literal representation of your site’s URL structures. Each Page lives in a hierarchy among other Pages. Together they form a logical tree structure made of parents, children, and siblings.
 
+#### Table of Contents
+* [Structure](#structure)
+* [Slugs](#slugs)
+* [Format](#format)
+* [Canonical](#canonical)
+
+## Structure
+
 Each page has its own slug, in a hierarchical structure, the slugs of each page are combined to create the page URL. Example:
 
 ````
