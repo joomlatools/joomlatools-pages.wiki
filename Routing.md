@@ -16,7 +16,7 @@ route:  the-page-route
 *Note:* If the route property is not defined, the default route will be set to the absolute path of the page.
 
 ### Aliasing routes
-Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the [canonical URL](https://github.com/joomlatools/joomlatools-pages/wiki/How-URLs-Work#canonical-url) for the page.
+Multiple routes can be defined for the same page. The first route is considered as the canonical route and is used to create the [canonical URL](https://github.com/joomlatools/joomlatools-pages/wiki/URL%27s-and-Linking#canonical) for the page.
 
 ```
 route:
