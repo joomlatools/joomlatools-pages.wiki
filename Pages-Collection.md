@@ -6,7 +6,7 @@
 
 A pages collection defines a list of pages based on a path and additional state filters. If you want to create a blog, a page collection is just what you need.
 
-## Definition
+## Frontmatter
 A collection is defined in the frontmatter of the page.
 ```yaml
 collection: 
