@@ -56,9 +56,7 @@ But if we want the home page to go first, we could create a file called `.order.
 - contact.html.md
 ```
 
-### Notes
-* The file types you can use for the order file are **YAML**, **JSON**, **INI**, **PHP**, and **XML**.
-* The page ordering is also not limited to files. You can order both files and folders.
+The file types you can use for the order file are **YAML**, **JSON**, **INI**, **PHP**, and **XML**. The page ordering is not limited to files. You can order both files and folders.
 
 #### Example:
 ```
