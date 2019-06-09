@@ -3,6 +3,7 @@ A collection can easily be retrieved from any database table.
 #### Table of contents
 - [Frontmatter](#frontmatter)
 - [Custom Collections](#custom-collections)
+- [Example]
 
 ## Frontmatter
 A database collection can be simply defined by specifying the table where the collection should be retrieved from, for example:
@@ -19,3 +20,5 @@ The `table` query parameter defines the name of the table and also accepts a tab
 ## Custom Collections
 
 To create custom filesystem collections you need to extend the [`ComPagesModelDatabase` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/database.php).
+
+## Example
