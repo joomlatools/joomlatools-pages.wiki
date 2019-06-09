@@ -16,7 +16,6 @@ collection:
         path: url, '.'
         visible: true
         category: string
-        sitemap: bool
         collection: bool
         year: int
         month: int
