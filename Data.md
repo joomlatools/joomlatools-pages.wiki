@@ -16,7 +16,7 @@ This powerful feature allows you to avoid repetition in your pages and templates
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
 Examples:
-* `data('company/team')` would load from `/joomlatools-files/data/company/team.json`
+* `data('company/team')` would load from `/data/company/team.json`
 * `data('http://myurl/company/team.json')` would load from this URL
 * `data('http://myurl/company/team', 'json')` would load from this URL
 
