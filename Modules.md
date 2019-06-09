@@ -87,8 +87,10 @@ A condition uses position names and supports following logic operators: `+ | - |
 For example
 
 ```html
-<html:modules position="sidebar" condition="sidebar >=2 and menu != 0">
+<html:modules position="sidebar" condition="sidebar >=2 and menubar != 0">
 ```
+
+Will only render the sidebar modules if there are at least 2 modules injected in the position and the menu position is not empty.
 
 ### Wrapping modules
 
