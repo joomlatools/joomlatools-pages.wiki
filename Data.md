@@ -6,6 +6,12 @@ Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) lo
 
 This powerful feature allows you to avoid repetition in your pages and templates and to set site-specific options without changing config.php.
 
+#### Table of contents
+- [Usage](#usage)
+- [Methods](#methods)
+- [Advanced](#advanced)
+- [Notes](#notes)
+
 ## Usage
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
@@ -49,7 +55,7 @@ Inspired by Jekyll you can not only load data from a single file but also data f
 
 Example: `data('company/members')` 
 
-If `/joomlatools-files/data/company/members/` exists, then all the files in the folder will be loaded and the data merged into one large data object. This also works if the data types are different so you can use different data file formats to create one data object.
+If `/data/company/members/` exists, then all the files in the folder will be loaded and the data merged into one large data object. This also works if the data types are different so you can use different data file formats to create one data object.
 
 ### List
 You can only load data from a list of locations, either a file or a folder.
@@ -62,7 +68,7 @@ All the files and folders will be loaded and appended into one big data object. 
 Inspired by [Jekyll Get](https://github.com/18F/jekyll-get), you can also alias an URL. We use a by-convention approach. Instead of using a config file, you just put the URL as the first line of the data file, the data in the URL will then be loaded.
 
 Example:
-In file `/joomlatools-files/data/company/team.json` add `http://myurl/company/team.json` on the first line.
+In file `/data/company/team.json` add `http://myurl/company/team.json` on the first line.
 
 Use with: `data('company/team')`
 
@@ -78,7 +84,7 @@ Example with YAML:
 - folderA
 - folderB
 ```
-## Frontmatter
+### Frontmatter
 It's possible to inject data dynamically in the page frontmatter. To do that use the following:
 
 * `data://path/to/folder` will fetch the complete data array and inject it, while
