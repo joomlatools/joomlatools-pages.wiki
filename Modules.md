@@ -1,16 +1,20 @@
 Joomlatools Pages has build in support for Joomla Modules, with Pages modules no longer need to instantiate and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
 
-Pages can create module positions, allows to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
+Pages can create custom module positions, allows to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
 
 #### Table of Contents
 * [Injecting in a module position](#injecting-in-a-module-position)
+   * [Creating a virtual module](#creating-a-virtual-module)
+   * [Instantiating a Joomla module](#instantiating-a-joomla-module)
 * [Defining module positions ](#defining-module-positions)
+   * [Using conditions](#using-conditions)
+   * [Wrapping modules](#wrapping-modules)
 
 ## Injecting in a module position
 
-You can either create a "virtual" module and inject the content into the position you specify, or you can define a module name (which needs to exist in Joomla) and instantiate the module.
+You can either create a "virtual" module and inject the content into the position you specify, or you can define a module name (which needs to exist in Joomla) and instantiate the module. The position to inject in can either be a position defined by your template or a [custom position](#defining-module-positions).
 
-### Creating a module
+### Creating a virtual module
 
 To create a module use the following syntax:
 
@@ -22,7 +26,7 @@ To create a module use the following syntax:
 
 where `[position]` is the name of the position and `[content]` is the content to be inserted.
 
-### Instantiating a module
+### Instantiating a Joomla module
 
 To instantiate an installed Joomla module use the following syntax:
 
@@ -30,13 +34,15 @@ To instantiate an installed Joomla module use the following syntax:
 <ktml:module position="[position]" name="[module]">
 ````
 
-where `[position]` is the name of the position and `[name]` is the module name to be created.
+where `[position]` is the name of the position and `[name]` is the module name to be created. 
 
-### Module Attributes
+### Module Parameters
+
+The `<ktml:module>` syntax allows to define additional module parameters as xml-style attributes. 
 
 #### Prepend
 
-By default modules are prepended to to the modules in the module position, to append a module add the `prepend` attribute and set it to FALSE. For example:
+By default modules are prepended to to the modules in position, to append a module add the `prepend` attribute and set it to FALSE. For example:
 
 ````html
 <ktml:module position="[position]" name="[module]" prepend="false">
@@ -44,7 +50,7 @@ By default modules are prepended to to the modules in the module position, to ap
 
 #### Style
 
-The [module chrome](https://docs.joomla.org/Module_chrome) can be defined through the style attribute. 
+The [module chrome](https://docs.joomla.org/Module_chrome) can be defined through the `style` attribute. 
 
 ````html
 <ktml:module position="[position]" name="[module]" style="[style]"> 
@@ -56,7 +62,7 @@ _Note:_ If the modules position has it's own style defined the module style will
 
 #### Custom
 
-Custom module parameters can be defined as attributes, for example:
+Module parameters can be defined as custom attributes, for example:
 
 ````html
 <ktml:module position="sidebar" name="menu" title="Side Menu" class="sidemenu" startlevel="1" endlevel="3">
@@ -98,6 +104,8 @@ The `<ktml:modules:content>`element will be replaced with the modules, and it al
 
 ### Modules Attributes
 
+The `<ktml:module>`syntax allows to define additional module parameters as xml-style attributes. 
+
 #### Style
 
 The [module chrome](https://docs.joomla.org/Module_chrome) can be defined through the style attribute. 
@@ -109,3 +117,7 @@ The [module chrome](https://docs.joomla.org/Module_chrome) can be defined throug
 Style can be a comma separate list of different chromes, the module will be wrapped in FIFO order, meaning that the first defined style becomes the inner wrapper, and the last defined style the outer wrapper. 
 
 _Note:_ If an individual module in the position has it's own style defined the modules style will not be applied. 
+
+#### Custom
+
+Custom module position attributes are passed to the [`onRenderModule` and `onAfterRenderModule` events](https://docs.joomla.org/Plugin/Events/Module) and can be used by plugins. For more information please refer to the plugin documentation of the specific module plugin for more information what parameters they support.
