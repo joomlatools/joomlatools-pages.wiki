@@ -16,11 +16,11 @@ The `data()` template function receives a relative path or URL to the data file 
 Examples:
 * `data('company/team')` would load from `/data/company/team.json`
 * `data('http://myurl/company/team.json')` would load from this URL
-* `data('http://myurl/company/team', 'json')` would load from this URL
+* `data('http://myurl/company/team')` would load from this URL
 
-A file type is only required when loading from an URL. Otherwise, it's handled transparently. In case the URL doesn't include a file type, it can be specified as the second argument of the data method.
+Data formats are handled transparently by Pages, they are discovered based on the data file extension or in case of a url discovered from the content type send by the server the url is requested from. 
 
-The `data` method returns a `ComPagesDataObject` which can be iterated in the template.
+The `data` method returns a [`ComPagesDataObject`](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/data/object.php) which can be iterated in the template.
 
 ### From an associative array
 It's possible to create a new data object from an associative array of data. 
