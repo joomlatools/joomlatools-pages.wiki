@@ -5,7 +5,7 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
 * [Source](#source)
    * [Identifier](#identifier)
    * [Query](#query)
-* [State](*state)
+* [State](#state)
     * [Sorting](#sorting)
     * [Paginating](#paginating)
     * [Searching](#searching)
