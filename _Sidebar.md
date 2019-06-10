@@ -28,7 +28,7 @@
     * [[Helpers]]
     * [[Modules]]
 * [[Data]]
-* [[URL's and Linking]]
+* [[URLs and Linking]]
     * [[Links]]
     * [[Routes]]
     * [[Redirects]]
