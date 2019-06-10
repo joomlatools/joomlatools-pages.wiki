@@ -1,4 +1,4 @@
-Joomlatools Pages comes out-of-the-box with template functions that help you to easily customise your template. Functions are only supported for `php` templates. Of course, you can, however, use any PHP function in your templates. 
+Joomlatools Pages comes out-of-the-box with template functions that help you to easily customise your template. Functions are only supported for the PHP engine. Of course, you can also use any PHP function in your templates. 
 
 #### Table of contents
 - [page()](#page)
