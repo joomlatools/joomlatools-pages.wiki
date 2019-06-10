@@ -2,9 +2,36 @@ Joomlatools Pages has its own template engine designed to make complex things si
 
 If you know even just a little PHP and HTML, you’ll understand the basics rather quickly.
 
-## Overview
+#### Table of contents
+- [Naming](#naming)
+- [Types](#types)
+   - [Page](#page)
+   - [Layout](#layout)
+   - [Partial](#partial)
+- [Functions](#functions)
+- [Helpers](#helpers)
+- [Modules](#modules)
 
-## Layouts
+## Naming
+
+A template name is a relative path and can include subfolders, example `file` or `'file/folder`. A template follows the same [naming conventions as the page](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming), and is auto-discovered. The specific template engine is loaded based on the filename suffix.
+
+The file extension should be the template format, suffixed with the template engine used to render the layout.
+
+* `template.html.php` (php engine)
+* `template.html.md` (markdown engine)
+
+## Types
+
+### Page
+
+A page is the fundamental building block of Joomlatools Pages and is a special type of template. This is where you write your content to be displayed in the frontend.
+
+By default, pages files are loaded from `/pages` directory.  They have the ability to create URLs based on how they are arranged in your folder tree.
+
+See also: [[Page]]
+
+### Layout
 
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
@@ -12,7 +39,11 @@ Layouts live in the `/layouts` directory. The convention is to have a base templ
 
 See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
-## Partials
+### Partial
+
+Partials are generally small and reusable chunks of template code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
+
+Partials can live anywhere. The convention is to have a base load them from the '/partials' directory, but you can include them anywhere you want. 
 
 See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
