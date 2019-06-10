@@ -56,9 +56,16 @@ $url = route(page());
 
 See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
 
-## state()
+## state() 
 
-[todo]
+The `state()` function gives you access to the active state. It returns a [`KModelStateInterface`](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/model/state/interface.php) object.
+
+Example:
+```
+state();
+```
+
+See also: [Collection > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state)
 
 ## attributes()
 
