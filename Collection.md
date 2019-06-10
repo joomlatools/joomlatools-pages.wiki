@@ -72,6 +72,8 @@ _Note_: URI template expressions need to be enclosed in an opening and closing b
 
 ## State
 
+The state is an associative property array that allows to filter the collection to retrieve a specific subset of the items.
+
 The following state properties are available for each collection, some collections define additional state properties that you can use to filter the collection.
 
 * **limit**: the pagination limit
