@@ -4,9 +4,10 @@ PHP caching is critical. You should run a PHP opcache and usercache in order to 
 
 A key consideration in the design of Pages has been to implement different caching techniques on different levels. There are 3 types of caching happening in Pages:
 
-1. [Object caching](#1-object-caching)
-2. [Template caching](#2-template-caching)
-3. [Http caching](#3-http-caching)
+#### Table of contents
+* [Object caching](#1-object-caching)
+* [Template caching](#2-template-caching)
+* [Http caching](#3-http-caching)
 
 ## 1. Object caching
 
