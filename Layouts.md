@@ -4,7 +4,6 @@ By default, layout files are loaded from `/layout` directory.
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
-* [Naming](#naming)
 * [Inheritance](#inheritance)
 
 ## Frontmatter
@@ -54,24 +53,6 @@ In some case you want to be able to change layout properties dynamically, for Th
 ```php
 <? page()->layout->header->image = "path/to/page.jpg ?>
 ```
-
-## Naming
-
-The layout is a relative path and can include subfolders. 
-
-Example:
-```yaml
-layout: file
-layout: folder/file
-```
-
-The layout follows the same [naming conventions as the page](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming), and is auto-discovered. The specific template engine is loaded based on the filename suffix.
-
-The file extension should be the layout format, suffixed with the template engine used to render the layout.
-
-* `mylayout.html.php` (php engine)
-* `mylayout.html.md` (markdown engine)
-
 ## Inheritance
 
 When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other.
