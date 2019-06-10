@@ -1,4 +1,4 @@
-A page is the fundamental building block of Joomlatools Pages. This is where you write your content to be displayed in the frontend.
+A page is the fundamental building block of Joomlatools Pages and is a special type of template. This is where you write your content to be displayed in the frontend.
 
 #### Table of contents
 - [Frontmatter](#frontmatter)
