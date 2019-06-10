@@ -56,7 +56,12 @@ $url = route(page());
 
 See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
 
+## state()
+
+[todo]
+
 ## attributes()
+
 The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute could be empty and you don't want to render its name. For example:
 ```html
 <a <?= attribute('class', $classes);?> <!-- if $classes is empty, it will not generate anything.-->
