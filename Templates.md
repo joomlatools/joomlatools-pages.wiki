@@ -1,4 +1,6 @@
-Joomlatools Pages has its own template engine designed to make complex things simple. It does most of the hard work when it comes to fetching, formatting, filtering, and displaying your content.  If you know even just a little PHP, you’ll understand the basics rather quickly.
+Joomlatools Pages has its own template engine designed to make complex things simple. It does most of the hard work when it comes to fetching, formatting, filtering, and displaying your content.  
+
+If you know even just a little PHP and HTML, you’ll understand the basics rather quickly.
 
 ## Overview
 
