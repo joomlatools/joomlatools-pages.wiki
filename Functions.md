@@ -32,7 +32,7 @@ Example:
 collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
-## The route() function
+## route() 
 
 If you want to generate a url for a page you can use the `route($page, $query = array(), $escape = false)`template function. The functions accepts three parameters:
 
