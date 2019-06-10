@@ -51,8 +51,17 @@ Data can be filtered by calling the `filter($key, $value = NULL)` method or `dat
 
 ### Flatten
 
-[todo]
+First level of a multi-dimensional data object can be flattened by calling `flatten($key_as_property = null)`
 
+If defined the `key_as_property` parameter will be added to each object being flattened and contain the key of the object in the array if it a named object.
+
+Example:
+
+````php
+foreach($list->flatten('product') as $item) {
+    echo $item->product;
+}
+````
 ## Advanced
 ### Folders
 Inspired by Jekyll you can not only load data from a single file but also data from all files in a folder.
