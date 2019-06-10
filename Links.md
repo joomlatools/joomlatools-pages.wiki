@@ -38,6 +38,16 @@ For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss
 See also: [Page > Naming > Content Types](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
 
 ## Canonical 
+
+A canonical URL is a technical solution for duplicate content. You might, for instance, have a post or product that is attached to two categories and exists under two URLs, like so:
+
+````
+https://example.com/black-shoes/black-and-red-shoes/
+https://example.com/red-shoes/black-and-red-shoes/
+````
+
+If these URLs are both for the same product, choosing one as the canonical URL tells Google and other search engines which one to show in the search results.
+
 A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URLs. Pages handles this out-of-the-box for you.
 
 See also: [Using Rel Canonical on All Pages for Duplicate Content Protection](http://www.thesempost.com/using-rel-canonical-on-all-pages-for-duplicate-content-protection/)
