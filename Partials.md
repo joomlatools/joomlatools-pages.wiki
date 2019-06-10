@@ -1,8 +1,13 @@
 Partials are generally small and reusable chunks of code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
-By default, you can import partials relative to the root pages folder (`joomlatools-pages/pages`). If you want to change this, you can easily configure the root folder in the `page://` locator.
+#### Table of contents
+- [The import() function](#the-import-function)
+- [Importing in a partial](#importing-in-a-partial)
+- [Importing a partial from a Joomla Template](#importing-from-a-joomla-template)
 
-The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
+## The import() function
+
+By default, you can import partials relative to the root pages folder `/pages`. The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
 
 The following partials are resolved against the root pages folder:
 
@@ -14,27 +19,25 @@ The following partials are resolved relative to the folder the partials is impor
 * `../file.html`
 * `../folder/file.html`
 
-## Importing a partial 
+## Importing in a partial
+
 Importing partials into other partials is as simple as:
 
 `<?= import('/partials/file'); ?>`
 
-If you want to have multiple partials in your `joomlatools-pages/pages` folder, you should have an individual folder for each partial. 
+If you want to have multiple partials in your `/pages` folder, you should have an individual folder for each partial. 
 
 #### Example:
 ```
-joomlatools-pages/
-  - pages/
-    - partial1/
-      - index.php
-    - partial2/
-      - index.php
+/partials
+  └──partial1.html.php
+  └── partial2.html.php
 ```
 
 To import the partials, use:
 ```
-<?= import('partial1'); ?>
-<?= import('partial2'); ?>
+<?= import('/partials/partial1'); ?>
+<?= import('/partials/partial2'); ?>
 ```
 ## Importing a partial from a Joomla Template
 
