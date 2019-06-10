@@ -7,10 +7,20 @@ This powerful feature allows you to avoid repetition in your pages and templates
 #### Table of contents
 - [The data() function](#the-data-function)
 - [Methods](#methods)
+   - [Shuffle](#shuffle)
+   - [Slice](#slice)
+   - [Filter](#filter)
+   - [Flatten](#flatten)
+   - [toString](#tostring)
 - [Advanced](#advanced)
 - [Notes](#notes)
 
 ## The data() function
+
+The  `data()` allow to create a data object, either loaded from a file path or url or created from an associative array you pass in.
+
+### From a path or url
+
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
 Examples:
@@ -32,10 +42,7 @@ Example:
     'dog' => 'bark'
 ]); ?>
 ```
-A non-associative array is not supported. This will be interpreted as an array of data locations.
-
-### Casting to a string
-You can cast a data object to a string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` 
+_Note:_ A non-associative will be interpreted as an array of data locations.
 
 ## Methods
 ### Shuffle
@@ -60,6 +67,11 @@ foreach($list->flatten('product') as $item) {
     echo $item->product;
 }
 ````
+
+### toString()
+
+You can cast a data object to a JSON string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` It will return a RFC4627-compliant JSON string, which may also be embedded into HTML.
+
 ## Advanced
 ### Folders
 Inspired by Jekyll you can not only load data from a single file but also data from all files in a folder.
