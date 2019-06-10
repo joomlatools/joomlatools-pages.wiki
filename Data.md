@@ -7,7 +7,7 @@ Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) lo
 This powerful feature allows you to avoid repetition in your pages and templates and to set site-specific options without changing config.php.
 
 #### Table of contents
-- [Usage](#usage)
+- [The data() function](#the-data-function)
 - [Methods](#methods)
 - [Advanced](#advanced)
 - [Notes](#notes)
