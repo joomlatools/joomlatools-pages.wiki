@@ -64,3 +64,8 @@ The character before the colon (the 'match type') is a shortcut for one of the f
 
 ## The route() function
 
+If you want to generate a url for a page you can use the `route($page, $query = array(), $escape = false)`template function. The functions accepts three parameters:
+
+- `$page`: A page path, or page object 
+- `$query`: Additional query parameters used to generate the url
+- `$escape`: If true, the url will be escaped, for example for use in javascript.
