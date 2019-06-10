@@ -15,7 +15,9 @@ Joomlatools Pages is a flat-file based component there is no database that under
  ├── product.html.php
  └── footer.html.php
 /data
-  └── products.yml
+  ├── products.yaml
+  └── footer.json
+
 /cache
 config.php
 ````
