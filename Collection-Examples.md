@@ -3,7 +3,10 @@
 - [Sitemap](#sitemap) 
 
 ## RSS feed 
-Joomlatools Pages has a built-in template for RSS feeds. To create your own feed, all you need to do is import the built-in template and define the collection for the pages you want to have included in the feed.
+Joomlatools Pages has a built-in template for RSS feeds. To create your own feed, create a page for the feed and import the built-in template and define the collection for the pages you want to have included in the feed.
+
+For example, to create a feed of all blog posts in the '/pages/blog' directory add following page `/pages/blog/index.rss.php`
+
 ```yaml
 ---
 title: My Site Blog 
@@ -23,7 +26,10 @@ visible: false
 ```
 
 ## Sitemap
-Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is import the built-in template.
+Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is create a page for the sitemap, import the built-in template and define the collection for the pages you want to have included in the sitemap.
+
+For example, to create a sitemap of all pages in your site, add following page `/pages/blog/index.rss.php`
+
 ```yaml
 ---
 title: Sitemap
