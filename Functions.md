@@ -99,8 +99,6 @@ See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages
 
 [todo]
 
-See also: [[Data]]
-
 ## slug()
 
 [todo]
