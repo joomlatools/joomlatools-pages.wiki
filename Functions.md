@@ -6,6 +6,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [route()](#route)
 - [state()](#state)
 - [attributes()](#attributes)
+- [helper()](#helper)
 
 ## page()
 
@@ -73,3 +74,9 @@ The `attributes()` template function allows you to generate HTML element attribu
 ```html
 <a <?= attribute('class', $classes);?> <!-- if $classes is empty, it will not generate anything.-->
 ```
+
+## helper()
+
+The `helper($identifier, $config = array())` template function allows to include template helpers, it accept a helper identifier and an optional array of config options for the helper. 
+
+See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
