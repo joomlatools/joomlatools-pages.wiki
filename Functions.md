@@ -90,7 +90,9 @@ See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages
 
 ## data()
 
-[todo]
+The `data($path)` template function allows to work with structured data in templates. It receives a relative path or URL to the data file that needs to be loaded.
+
+See also: [[Data]]
 
 ## slug()
 
