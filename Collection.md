@@ -95,7 +95,9 @@ It's also possible to retrieve the collection in random order by setting the ord
 
 ### Paginating
 
-A collection can be paginated using the `limit' and `offset` states. Offset defines the item to start from and limit the max amount of items to retrieve from the collection. By default limit will be set to the `List limit` that you have configured in the [Joomla global configuration](https://docs.joomla.org/Help39:Site_Global_Configuration).
+A collection can be paginated using the `limit` and `offset` states. Offset defines the item to start from and limit the max amount of items to retrieve from the collection. 
+
+By default limit will be set to the `List limit` that you have configured in the [Joomla global configuration](https://docs.joomla.org/Help39:Site_Global_Configuration).
 
 Example:
 ```
