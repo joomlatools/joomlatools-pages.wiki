@@ -12,7 +12,7 @@ This powerful feature allows you to avoid repetition in your pages and templates
 - [Advanced](#advanced)
 - [Notes](#notes)
 
-## Usage
+## The data() function
 The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
 
 Examples:
