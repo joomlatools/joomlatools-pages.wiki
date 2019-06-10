@@ -1,4 +1,4 @@
-Joomlatools Pages gives you a lot of flexibility to customise, lets you create a config file where you can define settings for caching, metadata, and more... These options can either be specified in a config.php file placed in your Pages root directory. 
+Joomlatools Pages gives you a lot of flexibility to customize how it builds your pages. These options can either be specified in a config.php file placed in your root directory. The config file defines settings for caching, metadata, and more...
 
 #### Table of Contents
 - [Caching Options](#caching-options)
