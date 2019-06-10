@@ -9,7 +9,7 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
     * [Sorting](#sorting)
     * [Paginating](#paginating)
     * [Searching](#searching)
-* [Template functions](#template functions)
+* [Template functions](#template-functions)
    * [The collection() function](#the-collection-function)
    * [The state() function](#the-state-function)
 
