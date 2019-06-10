@@ -1,5 +1,7 @@
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
+## Frontmatter
+
 A layout can either be a string value or an array. If it is a string, it is the relative path to the layout. In case of an array, an additional `path` property defines the layout path, the other properties are overrides for layout variables.
 
 If a layout is defined in the page front matter of a page, it is loaded from the `/layouts` folder. If no layout is defined, the default layout that is part of the component is loaded.
