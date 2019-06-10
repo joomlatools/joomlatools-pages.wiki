@@ -3,8 +3,8 @@ Layouts are templates that wrap around your content. They allow you to have the 
 By default, layout files are loaded from `/layout` directory.
 
 #### Table of Contents
-* [Naming](#naming)
 * [Frontmatter](#fontmatter)
+* [Naming](#naming)
 * [Inheritance](#inheritance)
 
 ## Frontmatter
