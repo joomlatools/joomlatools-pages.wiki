@@ -52,7 +52,7 @@ In this example we are loading the default layout and setting the `header` layou
 
 In some case you want to be able to change layout properties dynamically, for This example shows how you can change a layout property dynamically:
 
-```
+```php
 <? page()->layout->header->image = "path/to/page.jpg ?>
 ```
 
