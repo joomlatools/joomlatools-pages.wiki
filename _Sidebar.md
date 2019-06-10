@@ -22,7 +22,7 @@
        * [[XML Sitemap]]
    
 * [[Templates]]
-    * [[Layout]]
+    * [[Layouts]]
     * [[Partials]]
     * [[Functions]]
     * [[Helpers]]
