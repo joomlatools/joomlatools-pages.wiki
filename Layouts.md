@@ -1,17 +1,62 @@
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
+By default, layout files are loaded from `/layout` directory.
+
 #### Table of Contents
 * [Frontmatter](#fontmatter)
-* [Loading Layouts](#loading-layouts)
-* [File Naming](#file-naming)
+   * [Layout Frontmatter](#layout-frontmatter)
+* [Naming](#naming)
+* [Inheritance](#inheritance)
 
 ## Frontmatter
 
-A layout can either be a string value or an array. If it is a string, it is the relative path to the layout. In case of an array, an additional `path` property defines the layout path, the other properties are overrides for layout variables.
+The page frontmatter `layout` property specifies what layout is used for the page and contains the relative path to the layout.  If no layout is defined, the default layout that is part of the component is loaded.
 
-If a layout is defined in the page front matter of a page, it is loaded from the `/layouts` folder. If no layout is defined, the default layout that is part of the component is loaded.
+For example:
 
-## Loading layouts
+```yaml
+----
+layout: default
+name: Page
+title: The title of the page
+summary: A super duper summary for this page.
+---
+```
+
+### Layout Frontmatter 
+
+A layout can in itself also have a frontmatter, like with pages, layout properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using $[property].
+
+#### Setting layout properties
+
+It's possible to define the layout frontmatter through the page frontmatter. In that case an array needs to be used to specify the layout, an additional `path` property defines the layout path, the other properties are overrides for layout frontmatter properties.
+
+For example:
+
+```yaml
+----
+layout:
+    path: default
+    header:
+        image: path/to/image.jpg
+        class: header
+name: Page
+title: The title of the page
+summary: A super duper summary for this page.
+---
+```
+
+In this example we are loading the default layout and setting the `header` layout properties through the page frontmatter.
+
+#### Dynamically changing layout properties
+
+In some case you want to be able to change layout properties dynamically, for This example shows how you can change a layout property dynamically:
+
+```
+<? page()->layout->header->image = "path/to/page.jpg ?>
+```
+
+## Naming
 
 The layout is a relative path and can include subfolders. 
 
@@ -20,37 +65,35 @@ Example:
 layout: file
 layout: folder/file
 ```
-The layout follows the same naming conventions as the page, and is auto-discovered. The specific template engine is loaded based on the filename suffix.
 
-## File Naming
+The layout follows the same [naming conventions as the page](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming), and is auto-discovered. The specific template engine is loaded based on the filename suffix.
 
 The file extension should be the layout format, suffixed with the template engine used to render the layout.
 
-* `mypage.html.php` (php engine)
-* `mypage.html.md` (markdown engine)
+* `mylayout.html.php` (php engine)
+* `mylayout.html.md` (markdown engine)
 
-## Properties
-A layout can also have a frontmatter. The frontmatter becomes available as PHP variables in the layout.
+## Inheritance
 
-## Layout inheritance
-When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other. Each layout fits into another layout that it specifies. See: [How layouts work](https://jekyllrb.com/tutorials/convert-site-to-jekyll/#how-layouts-work).
+When a layout specifies another layout, it means the content of the first layout will be injected into the `ktml:content` tag of the second layout. As an analogy, think of [Russian dolls](https://en.wikipedia.org/wiki/Matryoshka_doll) that fit into each other.
 
 At the same time, the frontmatter of the layouts will be merged. If an inner layout specifies the same variable as an outer layout, the outer layout will receive the value defined in the inner layout. This allows to use the frontmatter to dynamically adjust the behavior of the outer layout.
 
-## Page Objects in Layouts
-In each layout, you can get the page object and its properties using the `page()` method. This example shows how you can change a layout property:
-```
-<? page()->layout->country = “Geneva” ?>
-```
-You can also make use of the `page()` and `collection()` functions.
+Layout inheritance is useful when you want to add something to an existing layout for a portion of pages on your site. A common example of this is articles, you might want a article to display the date and author but otherwise be identical to your default layout.
 
-Examples:
-```
-collection('pages , ['path' => '.', 'recursive' => true, 'limit' => 1])
-var_dump(page(‘.’));
-page(‘about’)->title
-```
+To achieve this you need to create another layout which specifies your original layout in front matter. For example this layout will live at `/layouts/article.html.php`:
 
-You can also add the page content to the layout using `$page->content`. The result will be the same as using `<ktml:content>`, which gets the currently rendered content from the template object.
+````php
+---
+layout: default
+---
+<p><?= Written by page()->author on date(page()->date)</p>
 
-**Note:** `<ktml:content>` gets the currently rendered content from the template object. It allows the current layout to decorate that content, and replace it back into the template object.
+<ktml:content>
+````
+
+`<ktml:content>` gets the currently rendered content from the template object. It allows the current layout to decorate that content, and replace it back into the template object.
+
+_Note:_ You can also add the page content to the layout using `page()->content`. The result will be the same as using `<ktml:content>`, which gets the currently rendered content from the template object.
+
+
