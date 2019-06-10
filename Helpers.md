@@ -17,3 +17,5 @@ Example:
 ```php
 <?= helper('paginator.pagination', ['show_limit' => false) ?>
 ````
+
+See also: [Collection > Paginating](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#paginating)
