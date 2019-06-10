@@ -32,9 +32,13 @@ Example:
 collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
 
-## route()
+## The route() function
 
-The 'route()' template function accepts either a absolute page path or a page object and will return a the fully qualified path or url for the page.
+If you want to generate a url for a page you can use the `route($page, $query = array(), $escape = false)`template function. The functions accepts three parameters:
+
+- `$page`: A page path, or page object 
+- `$query`: Additional query parameters used to generate the url
+- `$escape`: If true, the url will be escaped, for example for use in javascript.
 
 Example:
 
