@@ -2,3 +2,18 @@ Joomlatools Pages comes out-of-the-box with template helpers. A helper is a simp
 
 ### Pagination
 
+The `paginator.pagination` helper renders pagination. The helper will only return pagination if a collection has been defined in the page. 
+
+Example:
+
+```php
+<?= helper('paginator.pagination') ?>
+````
+
+If the `limit` is dynamic (not set in the collection state) a limit box will be rendered too, the limit box can be hidden by setting the additional 'show_limit' config option to `false`.
+
+Example:
+
+```php
+<?= helper('paginator.pagination', ['show_limit' => false) ?>
+````
