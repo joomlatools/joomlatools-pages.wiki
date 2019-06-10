@@ -1,13 +1,13 @@
-Joomlatools Pages has build in support for Joomla Modules, with Pages modules no longer need to instantiate and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
+Joomlatools Pages has built-in support for Joomla Modules, with Pages modules no longer need to be instantiated and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
 
-Pages can create custom module positions, allows to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
+Pages can create custom module positions, allowing you to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
 
 #### Table of Contents
 * [Injecting in a module position](#injecting-in-a-module-position)
    * [Creating a virtual module](#creating-a-virtual-module)
    * [Instantiating a Joomla module](#instantiating-a-joomla-module)
    * [Module parameters](#module-parameters)
-* [Defining module positions ](#defining-module-positions)
+* [Defining module positions](#defining-module-positions)
    * [Using conditions](#using-conditions)
    * [Wrapping modules](#wrapping-modules)
    * [Position parameters](#position-parameters)
@@ -44,7 +44,7 @@ The `<ktml:module>` syntax allows to define additional module parameters as xml-
 
 #### Prepend
 
-By default modules are prepended to to the modules in position, to append a module add the `prepend` attribute and set it to FALSE. For example:
+By default modules are prepended to to the modules in the module position, to append a module add the `prepend` attribute and set it to FALSE. For example:
 
 ````html
 <ktml:module position="[position]" name="[module]" prepend="false">
@@ -58,9 +58,9 @@ The [module chrome](https://docs.joomla.org/Module_chrome) can be defined throug
 <ktml:module position="[position]" name="[module]" style="[style]"> 
 ````
 
-Style can be a comma separate list of different chromes, the module will be wrapped in FIFO order, meaning that the first defined style becomes the inner wrapper, and the last defined style the outer wrapper. 
+Style can be a comma-separated list of different chromes, the module will be wrapped in FIFO order, meaning that the first defined style becomes the inner wrapper, and the last defined style the outer wrapper. 
 
-_Note:_ If the modules position has it's own style defined the module style will override this for this specific module.
+_Note:_ If the modules position has its own style defined the module style will override this for this specific module.
 
 #### Custom
 
@@ -104,11 +104,11 @@ If you want to wrap the modules inside a html element to apply additional stylin
 </ktml:modules>
 ```
 
-The `<ktml:modules:content>`element will be replaced with the modules, and it allows you to wrap the modules with additional html that only be rendered if the sidebar contains at least two modules.
+The `<ktml:modules:content>` element will be replaced with the modules, and it allows you to wrap the modules with additional HTML that will only be rendered if the sidebar contains at least two modules.
 
 ### Position parameters
 
-The `<ktml:module>`syntax allows to define additional position parameters as xml-style attributes. 
+The `<ktml:module>` syntax allows you to define additional position parameters as xml-style attributes. 
 
 #### Style
 
@@ -118,10 +118,10 @@ The [module chrome](https://docs.joomla.org/Module_chrome) can be defined throug
 <ktml:modules position="[position]" style="[style]"> 
 ````
 
-Style can be a comma separate list of different chromes, the module will be wrapped in FIFO order, meaning that the first defined style becomes the inner wrapper, and the last defined style the outer wrapper. 
+Style can be a comma-separated list of different chromes, the module will be wrapped in FIFO order, meaning that the first defined style becomes the inner wrapper, and the last defined style the outer wrapper. 
 
-_Note:_ If an individual module in the position has it's own style defined the modules style will not be applied. 
+_Note:_ If an individual module in the position has its own style defined the modules style will not be applied. 
 
 #### Custom
 
-Custom module position attributes are passed to the [`onRenderModule` and `onAfterRenderModule` events](https://docs.joomla.org/Plugin/Events/Module) and can be used by plugins. For more information please refer to the plugin documentation of the specific module plugin for more information what parameters they support.
+Custom module position attributes are passed to the [`onRenderModule` and `onAfterRenderModule` events](https://docs.joomla.org/Plugin/Events/Module) and can be used by plugins. For more information please refer to the plugin documentation of the specific module plugin for more information on what parameters they support.
