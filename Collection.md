@@ -9,7 +9,9 @@ Collections are simply a group of items. While each Item tends to be unique, Ite
     * [Sorting](#sorting)
     * [Paginating](#paginating)
     * [Searching](#searching)
-* [The collection() function](#the-collection-function)
+* [Template functions]
+   * [The collection() function](#the-collection-function)
+   * [The state() function](#the-state-function)
 
 ## Frontmatter
 A collection is defined in the frontmatter of the page.
@@ -110,7 +112,9 @@ Example:
 collection('pages', ['search' => 'published:1']);
 ```
 
-## The collection() function
+## Template functions
+
+### The collection() function
 
 If you want to retrieve a collection can use the `collection($source, $state)` function and it will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
 
@@ -124,3 +128,7 @@ collection('pages', ['limit' => 3, 'order' => 'shuffle');
 You can use the `collection()` function without any arguments to retrieve the active collection defined through the active page frontmatter, from any template or layout.
 
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
+
+### The state() function
+
+[todo]
