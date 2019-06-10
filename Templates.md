@@ -8,6 +8,8 @@ If you know even just a little PHP and HTML, you’ll understand the basics rath
 
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
+Layouts live in the `/layouts` directory. The convention is to have a base template called default.html and have other layouts inherit from this as needed.
+
 See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
 ## Partials
