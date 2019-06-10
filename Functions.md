@@ -3,6 +3,8 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 #### Table of contents
 - [page()](#page)
 - [collection()](#collection) 
+- [route()](#route)
+- [state()](#state)
 - [attributes()](#attributes)
 
 ## page()
