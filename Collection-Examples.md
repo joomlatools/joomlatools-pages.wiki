@@ -1,4 +1,6 @@
-
+#### Table of contents
+- [RSS feed](#rss-feed)
+- [Sitemap](#sitemap) 
 
 ## RSS feed 
 Joomlatools Pages has a built-in template for RSS feeds. To create your own feed, all you need to do is import the built-in template and define the collection for the pages you want to have included in the feed.
