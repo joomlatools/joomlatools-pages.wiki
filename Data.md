@@ -49,6 +49,10 @@ Data can be sliced by calling the `slice($offset, $length = NULL)` method or `da
 ### Filter
 Data can be filtered by calling the `filter($key, $value = NULL)` method or `data('testimonials')->filter('image')` method. If only a key is specified, all items will be returned for which the key exists and is not NULL. If a value is set, the key will be matched against the value.
 
+### Flatten
+
+[todo]
+
 ## Advanced
 ### Folders
 Inspired by Jekyll you can not only load data from a single file but also data from all files in a folder.
