@@ -43,13 +43,13 @@ If you want to generate a url for a page you can use the `route($page, $query = 
 Example:
 
 ```
-route('path/to/page');
+$url = route('path/to/page');
 ```
 
 or 
 
 ```
-route(page());
+$url = route(page());
 ```
 
 See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
