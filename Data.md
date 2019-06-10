@@ -1,6 +1,6 @@
 Data is structured content that you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
-By default, data files are loaded from `/data` data can also be loaded from any URL making data very flexible and powerful.
+By default, data files are loaded from `/data` directory, data can also be loaded from any URL making data very flexible and powerful.
 
 Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) located in the /data directory. 
 
