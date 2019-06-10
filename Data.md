@@ -52,9 +52,15 @@ Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffl
 Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. This method work in the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
 
 ### Filter
-Data can be filtered by calling the `filter($key, $value = NULL)` method or `data('testimonials')->filter('image')` method. 
+Data can be filtered by calling the `filter($key, $value = NULL)` method. If only a key is specified, all items will be returned for which the key exists and is not NULL. If a value is set, the key will be matched against the value.
 
-If only a key is specified, all items will be returned for which the key exists and is not NULL. If a value is set, the key will be matched against the value.
+Example:
+
+````php
+$data = data('product')->filter('image')
+````
+
+In this example, all products that have an image will be returned.
 
 ### Flatten
 
