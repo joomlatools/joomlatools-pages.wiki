@@ -128,7 +128,7 @@ See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pag
 
 ## The state() function
 
-The `state()` function gives you access to the active collection state. It returns a [`KModelStateInterface`](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/model/state/interface.php) object.
+The `state()` function allow to access the active collection state. It returns a [`KModelStateInterface`](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/model/state/interface.php) object.
 
 Example:
 ```
