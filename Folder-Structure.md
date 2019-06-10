@@ -87,3 +87,9 @@ The cache folder is used to store temporary cached files that are automatically 
 This folder should not be used to store any user data, as it is routinely flushed of all data.
 
 See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching)
+
+### config.php
+
+Joomlatools Pages gives you a lot of flexibility to customize how it builds your pages. These options can either be specified in a config.php file placed in your root directory. The config file defines settings for caching, metadata, and more... 
+
+See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
