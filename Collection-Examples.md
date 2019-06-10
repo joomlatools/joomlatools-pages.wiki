@@ -1,6 +1,6 @@
 #### Table of contents
-- [RSS feed](#rss-feed)
-- [Sitemap](#sitemap) 
+- [RSS Feed](#rss-feed)
+- [XML Sitemap](#xml-sitemap) 
 
 ## RSS feed 
 Joomlatools Pages has a built-in template for RSS feeds. To create your own feed, create a page for the feed and import the built-in template and define the collection for the pages you want to have included in the feed.
@@ -25,10 +25,10 @@ visible: false
 <?= import('com:pages.pages.newsfeed.rss'); ?>
 ```
 
-## Sitemap
+## XML Sitemap
 Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is create a page for the sitemap, import the built-in template and define the collection for the pages you want to have included in the sitemap.
 
-For example, to create a sitemap of all pages in your site, add following page `/pages/blog/index.rss.php`
+For example, to create a sitemap of all pages in your site, add following page `/pages/sitemap.xml.php`
 
 ```yaml
 ---
