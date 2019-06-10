@@ -3,12 +3,12 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 #### Table of contents
 - [page()](#page)
 - [collection()](#collection) 
+- [data()](#data)
 - [route()](#route)
 - [state()](#state)
 - [attributes()](#attributes)
 - [helper()](#helper)
 - [date()](#date)
-- [data()](#data)
 - [slug()](#slug)
 
 ## page()
@@ -19,8 +19,8 @@ You can use the `page()` function to target the current page or any active page.
 
 Examples: 
 ```php
-page()->title;                // Return the title of the current page.
-page('path/to/page')->title;  // Return the title of another page, not the current page.
+$title = page()->title;                // Return the title of the current page.
+$title = page('path/to/page')->title;  // Return the title of another page, not the current page.
 ```
 
 See also: [[Page]]
@@ -35,8 +35,19 @@ See also: [Page > Collection](https://github.com/joomlatools/joomlatools-pages/w
 
 Example:
 ```
-collection('pages', ['limit' => 3, 'order' => 'shuffle');
+$collection = collection('pages', ['limit' => 3, 'order' => 'shuffle');
 ```
+
+## data()
+
+The `data($path)` template function allows to work with structured data in templates. It receives a relative path or URL to the data file that needs to be loaded.
+
+Example:
+```
+$data = data('company/team');
+```
+
+See also: [[Data]]
 
 ## route() 
 
@@ -66,7 +77,7 @@ The `state()` function gives you access to the active state. It returns a [`KMod
 
 Example:
 ```
-state();
+$state = state();
 ```
 
 See also: [Collection > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state)
@@ -87,10 +98,6 @@ See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages
 ## date()
 
 [todo]
-
-## data()
-
-The `data($path)` template function allows to work with structured data in templates. It receives a relative path or URL to the data file that needs to be loaded.
 
 See also: [[Data]]
 
