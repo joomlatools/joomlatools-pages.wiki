@@ -128,4 +128,4 @@ See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pag
 
 ## The state() function
 
-[todo]
+The `state()` function gives you access to the active page state it returns a [`KModelStateInterface`](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/model/state/interface.php) and allows to access the state properties.
