@@ -12,9 +12,16 @@ See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages
 
 ## Partials
 
+See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
+
 ## Functions
+
+See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
 
 ## Helpers
 
+See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
+
 ## Modules
 
+See also: [Templates > Modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules)
