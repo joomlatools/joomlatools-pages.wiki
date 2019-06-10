@@ -1,6 +1,6 @@
 
 
-## Creating an RSS feed 
+## RSS feed 
 Joomlatools Pages has a built-in template for RSS feeds. To create your own feed, all you need to do is import the built-in template and define the collection for the pages you want to have included in the feed.
 ```yaml
 ---
@@ -20,7 +20,7 @@ visible: false
 <?= import('com:pages.pages.newsfeed.rss'); ?>
 ```
 
-## Creating the sitemap
+## Sitemap
 Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is import the built-in template.
 ```yaml
 ---
@@ -46,7 +46,6 @@ title: My Page
 robots: noindex
 ---
 ```
-
 
 If you wish to define robots in your metadata you need to define it as an array
 ```yaml
