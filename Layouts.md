@@ -10,7 +10,7 @@ By default, layout files are loaded from `/layout` directory.
 
 ## Frontmatter
 
-The page frontmatter `layout` property specifies what layout is used for the page and contains the relative path to the layout.  If no layout is defined, the default layout that is part of the component is loaded.
+The page frontmatter `layout` property specifies what layout is used for the page and contains the relative path to the layout.  If no layout is defined, the build-in default layout is loaded.
 
 For example:
 
