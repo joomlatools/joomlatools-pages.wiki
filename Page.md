@@ -1,6 +1,6 @@
 A page is the fundamental building block of Joomlatools Pages and is a special type of template. This is where you write your content to be displayed in the frontend. 
 
-By default, pages files are loaded from `/pages` directory.  They have the ability to create URLs based on how they are arranged in your folder tree.
+By default, pages files are loaded from the `/pages` directory.  They have the ability to create URLs based on how they are arranged in your folder tree.
 
 #### Table of contents
 - [Frontmatter](#frontmatter)
@@ -12,7 +12,7 @@ The headers (alternatively known as frontmatter) at the top of a page are comple
 
 The page frontmatter contains useful information about your page such as the `title`, `description`, `layout`, and so on.  The frontmatter block begins and ends with triple-dashed lines (`---`).
 
-Page properties are defined in the front matter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`.
+Page properties are defined in the frontmatter using YAML. All properties are lowercase and are accessible in the page templates using `$[property]`.
 
 #### Default properties
 
@@ -48,7 +48,7 @@ collection: false
 direction: rtl
 ---
 ```
-All the frontmatter properties are available as variables in the page except for the the `layout` property which is used to load the layout of the page.
+All the frontmatter properties are available as variables in the page except for the `layout` property which is used to load the layout of the page.
 
 #### Custom properties
 
@@ -60,10 +60,10 @@ This is used to render a page. By default, the built-in default layout is used. 
 See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
 ### Name
-The name of the page used for example to generate a menu. The name should be one or two words maximum. By default, the name is created from the slug.
+The name of the page used for example to generate a menu item. The name should be one or two words maximum. By default, the name is created from the slug.
 
 ### Title
-The title of the page used in html document metadata, and for [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) metadata.
+The title of the page used in the HTML document metadata, and for [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) metadata.
 
 ### Summary
 The summary of the page. If no metadata description is defined the summary will be used for the metadata description.
@@ -180,13 +180,11 @@ Possible values:
 * `rtl` : right-to-left
 * `ltr` : left-to-right
 
-Note: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
+_Note_: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
 ## The page() function
 
 If you want to get information about a page, you can use the `page()` template function. This method retrieves the page object which contains the page [properties](#properties) such as title, content, layout, etc.
-
-
 
 Examples: 
 ```php
