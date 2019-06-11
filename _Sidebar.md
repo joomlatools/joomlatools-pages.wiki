@@ -7,7 +7,6 @@
     * [[Folder Structure]]
     * [[Using Menus]]
 * [[Page]]
-    * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[Metadata]]
     * [[OpenGraph]]
@@ -20,6 +19,7 @@
     * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
    
 * [[Templates]]
+    * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
     * [[Layouts]]
     * [[Partials]]
     * [[Functions]]
