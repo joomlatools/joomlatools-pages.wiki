@@ -1,4 +1,4 @@
-Joomlatools Pages has a built-in debugger to help you understand errors and exceptions. To enable it, set the **Debug Joomla** configuration to **Yes**, and **Error Reporting** to _**_development_**_ in Joomla's global configuration.
+Joomlatools Pages has a built-in debugger to help you understand errors and exceptions. To enable it, set the **Debug Joomla** configuration to **Yes**, and **Error Reporting** to **development** in Joomla's global configuration.
 
 ![](https://www.joomlatools.com/images/developer/framework/xjoomlatools-framework-debugger.png.pagespeed.ic.HXtlnSnnI8.png)
 
