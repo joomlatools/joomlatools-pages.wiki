@@ -76,6 +76,10 @@ return array(
     'sites' => [
         '[*]' => JPATH_ROOT.'/sites/default'  
      ]
+
+     //Template
+     'template'        => 'protostar'
+     'template_config' => ['fluidContainer' => 1];
 );
 ```
 
@@ -250,3 +254,21 @@ To change the default root directory you can add the following to your configura
 ````
 
 See also: [Advanced > Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) 
+
+## Template Options
+
+### template
+
+The `template` setting can be used to define the Joomla template that should be used instead of relying on the configured template in Joomla. When set to FALSE no Joomla template will be used and the page will be rendered directly.
+
+````php
+'template' => 'protostar'
+````
+
+### template_config
+
+The `template_config` setting can be used to define the Joomla template configuration. If no template is defined the config will be applied to the active Joomla template.
+
+````php
+'template_config' => ['fluidContainer' => 1];
+````
