@@ -95,7 +95,7 @@ A date can be specified in different formats:
 * `M/D/Y H:M:S +/-T` (Hours, minutes, seconds, and timezone offset are optional)
 * `D-M-Y H:M:S +/-T` (Hours, minutes, seconds, and timezone offset are optional)
 
-Dates can be in different formats. The `m/d/y` or `d-m-y` formats are disambiguated by looking at the separator between the various components. If the separator is a slash (/), then the American `m/d/y` is assumed; whereas if the separator is a dash (`-`) or a dot (`.`), then the European `d-m-y` format is assumed.
+Dates can be in different formats. The `m/d/y` or `d-m-y` formats are disambiguated by looking at the separator between the various components. If the separator is a slash (`/`), then the American `m/d/y` is assumed; whereas if the separator is a dash (`-`) or a dot (`.`), then the European `d-m-y` format is assumed.
 
 For other formats see: [PHP DateTime Class](http://php.net/manual/en/class.datetime.php#datetime.constants.types)
 
