@@ -34,6 +34,4 @@ To create custom filesystem collections you need to extend the [`ComPagesModelFi
 
 ## Example
 
-## Example
-
 [todo]
