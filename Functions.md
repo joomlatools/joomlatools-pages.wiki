@@ -137,6 +137,7 @@ The value of content (which is This is my sample note) will be inserted into the
 
 Passing variables to includes is especially helpful when you want to hide away complex formatting from your Markdown content.
 
+See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
 ## date()
 
