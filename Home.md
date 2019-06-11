@@ -13,21 +13,21 @@ For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/intro
 
 A lot! Joomlatools Pages is more than just a static content generator, Pages:
 
-- ... includes a new PHP based template system, supporting hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
+- ... includes a new [PHP based template system](https://github.com/joomlatools/joomlatools-pages/wiki/Templates), supporting hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
 
-- ... offers a very simple and powerful way to use structured data files, with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
+- ... offers a very simple and powerful way to use [structured data files](https://github.com/joomlatools/joomlatools-pages/wiki/Data), with support for YAML, JSON, INI, PHP, XML and even MD (markdown).
 
-- ... can retrieve content from local (filesystem, database) and remote sources. Very easily get data out of any (Joomla) database table and or even from a headless CMS, or webservice.
+- ... can retrieve content from local (filesystem, database) and remote [sources](https://github.com/joomlatools/joomlatools-pages/wiki/Collection). Very easily get data out of any (Joomla) database table and or even from a headless CMS, or webservice.
 
-- ... can create modules on the fly and insert them into any module position defined by your template, Pages also makes it possible to define new module positions on the fly.
+- ... can create [modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules) on the fly and insert them into any module position defined by your template, Pages also makes it possible to define new module positions on the fly.
 
-- ... will automatically create Opengraph and Twitter meta data tags and add them to your page, helping to improve SEO.
+- ... will automatically create [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) and Twitter meta data tags and add them to your page, helping to improve SEO.
 
-- ... cures module-itis with a new mechanism for template overrides that lets you decorate the output in any component, on one or more Joomla pages, allowing to add modules or other content around the component's output.
+- ... cures module-itis with a new mechanism for template overrides that lets you [decorate the output in any component](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration), on one or more Joomla pages, allowing to add modules or other content around the component's output.
 
-- ... has advanced support for HTML caching, with out-of-the-box support for CDNs.
+- ... has advanced support for [HTTP caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching), with out-of-the-box support for CDNs.
 
-- ... has a completely re-built routing system to create internal links and handle both internal and external redirects.
+- ... has a completely re-built [routing system](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) to create internal links and handle both internal and external redirects.
 
 And best of all ... Pages **doesn't need a database** to work, everything happens through the filesystem.
 
