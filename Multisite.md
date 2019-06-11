@@ -24,21 +24,27 @@ For example to add an `example.com` and a `intranet.example.com` site you can us
 ````php
 <?php
 return array(
-    'sites' => [
-        '[www.]?example.com[*]'    => JPATH_ROOT.'/sites/site',
-        'intranet.exmample.com[*]' => JPATH_ROOT.'/sites/intranet'
+    'sites' => [ 
+        '[www.]?exmample.com/shop[*]' => JPATH_ROOT.'/sites/shop'
+        '[www.]?example.com[*]'       => JPATH_ROOT.'/sites/site',
+        'intranet.exmample.com[*]'    => JPATH_ROOT.'/sites/intranet'
     ],
 );
 ````
 
-Routes are resolved against the HOST + PATH information of the URL. The schema url should be omitted from the route, otherwise it will not resolve. 
+#### Rules
+
+- Routes are resolved in FIFO order. The first defined route is resolved first, if it cannot be resolved the next route is used, and so on.
+- Routes are resolved against the HOST + PATH information of the URL. The url schema eg, `http://` or `https://` should be omitted from the route, otherwise it will not resolve. 
 
 #### Wildcards
 
 - `[*]` will match up to the next trailing slash, it ensure that both `example.com`, `example.com/` and `example.com/path` are matched.
 - `[www]?` ensures that both `www.example.com` and `example.com` are matched.
 
-See also: [URLs and Linking > Routes > Match types](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#match-types)
+
+
+See also: [URLs and Linking > Routes > Match types](https://github.com/joomlatools/joomlatools-pages/wiki/Routes)
 
 _Note:_ You can add additional global configuration options to `configuration-pages.php`. You can still override the options per site in the sites `config.php` 
 
