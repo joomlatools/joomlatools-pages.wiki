@@ -15,7 +15,7 @@ A template file name defines both the format of the template as the rendering en
 
 A template file without a rendering engine is a static template and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
-### Formats
+## Formats
 
 Pages allows to render a template in multiple formats. For example, /blog.html.php could be a HTML template with a listing of the posts, and /blog.rss.php the RSS feed of the posts. 
 
@@ -34,7 +34,7 @@ Pages offers support for the following formats with their corresponding mime typ
 
 See also: [URL's and Linking > Pages](https://github.com/joomlatools/joomlatools-pages/wiki/URL%27s-and-Linking#pages)
 
-### Engines
+## Engines
 
 An optional second suffix defines the rendering engine that Pages should use to render the page. Out of the box Pages offers support for two rendering engines:
 
@@ -43,9 +43,9 @@ An optional second suffix defines the rendering engine that Pages should use to 
 
 Without a rendering engine the page content will be returned as is and will not be pre-processed. 
 
-### Types
+## Types
 
-#### Page
+### Page
 
 A page is the fundamental building block of Joomlatools Pages and is a special type of template. This is where you write your content to be displayed in the frontend.
 
@@ -53,7 +53,7 @@ By default, pages files are loaded from `/pages` directory.  They have the abili
 
 See also: [[Page]]
 
-#### Layout
+### Layout
 
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
@@ -61,7 +61,7 @@ Layouts live in the `/layouts` directory. The convention is to have a base templ
 
 See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
-#### Partial
+### Partial
 
 Partials are generally small and reusable chunks of template code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
