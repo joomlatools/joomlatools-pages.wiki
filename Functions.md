@@ -103,7 +103,7 @@ See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages
 
 The `import($path, $data = array())` template function allows to import a partial into a page or into another partial. For the sake of consistency it is best to place them in the `/partials` directory.
 
-### Locating partials
+#### Locating partials
 
 However you can import partials relative to the root pages folder `/pages`. The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
 
@@ -117,7 +117,7 @@ The following partials are resolved relative to the folder the partials is impor
 * `../file.html`
 * `../folder/file.html`
 
-### Passing variables 
+#### Passing variables 
 
 You can also pass variables to a partial. For example, suppose you have a partial called note.html in your `/partials` directory that contains this formatting:
 
