@@ -248,4 +248,4 @@ To change the default root directory you can add the following to your configura
     '[*]' => JPATH_ROOT.'/sites/default'  
 ]
 
-See also: [Page > Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) 
+See also: [Advanced > Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) 
