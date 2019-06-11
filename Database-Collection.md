@@ -19,7 +19,7 @@ The `table` query parameter defines the name of the table and also accepts a tab
 
 ## Custom Collections
 
-To create custom filesystem collections you need to extend the [`ComPagesModelDatabase` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/database.php).
+To create custom filesystem collections you need to extend the [`ComPagesModelDatabase`](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/database.php) class.
 
 ## Example
 
