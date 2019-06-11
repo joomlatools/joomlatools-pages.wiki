@@ -5,7 +5,7 @@ If you know even just a little PHP and HTML, you’ll understand the basics rath
 #### Table of contents
 - [Naming](#naming)
    - [Formats](#formats)
-   - [Engines)(#engines)
+   - [Engines](#engines)
 - [Types](#types)
    - [Page](#page)
    - [Layout](#layout)
