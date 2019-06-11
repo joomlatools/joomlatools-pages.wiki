@@ -13,7 +13,7 @@ collection:
 ```
 *Note:* `filesystem` is a shortcut for the `com:pages.model.filesystem` identifier
 
-The `path` parameter defines the location for the filesystem collection and can be templated using the template URI's standard. When a template URI is used, the model state will be used to expand the template URL, for example:
+The `path` parameter defines the location for the filesystem collection and can be templated using the template URIs standard. When a template URI is used, the model state will be used to expand the template URL, for example:
 ```yaml
 collection:
    source: filesystem?path=data://{+path}{/segments*}
