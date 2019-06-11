@@ -55,7 +55,7 @@ The team page is now accessible from `http://example.com/company/about/team` and
 
 If you want menu items to be added to your menu structure you still need to create menu items for the team and contact pages in the menu manager. 
 
-_Note: _Joomlatools Pages has build in support for the [Joomla breadcrumbs module](https://docs.joomla.org/Help39:Extensions_Module_Manager_Breadcrumbs). Any child pages that are not directly linked to will be auto-matically added to the breadcrumbs. 
+_Note:_ Pages has build in support for the [Joomla breadcrumbs module](https://docs.joomla.org/Help39:Extensions_Module_Manager_Breadcrumbs). Any child pages that are not directly linked to will be auto-matically added to the breadcrumbs. 
 
 ## Creating a Site Menu Item
 
