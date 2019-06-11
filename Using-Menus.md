@@ -35,7 +35,7 @@ You can also define the page as a subfolder as follows:
        └── index.html.php
 ```
 
-See also: [Page > File Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page#file-naming)
+See also: [Templates > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Templates#naming)
 
 ### Child Pages
 
