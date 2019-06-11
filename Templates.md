@@ -4,6 +4,8 @@ If you know even just a little PHP and HTML, you’ll understand the basics rath
 
 #### Table of contents
 - [Naming](#naming)
+   - [Formats](#formats)
+   - [Engines)(#engines)
 - [Types](#types)
    - [Page](#page)
    - [Layout](#layout)
@@ -15,7 +17,7 @@ A template file name defines both the format of the template as the rendering en
 
 A template file without a rendering engine is a static template and is not pre-processed. Pages support two types of rendering engines the default PHP Engine and the Markdown engine. 
 
-## Formats
+### Formats
 
 Pages allows to render a template in multiple formats. For example, /blog.html.php could be a HTML template with a listing of the posts, and /blog.rss.php the RSS feed of the posts. 
 
@@ -34,7 +36,7 @@ Pages offers support for the following formats with their corresponding mime typ
 
 See also: [URL's and Linking > Pages](https://github.com/joomlatools/joomlatools-pages/wiki/URL%27s-and-Linking#pages)
 
-## Engines
+### Engines
 
 An optional second suffix defines the rendering engine that Pages should use to render the page. Out of the box Pages offers support for two rendering engines:
 
