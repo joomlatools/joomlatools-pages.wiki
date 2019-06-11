@@ -68,7 +68,7 @@ See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages
 
 Partials are generally small and reusable chunks of template code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and <abbr title="Don't repeat yourself">DRY</abbr>.
 
-Partials can live anywhere. For the sake of consistency, it is best to place them in the '/partials' directory, but you can include them anywhere you want.
+Partials can live anywhere. For the sake of consistency, it is best to place them in the `/partials` directory, but you can include them anywhere you want.
 
 See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
