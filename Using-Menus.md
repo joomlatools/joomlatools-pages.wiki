@@ -39,7 +39,7 @@ See also: [Templates > Naming](https://github.com/joomlatools/joomlatools-pages/
 
 ### Child Pages
 
-Any pages you now add as children of your `about` page will also become available, **without** the need to define additional menu items in Joomla. 
+Any pages you now add, as children of your `about` page, will also become available **without** the need to define additional menu items in Joomla. 
 
 ```
 /pages
