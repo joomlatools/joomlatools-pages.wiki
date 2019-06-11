@@ -43,7 +43,6 @@ An optional second suffix defines the rendering engine that Pages should use to 
 
 Without a rendering engine the page content will be returned as is and will not be pre-processed. 
 
-See also: [[Templates]]
 ### Types
 
 #### Page
