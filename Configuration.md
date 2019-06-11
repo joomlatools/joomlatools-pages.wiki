@@ -154,7 +154,7 @@ This option defines the path used to store the template cache. The filename is c
 
 See also: [Caching > Template](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#2-template-caching)
 
-## Using the Joomla cache
+### Using the Joomla cache
 
 To use the Joomla cache manager the different cache paths need to be configured to make use of the Joomla cache location: `JPATH_CACHE`
 
