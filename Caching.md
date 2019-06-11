@@ -74,11 +74,11 @@ See also: [[Templates]]
 
 ## 3. Http caching
 
-Pages support http caching using weak Etag based cache validation. Depending on the cache setting Pages can be cached on the server, in a proxy (CDN) or in the browser.
+Pages supports http caching using weak Etag based cache validation. Depending on the cache setting Pages can be cached on the server, in a proxy (CDN) or in the browser.
 
 ### Cache key
 
-The cache key is based on the URL, user and format. By not using the contents of the page Pages can return the response from cache for subsequent requests for the same resource. The longer the `http_cache_time`, the longer the page will remain valid in the cache.
+The cache key is based on the URL, user and format. By not using the contents of the page, Pages can return the response from cache for subsequent requests for the same resource. The longer the `http_cache_time`, the longer the page will remain valid in the cache.
 
 ### Invalidation
 
