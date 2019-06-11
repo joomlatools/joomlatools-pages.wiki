@@ -1,4 +1,4 @@
-Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the page, its layout, and any partials that are loaded within the page itself. 
+Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the **page**, its **layout**, and any **partials** that are loaded within the page itself. 
 
 Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
 
@@ -10,7 +10,7 @@ Some filters are enabled by default while others need to be specified in the pag
 * [Multiple filters](multiple-filters)
 
 ## Partial
-To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. This can for example by used to render a piece of markdown inline.
+To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. This can, for example, be used to render a piece of Markdown inline.
 
 Example:
 ```html
