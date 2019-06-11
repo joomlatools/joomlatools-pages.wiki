@@ -1,6 +1,6 @@
 Partials are generally small and reusable chunks of code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
-Partials can live anywhere but for the sake of consistency it is best to place them in the '/partials' directory.
+Partials can live anywhere but for the sake of consistency it is best to place them in the `/partials` directory.
 
 #### Table of contents
 - [The import() function](#the-import-function)
