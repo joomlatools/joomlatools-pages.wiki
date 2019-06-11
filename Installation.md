@@ -12,7 +12,7 @@ Joomlatools Pages can be installed in two ways, using Composer or using our Joom
 
 ## Installing with Composer
 
-This is the default and recommended installation procedure and is intended if you want to start exploring pages for your own Joomla sites. 
+This is the default and recommended installation procedure and is intended for if you want to start exploring pages for your own Joomla sites. 
 
 1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
@@ -34,12 +34,12 @@ $ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
-(*) You need to use the `--ignore-platform-reqs` flag if not the installation will fail due to a mismatch in the 
+(*) You need to use the `--ignore-platform-reqs` flag if not the installation fails due to a mismatch in the 
 platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
 
 ## Installation with Console 
 
-This installation procedure is intended for if you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PR's. 
+This installation procedure is intended for if you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PRs. 
 
 1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
