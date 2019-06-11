@@ -5,8 +5,8 @@ Redirects can be defined either in the page frontmatter or in the configuration.
 #### Table of Contents
 * [Defining Redirects](#defining-redirects)
 * [Routing Redirects](#routing-redirects)
-* [Internal Redirects](#internal-redirects)
-* [External Redirects](#external-redirects)
+* [Internal Redirects (307)](#internal-redirects)
+* [External Redirects (301)](#external-redirects)
 
 ## Defining Redirects
 
@@ -55,20 +55,34 @@ See also: [URLs and Linking > Routes > Configuring Routes ](https://github.com/j
 
 ## Internal Redirects
 
-An internal redirect is a dummy, easy to remember URL that sends a "temporarily gone" signal to the search engines, which in effect tells them "This URL has moved for now, but keep it around and keep crawling it because it will likely be coming back pretty soon".
+An internal redirect is a dummy, easy to remember URL that sends a "temporarily gone" 307 signal to the search engines, which in effect tells them "This URL has moved for now, but keep it around and keep crawling it because it will likely be coming back pretty soon".
+
+Example: 
+
+```yaml
+----
+redirect: path/to/page
+---
+```
 
 ### Use cases 
 
-A perfect use case would be to create an example.com/promo URL that redirects you to example.com/blog/2016/09-this-months-promo. You can change this redirect to any URL, any time, and never have to update your marketing material, advertising buy, and so on.
+A perfect use case would be to create an example.com/promo URL that redirects you to `example.com/blog/2016/09-this-months-promo`. You can change this redirect to any URL, any time, and never have to update your marketing material, advertising buy, and so on.
 
 ### Best Practices
-Internal routes are temporary 302s and should not be used as permanent redirects, to generate a permanent redirect always use a fully qualified URL. 
+Internal routes are temporary 307s and should not be used as permanent redirects, to generate a permanent redirect always use a fully qualified URL. 
 
 ## External Redirects
 
-An external redirect is a permanent redirect from one URL to another. It sends the page visitors and search engines to a different URL than the one they originally typed into their browser or selected from a search engine results page. 
+An external redirect is a permanent 301 redirect from one URL to another. It sends the page visitors and search engines to a different URL than the one they originally typed into their browser or selected from a search engine results page. 
 
 These redirects also link various URLs under one umbrella so search engines rank all of the addresses based on the domain authority from inbound links. 
+
+```yaml
+----
+redirect: http://example.com/path/to/page
+---
+```
 
 ### Use cases
 
