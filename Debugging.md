@@ -6,11 +6,11 @@ Joomlatools Pages has a built-in debugger to help you understand errors and exce
 
 If you have Xdebug enabled the framework will automatically enable the debugger. You can enable Xdebug in a [single command](https://www.joomlatools.com/developer/tools/vagrant/commands/xdebug/) if you are using our [Vagrant Box](https://www.joomlatools.com/developer/tools/vagrant/).
 
-_Note:_ With XDebug enabled the build-in debugger will be able to show a complete stacktrace for any type of error, including fatal errors. Without it enabled fatal errors will only show the location they have been thrown in. 
+_Note:_ With XDebug enabled the built-in debugger will be able to show a complete stacktrace for any type of error, including fatal errors. Without it enabled fatal errors will only show the location they have been thrown in. 
 
-## Using IDE's
+## Using IDEs
 
-We have also written specific tutorials how to debug with our favorite IDE's our team uses:
+We have also written specific tutorials on how to debug with our favourite IDEs, as used by our team:
 
 - PHPStorm: [Using PhpStorm as IDE? Check our blog post on debugging Joomla with PhpStorm & Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-phpstorm/).
 - SublimeText: [Debugging Joomla with SublimeText and Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-sublimetext-and-xdebug)
