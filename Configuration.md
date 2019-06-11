@@ -71,6 +71,11 @@ return array(
         '/path/to/foo' => '/path/to/other/foo'  
         '/path/to/bar' => 'http://example.com/path/to/bar'  
      ]
+
+    //Sites
+    'sites' => [
+        '[*]' => JPATH_ROOT.'/sites/default'  
+     ]
 );
 ```
 
@@ -221,13 +226,26 @@ See also: [Page > Collection](https://github.com/joomlatools/joomlatools-pages/w
 
 Redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
 
-If the redirect is an internal path it will use a 302 temporary redirect, if the redirect is an external URL it will use a 301 permanent redirect.
+If the redirect is an internal path it will use a 307 temporary redirect, if the redirect is an external URL it will use a 301 permanent redirect.
 
 ````php
 'redirects' => 
-   '/path/to/foo' => '/path/to/other/foo'  
-   '/path/to/bar' => 'http://example.com/path/to/bar'  
+   '/path/to/foo' => '/path/to/other/foo'             //internal
+   '/path/to/bar' => 'http://example.com/path/to/bar' //external
 ]
 ````
 
 See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
+
+### sites
+
+The sites setting allows to configure your Pages root directory location `/joomlatools-pages` and add additional sites. It  uses the format: `array('route' => '/directory')`. 
+
+To change the default root directory you can add the following to your configuration: 
+
+````php
+'sites' => [
+    '[*]' => JPATH_ROOT.'/sites/default'  
+]
+
+See also: [Page > Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) 
