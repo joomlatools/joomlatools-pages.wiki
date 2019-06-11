@@ -239,7 +239,7 @@ See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlato
 
 ### sites
 
-The sites setting allows to configure your Pages root directory location `/joomlatools-pages` and add additional sites. It  uses the format: `array('route' => '/directory')`. 
+The `sites` setting allows to configure your Pages root directory location `/joomlatools-pages` and add additional sites. It  uses the format: `array('route' => '/directory')`. 
 
 To change the default root directory you can add the following to your configuration: 
 
