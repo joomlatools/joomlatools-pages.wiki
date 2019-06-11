@@ -1,4 +1,4 @@
-Collections are simply a group of items. While each **item** tends to be unique, **items** all share the same data structure. Collections are very powerful and they can be retrieved from different sources: pages, filesystem, database, or webservice.
+Collections are simply a group of items. While each _item_ tends to be unique, _items_ all share the same data structure. Collections are very powerful and they can be retrieved from different sources: pages, filesystem, database, or webservice.
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
