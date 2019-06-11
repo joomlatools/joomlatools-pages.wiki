@@ -66,9 +66,9 @@ See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages
 
 ### /partials
 
-Partials are generally small and reusable chunks of template code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and DRY.
+Partials are generally small and reusable chunks of template code. You can build sections of a page and reuse them on different pages without the need to repeat yourself. In other words, partials help you keep your templates clean and <abbr title="Don't repeat yourself">DRY</abbr>.
 
-Partials can live anywhere. but for the sake of consistency it is best to place them in the '/partials' directory, but you can include them anywhere you want.
+Partials can live anywhere. For the sake of consistency, it is best to place them in the '/partials' directory, but you can include them anywhere you want.
 
 See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
 
@@ -90,6 +90,6 @@ See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Cachin
 
 ### config.php
 
-Joomlatools Pages gives you a lot of flexibility to customize how it builds your pages. These options can either be specified in a config.php file placed in your root directory. The config file defines settings for caching, metadata, and more... 
+Joomlatools Pages gives you a lot of flexibility to customise how it builds your pages. These options can be specified in a config.php file placed in your root directory. The config file defines settings for caching, metadata, and more... 
 
 See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
