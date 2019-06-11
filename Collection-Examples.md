@@ -3,9 +3,9 @@
 - [XML Sitemap](#xml-sitemap) 
 
 ## RSS feed 
-Joomlatools Pages has a built-in template for RSS feeds. The build-in feed template offer support for the RSS specification: https://validator.w3.org/feed/docs/rss2.html
+Joomlatools Pages has a built-in template for RSS feeds. The built-in feed template offers support for the RSS specification: https://validator.w3.org/feed/docs/rss2.html
 
-The item image is embedded using media RSS specification: http://www.rssboard.org/media-rss and is not injecting into the description  and the channel or item description is based on the page or item summary and does not contain html entities.
+The item image is embedded using media RSS specification: http://www.rssboard.org/media-rss and is not injected into the description. The channel or item description is based on the page or item summary and does not contain HTML entities.
 
 To create your own feed, create a page for the feed and import the built-in template and define the collection for the pages you want to have included in the feed.
 
@@ -30,7 +30,7 @@ visible: false
 ```
 
 ## XML Sitemap
-Joomlatools Pages has a built-in template for sitemaps. The build in template offers support for the [Sitemaps specification](https://www.sitemaps.org/protocol.html) and includes the `<loc>`and `<lastmod>`xml elements for each url. 
+Joomlatools Pages has a built-in template for sitemaps. The built-in template offers support for the [Sitemaps specification](https://www.sitemaps.org/protocol.html) and includes the `<loc>`and `<lastmod>`xml elements for each URL. 
 
 To create your own sitemap, all you need to do is create a page for the sitemap, import the built-in template and define the collection for the pages you want to have included in the sitemap.
 
