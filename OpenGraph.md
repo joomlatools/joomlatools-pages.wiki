@@ -59,6 +59,6 @@ return array(
 ```
 
 ## Using Twitter Cards
-We make use of the OpenGraph properties supported by Twitter. For more info, please see [this guide] (https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup).
+We make use of the OpenGraph properties supported by Twitter. For more info, please see [this guide](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup).
 
 Specific Twitter properties need to be defined either in the page frontmatter or in the global configuration.
