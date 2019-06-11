@@ -7,17 +7,17 @@
     * [[Folder Structure]]
     * [[Using Menus]]
 
+* [[Page]]
+    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+    * [[Metadata]]
+    * [[OpenGraph]]
+
 * [[Templates]]
     * [[Layouts]]
     * [[Partials]]
     * [[Functions]]
     * [[Helpers]]
     * [[Modules]]
-
-* [[Page]]
-    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
-    * [[Metadata]]
-    * [[OpenGraph]]
 
 * [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection)
     * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
@@ -27,6 +27,7 @@
     * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
    
 * [[Data]]
+
 * [[URLs and Linking]]
     * [[Links]]
     * [[Routes]]
