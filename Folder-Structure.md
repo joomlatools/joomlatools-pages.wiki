@@ -58,9 +58,9 @@ See also: [Page > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/
 
 ### /layouts
 
-Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things on every page.
+Layouts are templates that wrap around your pages. They allow you to have the source code for your template in one place so you don’t have to repeat things on every page.
 
-Layouts live in the /layouts directory. The convention is to have a base template called default.html.php and have other layouts inherit from this as needed.
+Layouts live in the `/layouts` directory. The convention is to have a base template called default.html.php and have other layouts inherit from this as needed.
 
 See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layout)
 
