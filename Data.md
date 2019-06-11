@@ -1,6 +1,6 @@
 Data is structured content that you can use in your pages. These might be values like names, places, product prizes, etc. Data is stored in structured data files which can be loaded into your page.
 
-By default, data files are loaded from `/data` directory, data can also be loaded from any URL making data very flexible and powerful. Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) and files. 
+By default, data files are loaded from the `/data` directory, data can also be loaded from any URL making data very flexible and powerful. Pages supports loading data from  YAML, JSON, INI, PHP, XML and MD (markdown) and files. 
 
 This powerful feature allows you to avoid repetition in your pages and templates and to set site-specific options without changing config.php.
 
@@ -17,18 +17,18 @@ This powerful feature allows you to avoid repetition in your pages and templates
 
 ## The data() function
 
-The  `data()` allow to create a data object, either loaded from a file path or url or created from an associative array you pass in.
+The  `data()` template function allows you to create a data object, either loaded from a file path, or an URL, or created from an associative array you pass in.
 
-### From a path or url
+### From a path or an URL
 
-The `data()` template function receives a relative path or URL to the data file that needs to be loaded.
+The `data()` template function receives a relative path or an URL to the data file that needs to be loaded.
 
 Examples:
 * `data('company/team')` would load from `/data/company/team.json`
 * `data('http://myurl/company/team.json')` would load from this URL
 * `data('http://myurl/company/team')` would load from this URL
 
-Data formats are handled transparently by Pages, they are discovered based on the data file extension or in case of a url discovered from the content type send by the server the url is requested from. 
+Data formats are handled transparently by Pages, they are discovered based on the data file extension or in the case of an URL discovered from the content type sent by the server the URL is requested from. 
 
 The `data` method returns a [`ComPagesDataObject`](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/data/object.php) which can be iterated in the template.
 
@@ -42,14 +42,14 @@ Example:
     'dog' => 'bark'
 ]); ?>
 ```
-_Note:_ A non-associative will be interpreted as an array of data locations.
+_Note:_ A non-associative array will be interpreted as an array of data locations.
 
 ## Methods
 ### Shuffle
 Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffle()` methods. This methods works in the same way as [shuffle](http://php.net/manual/en/function.shuffle.php).
 
 ### Slice
-Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. This method work in the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
+Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. This method works in the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
 
 ### Filter
 Data can be filtered by calling the `filter($key, $value = NULL)` method. If only a key is specified, all items will be returned for which the key exists and is not NULL. If a value is set, the key will be matched against the value.
@@ -64,9 +64,9 @@ In this example, all products that have an image will be returned.
 
 ### Flatten
 
-First level of a multi-dimensional data object can be flattened by calling `flatten($key_as_property = null)`
+The first level of a multi-dimensional data object can be flattened by calling `flatten($key_as_property = null)`
 
-If defined the `key_as_property` parameter will be added to each object being flattened and contain the key of the object in the array if it a named object.
+If defined the `key_as_property` parameter will be added to each object being flattened and contain the key of the object in the array if it's a named object.
 
 Example:
 
@@ -78,11 +78,11 @@ foreach($list->flatten('product') as $item) {
 
 ### toString()
 
-You can cast a data object to a JSON string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` It will return a RFC4627-compliant JSON string, which may also be embedded into HTML.
+You can cast a data object to a JSON string by calling the `data([..])->toString()` method or `<?= data([...]) ?>` It will return an RFC4627-compliant JSON string, which may also be embedded into HTML.
 
 ## Advanced
 ### Folders
-Inspired by Jekyll you can not only load data from a single file but also data from all files in a folder.
+Inspired by Jekyll, you can not only load data from a single file but also data from all files in a folder.
 
 Example: `data('company/members')` 
 
@@ -121,7 +121,7 @@ It's possible to inject data dynamically in the page frontmatter. To do that use
 * `data://path/to/folder` will fetch the complete data array and inject it, while
 * `data://path/to/folder[property]` will inject a specific property.
 
-Notes: This only works for page frontmatter. It doesn't work when using markdown data files that contain frontmatter.
+Notes: This only works for page frontmatter. It doesn't work when using Markdown data files that contain frontmatter.
 
 ## Notes
 * Data objects are cached per request to increase performance. You can change a data object in request scope, changes you make will be persistent for the request cycle.
