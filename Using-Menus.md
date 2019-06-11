@@ -18,7 +18,7 @@ To create a company `about` page with the following URL `http://example.com/comp
     └── about
 ```
 
-In Pages, the directory structure for the `about` page would look like:
+In Pages, the directory structure for the `about` page would look as follows:
 
 ```
 /pages
