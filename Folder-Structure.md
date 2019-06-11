@@ -54,7 +54,7 @@ is the same as
 
 File and folder names should also be valid slugs. Slugs are entirely lowercase, with accented characters replaced by letters from the Latin alphabet and whitespace characters replaced by a dash or an underscore, to avoid being encoded.
 
-See also: [Page > Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
+See also: [Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
 
 ### /layouts
 
