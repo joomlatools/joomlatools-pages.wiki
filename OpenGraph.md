@@ -5,7 +5,7 @@ OpenGraph makes it so much easier and more convenient to share your pages on soc
 * [Custom Properties](#custom-properties)
 * [Global Properties](#global-properties)
 * [Disabling OpenGraph](#disabling-opengrapg)
-* [Using Twitter Cards)(#using-twitter-cards)
+* [Using Twitter Cards](#using-twitter-cards)
 
 
 ## Default properties
