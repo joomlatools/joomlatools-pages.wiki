@@ -52,7 +52,7 @@ All the frontmatter properties are available as variables in the page except for
 
 #### Custom properties
 
-Custom properties can be defined in the frontmatter and become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Page > Collections > Filtering](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection#filtering))
+Custom properties can be defined in the frontmatter and become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Page > Collections > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state))
 
 ### Layout
 This is used to render a page. By default, the built-in default layout is used. You can create your own layouts as template overrides then set them here.
