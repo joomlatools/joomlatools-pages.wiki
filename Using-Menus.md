@@ -1,8 +1,8 @@
-Joomlatools Pages is build to be extremely flexible, and it has a close relationship with the Joomla Menu Manager and Menu Items. It does however work a bit different then most Joomla components.
+Joomlatools Pages is built to be extremely flexible, and it has a close relationship with the Joomla Menu Manager and Menu Items. It does, however, work a bit differently than most Joomla components.
 
-To work Pages requires at least one menu item. The menu item can be defined anywhere in the menu structure, only requirement is the that complete menu item hierarchical path matches your page directory path.
+To work, Pages requires at least one menu item. The menu item can be defined anywhere in the menu structure, the only requirement is that the complete menu item hierarchical path matches your page directory path.
 
-When using pages there are two types of scenario's, either you want to use Pages to manage specific pages on your site or you can use Pages to manage your whole site. 
+When using Pages there are two types of scenarios, you can either use Pages to manage specific pages on your site, or you can use Pages to manage your entire website. 
 
 #### Table of Contents
 * [Creating a Page Menu Item](#creating-a-page-menu-item)
@@ -10,7 +10,7 @@ When using pages there are two types of scenario's, either you want to use Pages
 
 ## Creating a Page Menu Item
 
-To create a company about page with following URL `http://example.com/company/about`, in the menu manager you require following menu item structure: 
+To create a company `about` page with the following URL `http://example.com/company/about`, in the menu manager you require the following menu item structure: 
 
 ```
 /
@@ -18,7 +18,7 @@ To create a company about page with following URL `http://example.com/company/ab
     └── about
 ```
 
-In Pages the directory structure for the about page would look as follows:
+In Pages, the directory structure for the `about` page would look like:
 
 ```
 /pages
@@ -26,7 +26,7 @@ In Pages the directory structure for the about page would look as follows:
     └── about.html.php
 ```
 
-You can also define the page as a subfolder as follows:
+You can also define the page as a subfolder, as follows:
 
 ```
 /pages
@@ -39,7 +39,7 @@ See also: [Templates > Naming](https://github.com/joomlatools/joomlatools-pages/
 
 ### Child Pages
 
-Any pages you now add as children of your about page will also become available, without the need to define additional menu items in Joomla. 
+Any pages you now add as children of your `about` page will also become available, **without** the need to define additional menu items in Joomla. 
 
 ```
 /pages
@@ -50,16 +50,14 @@ Any pages you now add as children of your about page will also become available,
        └── contact.html.php
 ```
 
-The team page is now accessible from `http://example.com/company/about/team` and the contact page from The page is now accessible from `http://example.com/company/about/contact`. 
+The `team` page is now accessible from `http://example.com/company/about/team` and the `contact` page is now accessible from `http://example.com/company/about/contact`. 
 
 If you want menu items to be added to your menu structure you still need to create menu items for the team and contact pages in the menu manager. 
 
-_Note:_ Pages has build in support for the [Joomla breadcrumbs module](https://docs.joomla.org/Help39:Extensions_Module_Manager_Breadcrumbs). Any child pages that are not directly linked to will be auto-matically added to the breadcrumbs. 
+_Note:_ Pages has built-in support for the [Joomla breadcrumbs module](https://docs.joomla.org/Help39:Extensions_Module_Manager_Breadcrumbs). Any child pages that are not directly linked to will be automatically added to the breadcrumbs. 
 
 ## Creating a Site Menu Item
 
-You can also configure Pages as the root menu item of your site. In this case Pages acted as the base component for your site. 
+You can also configure Pages as the root menu item of your site. In this case, Pages acts as the base component for your site. 
 
-In this scenario however Joomla wouldn't be able to create the navigation elements on your site, through it's build in menu modules. Instead you will need to create your navigation yourself in Pages, this is a little bit of extra work but gives you a lot of flexibility! 
-
-
+In this scenario, however, Joomla wouldn't be able to create the navigation elements on your site, through its built-in menu modules. Instead, you will need to create your navigation yourself in Pages, this is a little bit of extra work but gives you lots more flexibility! 
