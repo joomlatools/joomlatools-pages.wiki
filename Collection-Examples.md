@@ -30,7 +30,9 @@ visible: false
 ```
 
 ## XML Sitemap
-Joomlatools Pages has a built-in template for sitemaps. To create your own sitemap, all you need to do is create a page for the sitemap, import the built-in template and define the collection for the pages you want to have included in the sitemap.
+Joomlatools Pages has a built-in template for sitemaps. The build in template offers support for the [Sitemaps specification](https://www.sitemaps.org/protocol.html) and includes the `<loc>`and `<lastmod>`xml elements for each url. 
+
+To create your own sitemap, all you need to do is create a page for the sitemap, import the built-in template and define the collection for the pages you want to have included in the sitemap.
 
 For example, to create a sitemap of all pages in your site, add following page `/pages/sitemap.xml.php`
 
