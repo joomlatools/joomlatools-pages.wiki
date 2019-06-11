@@ -70,14 +70,16 @@ If you want to generate a url for a page you can use the `route($page, $query = 
 - `$query`: Additional query parameters used to generate the url
 - `$escape`: If true, the url will be escaped, for example for use in javascript.
 
+Fragments that are included in the path are also appended to the resulting url.
+
 Example:
 
 ```
-$url = route('path/to/page');
+$url = route('path/to/page#fragment');
 ```
 
 or 
 
 ```
-$url = route(page());
+$url = route(page()#fragment);
 ```
