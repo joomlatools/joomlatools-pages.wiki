@@ -31,11 +31,19 @@ Slugs are primarily used to make URLs more user-friendly, easy to remember and h
 
 ## Format
 
-The format of the page can be defined through the url extension, or by adding `?format=[format]` to the url. 
+The format of the page can be defined through the url extension, or by adding `?format=[format]` to the url. For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type RSS. 
 
-For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type RSS. 
+As is typical with most web platforms, the default format is HTML. This means that when a user requests a page in their browser, for example: `/blog/new-product-launched`, because there is no file extension Pages assumes an HTML page is being requested.
 
-See also: [Page > Naming > Formats](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming#formats)
+Pages will look for a file that matches the format, in case of `/blog/new-product-launched` it will look for 
+
+````
+/pages
+ └──blog
+    └── new-product-launched.html
+`````
+
+If the user requested the format explicitly via `/blog/new-product-launched.html`, Pages would still look for that same file.
 
 ## Canonical 
 
