@@ -42,9 +42,7 @@ return array(
 - `[*]` will match up to the next trailing slash, it ensure that both `example.com`, `example.com/` and `example.com/path` are matched.
 - `[www]?` ensures that both `www.example.com` and `example.com` are matched.
 
-
-
-See also: [URLs and Linking > Routes > Match types](https://github.com/joomlatools/joomlatools-pages/wiki/Routes)
+See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#wildcards)
 
 _Note:_ You can add additional global configuration options to `configuration-pages.php`. You can still override the options per site in the sites `config.php` 
 
@@ -64,3 +62,5 @@ return array(
 #### Wildcards
 
 - `[alpha:site]` is a named wildcard that matches the domain. It will only match alphabetic subdomains, and it will not match `example.com`
+
+See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#wildcards)
