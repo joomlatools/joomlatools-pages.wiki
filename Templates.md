@@ -8,9 +8,6 @@ If you know even just a little PHP and HTML, you’ll understand the basics rath
    - [Page](#page)
    - [Layout](#layout)
    - [Partial](#partial)
-- [Functions](#functions)
-- [Helpers](#helpers)
-- [Modules](#modules)
 
 ## Naming
 
