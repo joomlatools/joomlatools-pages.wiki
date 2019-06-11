@@ -180,7 +180,7 @@ Possible values:
 * `rtl` : right-to-left
 * `ltr` : left-to-right
 
-_Note_: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.{.alert}
+_Note_: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
 
 ## The page() function
 
