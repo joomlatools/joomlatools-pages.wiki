@@ -259,7 +259,7 @@ See also: [Advanced > Multisite](https://github.com/joomlatools/joomlatools-page
 
 ### template
 
-The `template` setting can be used to define the Joomla template that should be used instead of relying on the configured template in Joomla. When set to FALSE no Joomla template will be used and the page will be rendered directly.
+The `template` setting defines the Joomla template instead of relying on the configured template in Joomla. When set to FALSE no Joomla template will be used and the page will be rendered directly.
 
 ````php
 'template' => 'protostar'
@@ -267,7 +267,7 @@ The `template` setting can be used to define the Joomla template that should be 
 
 ### template_config
 
-The `template_config` setting can be used to define the Joomla template configuration. If no template is defined the config will be applied to the active Joomla template.
+The `template_config` setting sets the Joomla template configuration. If no template is defined the config will be applied to the active Joomla template.
 
 ````php
 'template_config' => ['fluidContainer' => 1];
