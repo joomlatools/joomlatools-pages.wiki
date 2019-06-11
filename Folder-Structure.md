@@ -62,7 +62,7 @@ Layouts are templates that wrap around your pages. They allow you to have the so
 
 Layouts live in the `/layouts` directory. The convention is to have a base template called default.html.php and have other layouts inherit from this as needed.
 
-See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layout)
+See also: [Templates > Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
 
 ### /partials
 
