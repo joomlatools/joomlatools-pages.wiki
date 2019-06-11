@@ -1,4 +1,4 @@
-Joomlatools Pages has built-in support for Joomla Modules, with Pages modules no longer need to be instantiated and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
+Joomlatools Pages has built-in support for Joomla Modules. With Pages, modules no longer need to be instantiated and managed through the [Joomla Module Manager](https://docs.joomla.org/Help39:Extensions_Module_Manager).
 
 Pages can create custom module positions, allowing you to dynamically inject content into any module position and can instantiate installed modules on the fly, passing in module parameters.
 
@@ -40,11 +40,11 @@ where `[position]` is the name of the position and `[name]` is the module name t
 
 ### Specifying Parameters
 
-The `<ktml:module>` syntax allows to define additional module parameters as xml-style attributes. 
+The `<ktml:module>` syntax allows you to define additional module parameters as xml-style attributes. 
 
 #### Prepend
 
-By default modules are prepended to to the modules in the module position, to append a module add the `prepend` attribute and set it to FALSE. For example:
+By default modules are prepended to the modules in the specified module position, to append a module instead add the `prepend` attribute and set it to FALSE. For example:
 
 ````html
 <ktml:module position="[position]" name="[module]" prepend="false">
@@ -94,7 +94,7 @@ Will only render the sidebar modules if there are at least 2 modules injected in
 
 ### Wrapping modules
 
-If you want to wrap the modules inside a html element to apply additional styling you can for example do the following: 
+If you want to wrap the modules inside a HTML element to apply additional styling you can for example do the following: 
 
 ```html
 <khtml:modules position="sidebar" condition="sidebar >= 2">
@@ -104,7 +104,7 @@ If you want to wrap the modules inside a html element to apply additional stylin
 </ktml:modules>
 ```
 
-The `<ktml:modules:content>` element will be replaced with the modules, and it allows you to wrap the modules with additional HTML that will only be rendered if the sidebar contains at least two modules.
+The `<ktml:modules:content>` element will be replaced with the modules and it allows you to wrap the modules with additional HTML, that will only be rendered if the sidebar contains at least two modules.
 
 ### Position parameters
 
