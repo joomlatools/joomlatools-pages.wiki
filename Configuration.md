@@ -117,7 +117,7 @@ See also: [Caching > Object](https://github.com/joomlatools/joomlatools-pages/wi
 The page cache auto-refreshes itself if a page is modified, or of the cache has expired.
 
 #### page_cache
-This setting allows to enable or disable the page cache. By default, the cache is disabled if Joomla debug is enabled. 
+This setting allows you to enable or disable the page cache. By default, the cache is disabled if Joomla debug is enabled. 
 
 #### page_cache_time
 This setting allows you to define the cache lifetime. This accepts values in seconds. The default cache time is set to 1 day.
