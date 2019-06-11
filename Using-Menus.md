@@ -8,7 +8,7 @@ When using pages there are two types of scenario's, either you want to use Pages
 * [Creating a Page Menu Item](#creating-a-page-menu-item)
 * [Creating a Site Menu Item](#creating-a-site-menu-item)
 
-### Creating a Page Menu Item
+## Creating a Page Menu Item
 
 To create a company about page with following URL `http://example.com/company/about`, in the menu manager you require following menu item structure: 
 
@@ -54,7 +54,7 @@ The team page is now accessible from `http://example.com/company/about/team` and
 
 If you want menu items to be added to your menu structure you still need to create menu items for the team and contact pages in the menu manager. 
 
-### Creating a Site Menu Item
+## Creating a Site Menu Item
 
 You can also configure Pages as the root menu item of your site. In this case Pages acted as the base component for your site. 
 
