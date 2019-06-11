@@ -130,12 +130,12 @@ If the user is not part of any of the roles and groups, access is denied.
 ### Metadata
 Meta headers allow you to set the standard set of HTML tags for each page as well as OpenGraph, Facebook, and Twitter. Valid value is a named array of headers to set.
 
-See also: [Page > Metadata > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
+See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
 
 ### Redirect
 Redirects to another internal or external page. Accepts an external URL or an internal path.
 
-See also: [URL's and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
+See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
 
 ### Process
 
@@ -170,7 +170,7 @@ See also: [Advanced > Decoration](https://github.com/joomlatools/joomlatools-pag
 ### Collection
 A collection is a list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
 
-See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Collection)
+See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection)
 
 ### Direction
 Specifies the base direction that text should be displayed in. Some languages are read from left to right, while others are read from right to left.
