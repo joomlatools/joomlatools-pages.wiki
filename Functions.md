@@ -8,9 +8,9 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [state()](#state)
 - [attributes()](#attributes)
 - [helper()](#helper)
+- [import()](#import)
 - [date()](#date)
 - [slug()](#slug)
-- [import()](#import)
 
 ## page()
 
@@ -98,6 +98,45 @@ The `attributes()` template function allows you to generate HTML element attribu
 The `helper($identifier, $config = array())` template function allows to include template helpers, it accept a helper identifier and an optional array of config options for the helper. 
 
 See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
+
+## import()
+
+The `import($path, $data = array())` template function allows to import a partial into a page or into another partial. For the sake of consistency it is best to place them in the `/partials` directory.
+
+### Locating partials
+
+However you can import partials relative to the root pages folder `/pages`. The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
+
+The following partials are resolved against the root pages folder:
+
+* `file.html`
+* `folder/file.html`
+
+The following partials are resolved relative to the folder the partials is imported into.
+
+* `../file.html`
+* `../folder/file.html`
+
+### Passing variables 
+
+You can also pass variables to a partial. For example, suppose you have a partial called note.html in your `/partials` directory that contains this formatting:
+
+````php
+<div>
+<?= $note ?>
+</div>
+````
+
+The `<?= $note ?>` is a variable that gets populated when you import the partial and specify a value for that parameter, like this:
+
+````php
+<?= import('/partials/note.html, ['content' => "This is my sample note."]) ?>
+````
+
+The value of content (which is This is my sample note) will be inserted into the `$note` variable.
+
+Passing variables to includes is especially helpful when you want to hide away complex formatting from your Markdown content.
+
 
 ## date()
 
