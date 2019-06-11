@@ -30,7 +30,7 @@ See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
 ## Custom Collections
 
-To create custom filesystem collections you need to extend the [`ComPagesModelFilesystem` class](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/filesystem.php).
+To create custom filesystem collections you need to extend the [`ComPagesModelFilesystem`](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/model/filesystem.php) class.
 
 ## Example
 
