@@ -6,6 +6,14 @@
     * [[Getting Started]]
     * [[Folder Structure]]
     * [[Using Menus]]
+
+* [[Templates]]
+    * [[Layouts]]
+    * [[Partials]]
+    * [[Functions]]
+    * [[Helpers]]
+    * [[Modules]]
+
 * [[Page]]
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[Metadata]]
@@ -18,13 +26,6 @@
     * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
     * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
    
-* [[Templates]]
-    * [Naming](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Naming)
-    * [[Layouts]]
-    * [[Partials]]
-    * [[Functions]]
-    * [[Helpers]]
-    * [[Modules]]
 * [[Data]]
 * [[URLs and Linking]]
     * [[Links]]
