@@ -1,4 +1,4 @@
-Joomlatools Pages is built to be extremely flexible, and it has a close relationship with the Joomla Menu Manager and Menu Items. It does, however, work a bit differently than most Joomla components.
+Joomlatools Pages is built to be extremely flexible and it has a close relationship with the Joomla Menu Manager and Menu Items. It does, however, work a bit differently than most Joomla components.
 
 To work, Pages requires at least one menu item. The menu item can be defined anywhere in the menu structure, the only requirement is that the complete menu item hierarchical path matches your page directory path.
 
