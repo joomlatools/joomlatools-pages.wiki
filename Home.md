@@ -7,7 +7,7 @@ Pages takes your PHP or Markdown-based templates and churns through layouts to c
 
 ## Why Joomlatools Pages?
 
-For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that would allow us to easily include, and update, static content into our site. Using Joomla modules would make the site very hard to manage. Pages solves this in an elegant and simple way, not to mention it's super fast too!
+For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that would allow us to easily include, and update, content on our site. Using Joomla articles and modules would make the site very hard to manage. Pages solves this in an elegant and simple way, not to mention it's super fast too!
 
 ## What can Joomlatools Pages do?
 
