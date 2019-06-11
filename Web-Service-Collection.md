@@ -13,6 +13,8 @@ collection:
 ```
 *Note:* `webservice` is a shortcut for `com:pages.model.webservice`.
 
+### Query url
+
 The `url` parameter defines the location for the web service collection and can be templated using the template URI's standard. When a template URI is used, the model state will be used to expand the template URL, for example:
 ```yaml
 collection:
