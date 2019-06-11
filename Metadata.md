@@ -1,7 +1,3 @@
 ## Robots
 
 [todo]
-
-## Canonical
-
-[todo]
