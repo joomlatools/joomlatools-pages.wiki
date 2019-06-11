@@ -50,7 +50,7 @@ Any pages you now add, as children of your `about` page, will also become availa
        └── contact.html.php
 ```
 
-The `team` page is now accessible from `http://example.com/company/about/team` and the `contact` page is now accessible from `http://example.com/company/about/contact`. 
+The `team` page is now accessible from `http://example.com/company/about/team` and the `contact` page can now be accessed from `http://example.com/company/about/contact`. 
 
 If you want menu items to be added to your menu structure you still need to create menu items for the team and contact pages in the menu manager. 
 
@@ -60,4 +60,4 @@ _Note:_ Pages has built-in support for the [Joomla breadcrumbs module](https://d
 
 You can also configure Pages as the root menu item of your site. In this case, Pages acts as the base component for your site. 
 
-In this scenario, however, Joomla wouldn't be able to create the navigation elements on your site, through its built-in menu modules. Instead, you will need to create your navigation yourself in Pages, this is a little bit of extra work but gives you lots more flexibility! 
+In this scenario, however, Joomla won't be able to create the navigation elements on your site through its built-in menu manager. Instead, you will need to create your navigation yourself in Pages, this is a little bit of extra work but gives you lots more flexibility! 
