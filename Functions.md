@@ -28,7 +28,7 @@ See also: [[Page]]
 
 ## collection()
 
-The `collection()`template function allows you to retrieve a collection. It will return an [traversable](https://www.php.net/manual/en/class.traversable.php) object.
+The `collection()`template function allows you to retrieve a collection. It will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
 
 The `$state` function parameter should be a php array that defines the specific state to be used to filter the collection.
 
@@ -41,7 +41,7 @@ $collection = collection('pages', ['limit' => 3, 'order' => 'shuffle');
 
 ## data()
 
-The `data($path)` template function allows to work with structured data in templates. It receives a relative path or URL to the data file that needs to be loaded.
+The `data($path)` template function allows you to work with structured data in templates. It receives a relative path or URL to the data file that needs to be loaded.
 
 Example:
 ```
@@ -52,13 +52,13 @@ See also: [[Data]]
 
 ## route() 
 
-If you want to generate a url for a page you can use the `route($page, $query = array(), $escape = false)`template function. The functions accepts three parameters:
+If you want to generate an URL for a page you can use the `route($page, $query = array(), $escape = false)` template function. The function accepts three parameters:
 
 - `$page`: A page path, or page object 
-- `$query`: Additional query parameters used to generate the url
-- `$escape`: If true, the url will be escaped, for example for use in javascript.
+- `$query`: Additional query parameters used to generate the URL
+- `$escape`: If true, the URL will be escaped, for example for use in javascript.
 
-Fragments that are included in the path are also appended to the resulting url.
+Fragments that are included in the path are also appended to the resulting URL.
 
 Example:
 
@@ -73,7 +73,7 @@ $url = route(page()#fragment);
 ```
 
 
-See also: [URL's and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
+See also: [URLs and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
 
 ## state() 
 
@@ -95,31 +95,31 @@ The `attributes()` template function allows you to generate HTML element attribu
 
 ## helper()
 
-The `helper($identifier, $config = array())` template function allows to include template helpers, it accept a helper identifier and an optional array of config options for the helper. 
+The `helper($identifier, $config = array())` template function allows you to include template helpers, it accepts a helper identifier and an optional array of config options for the helper. 
 
 See also: [Templates > Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
 
 ## import()
 
-The `import($path, $data = array())` template function allows to import a partial into a page or into another partial. For the sake of consistency it is best to place them in the `/partials` directory.
+The `import($path, $data = array())` template function allows you to import a partial into a page or into another partial. For the sake of consistency, it is best to place them in the `/partials` directory.
 
 #### Locating partials
 
-However you can import partials relative to the root pages folder `/pages`. The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
+However, you can import partials relative to the root pages folder `/pages`. The path to resolve the location of the partial can be both relative to the folder the partial is imported in, or absolute to the root pages folder.
 
 The following partials are resolved against the root pages folder:
 
 * `file.html`
 * `folder/file.html`
 
-The following partials are resolved relative to the folder the partials is imported into.
+The following partials are resolved relative to the folder the partials are imported into.
 
 * `../file.html`
 * `../folder/file.html`
 
 #### Passing variables 
 
-You can also pass variables to a partial. For example, suppose you have a partial called note.html in your `/partials` directory that contains this formatting:
+You can also pass variables to a partial. For example, suppose you have a partial called `note.html` in your `/partials` directory that contains this formatting:
 
 ````php
 <div>
@@ -133,7 +133,7 @@ The `<?= $note ?>` is a variable that gets populated when you import the partial
 <?= import('/partials/note.html, ['content' => "This is my sample note."]) ?>
 ````
 
-The value of content (which is This is my sample note) will be inserted into the `$note` variable.
+The value of content (which is "This is my sample note") will be inserted into the `$note` variable.
 
 Passing variables to includes is especially helpful when you want to hide away complex formatting from your Markdown content.
 
