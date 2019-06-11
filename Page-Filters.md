@@ -2,7 +2,7 @@ Joomlatools Pages comes with page filters which allow you to process the content
 
 Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
 
-**Contents**
+**Table of Contents**
 * [Inline partial](#inline-partial)
 * [Content Plugins](#content-plugins)
 * [Table of contents](#table-of-contents)
