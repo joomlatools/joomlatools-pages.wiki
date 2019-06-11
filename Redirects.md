@@ -24,7 +24,7 @@ redirect: path/to/page
 
 ### Configuration
 
-In the configuration redirects can be configured using `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
+In the configuration redirects can be configured using the `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
 
 ````php
 'redirects' => 
