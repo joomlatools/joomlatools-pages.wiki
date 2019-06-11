@@ -1,8 +1,13 @@
 You can follow the development of Joomlatools Pages through Github. The following is a list of releases we have made and an overview of features that are being planned.
 
+#### In Progress
+
+- v0.10.1: [Maintenance release](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.1)
+
 #### Planned
 
-- v0.11: [Form support](https://github.com/joomlatools/joomlatools-pages/issues/80) 
+- [Theme support](https://github.com/joomlatools/joomlatools-pages/issues/122)
+- [Form support](https://github.com/joomlatools/joomlatools-pages/issues/80) 
 
 #### Released
 
