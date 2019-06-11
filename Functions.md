@@ -10,6 +10,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [helper()](#helper)
 - [date()](#date)
 - [slug()](#slug)
+- [import()](#import)
 
 ## page()
 
