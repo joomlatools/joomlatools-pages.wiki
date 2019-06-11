@@ -37,26 +37,25 @@ Wildcards can be made optional by appending them with a `?`.
 
 *Example:* `/users/[digit:id]?`
 
-#### Match Types
-You can use the following limits on your named parameters.
+#### Wildcards
+For example can use the following wildcards in your routes.
 ```
-- *                    // Match all request URIs
-- [digit]              // Match a numeric character
-- [digit:id]           // Match numeric characters as 'id'
-- [alpha:action]       // Match alphanumeric characters as 'action'
+- [digit]              // Match numeric characters
+- [alnum:id]           // Match alphanumeric characters as 'id'
+- [alpha:action]       // Match alphabetic characters as 'action'
 - [:action]            // Match anything up to the next / or end of the URI as 'action'
 - [create|edit:action] // Match either 'create' or 'edit' as 'action'
 - [*]                  // Catch all (lazy, stops at the next trailing slash)
-- [*:trailing]         // Catch all as 'trailing' (lazy)
+- [*:trailing]         // Catch all as 'trailing' (lazy, stops at the next trailing slash)
 - [**:trailing]        // Catch all (possessive - will match the rest of the URI)
 - .[:format]?          // Match an optional parameter 'format' - a / or . before the block is also optional
 ```
 The character before the colon (the 'match type') is a shortcut for one of the following regular expressions:
 
 ```
-'digit' => '[0-9]++'
-'alnum' => '[0-9A-Za-z]++'
-'alpha' => '[A-Za-z]++',
+'digit' => '[0-9]++'       //numeric
+'alnum' => '[0-9A-Za-z]++' //alphanumeric 
+'alpha' => '[A-Za-z]++',   //alphabetic 
 '*' => '.+?'
 '**' => '.++'
 '' => '[^/.]++'
