@@ -7,7 +7,6 @@ When using pages there are two types of scenario's, either you want to use Pages
 #### Table of Contents
 * [Creating a Page Menu Item](#creating-a-page-menu-item)
 * [Creating a Site Menu Item](#creating-a-site-menu-item)
-* [PathWay Support](#pathway-support)
 
 ## Creating a Page Menu Item
 
