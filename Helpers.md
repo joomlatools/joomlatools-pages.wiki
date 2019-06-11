@@ -18,7 +18,7 @@ If the `limit` is dynamic (not set in the collection state) a limit box will be 
 Example:
 
 ```php
-<?= helper('paginator.pagination', ['show_limit' => false) ?>
+<?= helper('paginator.pagination', ['show_limit' => false]) ?>
 ````
 
 See also: [Collection > Paginating](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#paginating)
