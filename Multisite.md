@@ -76,4 +76,4 @@ See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools
 
 ## Limitations
 
-The multi-site support only works for content and data managed through Joomlatools Pages, and thus stored on the filesystem, it's not able to create a full database driven multi-site environment in Joomla.
+The multi-site support only works for content and data managed through Joomlatools Pages, and thus stored on the filesystem, it's not capable to create a full database driven multi-site environment in Joomla.
