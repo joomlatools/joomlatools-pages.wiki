@@ -42,7 +42,7 @@ return array(
 
 #### Rules
 
-- Routes are resolved in FIFO order. The first defined route is resolved first, if it cannot be resolved the next route is used, and so on.
+- Routes are resolved in FIFO order. The first defined route is resolved first, if it cannot be resolved the next route is tried, and so on.
 - Routes are resolved against the HOST + PATH information of the URL. The url schema eg, `http://` or `https://` should be omitted from the route, otherwise it will not resolve. 
 
 #### Wildcards
