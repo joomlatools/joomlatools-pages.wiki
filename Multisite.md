@@ -1,6 +1,6 @@
 Joomlatools Pages has build in multi-site support. A default installation of pages will use the root `/joomlatools-pages` folder, with multi-site is enabled it becomes possible to re-configure this default folder and add additional sites.
 
-## 1. Configure default
+## Configure default
 
 To re-configure the default site you need to add a `configuration-pages.php` to your Joomla root, or in case of [Joomlatools Platform](https://www.joomlatools.com/developer/platform) to `/config` directory.  The configuration will re-define the location of your site:
 
@@ -15,7 +15,7 @@ return array(
 
 The default value for the sites config option is `[*] => JPATH_ROOT.'/joomlatools-pages'`
 
-## 2. Adding sites
+## Adding sites
 
 To add additional sites a route for each site need to be added that resolves the URL to a directory on the file system. 
 
@@ -46,7 +46,7 @@ See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools
 
 _Note:_ You can add additional global configuration options to `configuration-pages.php`. You can still override the options per site in the sites `config.php` 
 
-## 3.  Routing sites
+## Routing sites
 
 Instead of defining a single route per site, it's possible define a route that can route multiple domains. For example to dynamically route all subdomains you can use the following route:
 
@@ -64,3 +64,8 @@ return array(
 - `[alpha:site]` is a named wildcard that matches the domain. It will only match alphabetic subdomains, and it will not match `example.com`
 
 See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#wildcards)
+
+
+## Limitations
+
+The multi-site support only works for content and data managed through Joomlatools Pages, stored on the filesystem, it's not able to create a full multi-site environment in Joomla.
