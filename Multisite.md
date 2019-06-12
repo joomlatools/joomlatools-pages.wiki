@@ -54,7 +54,7 @@ See also: [URLs and Linking > Routes > Wildcards](https://github.com/joomlatools
 
 _Note:_ You can add additional global configuration options to `configuration-pages.php`. You can still override the options per site in the sites `config.php`
 
-#### Server
+#### Vagrant
 
 To add additional sites in our [Joomlatools Vagrant Box](https://www.joomlatools.com/developer/tools/vagrant/) you need to edit your vhost file at `/etc/apache2/sites-available/` and add `domain.example.com` to the `ServerAlias` directive then add `domain.example.com` to your `/etc/hosts` on your host machine and restart apache2 with `box server:restart apache2` 
 
