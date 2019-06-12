@@ -29,6 +29,8 @@ A lot! Joomlatools Pages is more than just a static content generator, Pages:
 
 - ... has a completely re-built [routing system](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) to create internal links and handle both internal and external redirects.
 
+- ... comes with multisite support making it super easy to create different micro-sites, landing pages squeeze pages with a single Joomla installation! 
+
 And best of all ... Pages **doesn't need a database** to work, everything happens through the filesystem.
 
 ## Who is Joomlatools Pages for?
