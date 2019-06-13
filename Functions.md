@@ -11,6 +11,10 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [import()](#import)
 - [date()](#date)
 - [slug()](#slug)
+- [json()](#json)
+- [format](#format)
+- [replace](#replace)
+- [debug](#debug]
 
 ## page()
 
@@ -144,5 +148,21 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 [todo]
 
 ## slug()
+
+[todo]
+
+## json()
+
+[todo]
+
+## format()
+
+[todo]
+
+## replace()
+
+[todo]
+
+## debug()
 
 [todo]
