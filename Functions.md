@@ -14,7 +14,6 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [json()](#json)
 - [format](#format)
 - [replace](#replace)
-- [debug](#debug]
 
 ## page()
 
@@ -160,9 +159,5 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 [todo]
 
 ## replace()
-
-[todo]
-
-## debug()
 
 [todo]
