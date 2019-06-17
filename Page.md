@@ -1,10 +1,11 @@
 A page is the fundamental building block of Joomlatools Pages and is a special type of template. This is where you write your content to be displayed in the frontend. 
 
-By default, pages files are loaded from the `/pages` directory.  They have the ability to create URLs based on how they are arranged in your folder tree.
+By default, pages files are loaded from the `/pages` directory. They have the ability to create URLs based on how they are arranged in your folder tree.
 
 #### Table of contents
 - [Frontmatter](#frontmatter)
 - [The page() function](#the-page-function)
+- [Excluding Directories](#excluding-directories)
 
 ## Frontmatter
 
@@ -196,5 +197,8 @@ You can use the `page()` function with any arguments to retrieve the active page
 
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
 
+## Excluding Pages
 
+If you want to exclude a page from being indexed you can prefix it with an '_' underscore. For example '_mypage.html.php'. 
 
+If you want to exclide a directory and all of it's contents you can include a '.ignore' file in the directory and Pages will not index the directory and it's contents. 
