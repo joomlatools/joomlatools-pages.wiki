@@ -10,10 +10,11 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
-- v0.10 - Multi-site [#121](https://github.com/joomlatools/joomlatools-pages/issues/121) 
+
 
 #### Documented
 
+- v0.10 - Multi-site [#121](https://github.com/joomlatools/joomlatools-pages/issues/121) 
 - v0.9 - Opengraph [#89](https://github.com/joomlatools/joomlatools-pages/issues/89)
 - v0.8 - Filesystem, database, remote collections [#77](https://github.com/joomlatools/joomlatools-pages/issues/77)
 - v0.7 - Bug fixes [#62](https://github.com/joomlatools/joomlatools-pages/issues/62)
