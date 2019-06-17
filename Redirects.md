@@ -51,7 +51,7 @@ A path and/or target can be dynamic in which case named path arguments will be r
 ]
 ````
 
-See also: [URLs and Linking > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routing#configuring-routes)
+See also: [URLs and Linking > Routes > Configuring Routes ](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#configuring-routes)
 
 ## Internal Redirects
 
