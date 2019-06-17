@@ -10,7 +10,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
-
+- All releases have been documented.
 
 #### Documented
 
