@@ -91,9 +91,20 @@ See also: [Collection > State](https://github.com/joomlatools/joomlatools-pages/
 
 ## attributes()
 
-The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute could be empty and you don't want to render its name. For example:
+The `attributes()` template function allows you to generate HTML element attributes. This is especially useful if the attribute could be empty and you don't want to render its name. The function can be used in two ways:
+
+#### attributes($key, $value)
+
+For example:
 ```html
 <a <?= attribute('class', $classes);?> <!-- if $classes is empty, it will not generate anything.-->
+```
+
+#### attributes($array)
+
+For example:
+```html
+<a <?= attribute(['class' => $classes, 'id' => 'id');?> <!-- if $classes is empty, it will not generate a class attribute.-->
 ```
 
 ## helper()
