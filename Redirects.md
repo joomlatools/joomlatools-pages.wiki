@@ -1,4 +1,4 @@
-Joomlatools Pages supports two methods of redirecting. "External" (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. Both have their pros and cons.
+Joomlatools Pages supports two methods of redirecting. "External" (ie. permanent) redirects, and "Internal" (ie. temporary) redirects. Both have their specific uses.
 
 Redirects can be defined either in the page frontmatter or in the configuration. Through the configuration, it's possible to create routed redirects that will match multiple URLs. 
 
