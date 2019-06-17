@@ -66,7 +66,7 @@ Pages will parse all templates and cache them as PHP files. This means that the 
 <?php
   return array(
      'template_cache'       => JDEBUG ? false : true,
-     'template_cache_path'  => JPATH_ADMINISTRATOR.'/cache/koowa.templates'
+     'template_cache_path'  => JPATH_ROOT.'/joomlatools-pages/cache'
 );
 ``` 
 
