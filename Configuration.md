@@ -259,7 +259,7 @@ See also: [Advanced > Multisite](https://github.com/joomlatools/joomlatools-page
 
 ### template
 
-The `template` setting defines the Joomla template instead of relying on the configured template in Joomla. When set to FALSE no Joomla template will be used and the page will be rendered directly.
+The `template` setting defines the Joomla template instead of relying on the configured template in Joomla.
 
 ````php
 'template' => 'protostar'
