@@ -12,8 +12,8 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [date()](#date)
 - [slug()](#slug)
 - [json()](#json)
-- [format](#format)
-- [replace](#replace)
+- [format()](#format)
+- [replace()](#replace)
 
 ## page()
 
