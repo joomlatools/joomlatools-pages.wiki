@@ -172,3 +172,7 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 ## replace()
 
 [todo]
+
+## debug()
+
+[todo]
