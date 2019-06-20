@@ -2,7 +2,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.11.0: [Theme support](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
+- v0.12.0: [Extension API](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.12.0)
 
 #### Planned
 
@@ -10,8 +10,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
-- All releases have been documented.
-
+- v0.10.0 [Theme and error pages](https://github.com/joomlatools/joomlatools-pages/issues/140)
 #### Documented
 
 - v0.10 - Multi-site [#121](https://github.com/joomlatools/joomlatools-pages/issues/121) 
