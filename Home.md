@@ -21,7 +21,7 @@ A lot! Joomlatools Pages is more than just a static content generator, Pages:
 
 - ... can create [modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules) on the fly and insert them into any module position defined by your template, Pages also makes it possible to define new module positions on the fly.
 
-- ... will automatically create [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) and Twitter meta data tags and add them to your page, helping to improve SEO.
+- ... will automatically create [Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) and Twitter meta data tags and add them to your page, and has out of the box support for canonical url's helping to improve SEO.
 
 - ... cures module-itis with a new mechanism for template overrides that lets you [decorate the output in any component](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration), on one or more Joomla pages, allowing to add modules or other content around the component's output.
 
