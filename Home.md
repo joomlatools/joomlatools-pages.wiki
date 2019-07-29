@@ -11,7 +11,7 @@ For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/intro
 
 ## What can Joomlatools Pages do?
 
-A lot! Joomlatools Pages is more than just a static content generator, Pages:
+A lot! Joomlatools Pages is more than just a page generator, Pages:
 
 - ... includes a new [PHP based template system](https://github.com/joomlatools/joomlatools-pages/wiki/Templates), supporting hierarchical layouts and partials, making it very easy to re-use templates and build more complex website designs.
 
