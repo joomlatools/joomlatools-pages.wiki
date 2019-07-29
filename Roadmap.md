@@ -12,7 +12,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 #### Released
 
 - v0.12: [Extension API](https://github.com/joomlatools/joomlatools-pages/issues/148)
-- v0.11 [Theme and error pages](https://github.com/joomlatools/joomlatools-pages/issues/140)
+- v0.11 [Theme support and error pages](https://github.com/joomlatools/joomlatools-pages/issues/140)
 
 #### Documented
 
