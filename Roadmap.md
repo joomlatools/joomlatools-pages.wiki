@@ -6,7 +6,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Planned
 
-- [Editable Collections](https://github.com/joomlatools/joomlatools-pages/issues/188]
+- [Editable Collections](https://github.com/joomlatools/joomlatools-pages/issues/188)
 - [User Authentication](https://github.com/joomlatools/joomlatools-pages/issues/149) 
 - [Full Text Search](https://github.com/joomlatools/joomlatools-pages/issues/90)
 
