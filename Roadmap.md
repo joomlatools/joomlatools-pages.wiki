@@ -2,16 +2,18 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.14: [JSONAPI](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.14.0)
+- v0.16: [Joomla Articles](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.16.0)
+- v0.17: [Editable Collections](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.17.0)
 
 #### Planned
 
-- [Editable Collections](https://github.com/joomlatools/joomlatools-pages/issues/188)
 - [User Authentication](https://github.com/joomlatools/joomlatools-pages/issues/149) 
 - [Full Text Search](https://github.com/joomlatools/joomlatools-pages/issues/90)
 
 #### Released
 
+- v0.15: [Joomla installer support](https://github.com/joomlatools/joomlatools-pages/issues/209)
+- v0.14: [JSONAPI](https://github.com/joomlatools/joomlatools-pages/issues/177)
 - v0.13: [Form and CSV support](https://github.com/joomlatools/joomlatools-pages/issues/168)
 - v0.12: [Extension API](https://github.com/joomlatools/joomlatools-pages/issues/148)
 - v0.11 [Theme support and error pages](https://github.com/joomlatools/joomlatools-pages/issues/140)
