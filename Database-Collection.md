@@ -9,7 +9,7 @@ A collection can easily be retrieved from any database table.
 A database collection can be simply defined by specifying the table where the collection should be retrieved from, for example:
 ```yaml
 collection:
-   source: database?table=users
+   model: database?table=users
 ```
 *Note:* `database` is a shortcut for the `com:pages.model.database` identifier
 
