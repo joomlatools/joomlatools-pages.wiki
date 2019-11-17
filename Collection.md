@@ -2,7 +2,7 @@ Collections are simply a group of items. While each _item_ tends to be unique, _
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
-* [Source](#source)
+* [Model](#model)
    * [Identifier](#identifier)
    * [Query](#query)
 * [State](#state)
@@ -16,7 +16,7 @@ Collections are simply a group of items. While each _item_ tends to be unique, _
 A collection is defined in the frontmatter of the page.
 ```yaml
 collection: 
-   source: identifier[?query]
+   model: identifier[?query]
    state:
         limit: int 
         offset: int
@@ -24,40 +24,40 @@ collection:
         sort: string, order
 ```
 
-- **Source**: The source string is an URL of the format identifier[?query]. The identifier defines the collection name of for custom collections the object identifier. The query is optional, not every collection supports it. 
+- **Model**: The model string is an URL of the format identifier[?query]. The identifier defines the model name or for custom models the object identifier. The query is optional, not every collection supports it. 
 
 - **State**:  The state is an associative property array that allows you to filter the collection to retrieve a specific subset of the items. 
 
-## Source
+## Model
 
-The source is an URL of the format identifier[?query]. The query is optional and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
+The model is an URL of the format identifier[?query]. The query is optional and offers support for the [URI template standard](https://tools.ietf.org/html/rfc6570). URI templates add a special syntax to replace template place holders with state variables.
 
 ### Identifier
 
 Out-of-the-box Pages supports different collections. It's also possible to create your own custom collections.
 
-1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) (default) - a collection will be retrieved from within the pages folder. If a source is not specified in the frontmatter, the collection is automatically `pages`.
+1. [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) (default) - a collection will be retrieved from within the pages folder. If a model is not specified in the frontmatter, the collection is automatically `pages`.
 2. [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) - a collection will be created from one or more [data files](https://github.com/joomlatools/joomlatools-pages/wiki/Data) in the filesystem.
 3. [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) - a collection will be created from any database table.
 4. [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) - a collection will be created from any URL as long as the URL returns structured data.
 
 ### Query 
 
-The source query is optional and makes use of [URI template standard](https://tools.ietf.org/html/rfc6570). Query template place holders are replaced with state variables to generate the source URL.
+The model query is optional and makes use of [URI template standard](https://tools.ietf.org/html/rfc6570). Query template place holders are replaced with state variables to generate the model URL.
 
 ```yaml
 collection:
-   source: collection?{?a,b}
+   model: collection?{?a,b}
    state:
      a: hi
      b: there
 ```
 
-The resulting collection source would be `collection?a=hi&b=there`. URI templates aren't limited to just simple variable replacements; URI templates can provide an enormous amount of flexibility when creating request URIs.
+The resulting collection model would be `collection?a=hi&b=there`. URI templates aren't limited to just simple variable replacements; URI templates can provide an enormous amount of flexibility when creating request URIs.
 
 ```yaml
 collection:
-   source: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
+   model: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
    state:
      path: /foo/bar
      segments: ['one', 'two']
@@ -66,7 +66,7 @@ collection:
         more: value
 ```
 
-The resulting collection source would be `webservice?url=http://example.com/foo/bar/one/two?query=test&more=value`.
+The resulting collection model would be `webservice?url=http://example.com/foo/bar/one/two?query=test&more=value`.
 
 _Note_: URI template expressions need to be enclosed in an opening and closing brace (e.g. `{var}`). You can learn about all of the different features of URI templates by reading the [URI templates RFC](https://tools.ietf.org/html/rfc6570)
 
@@ -117,7 +117,7 @@ collection('pages', ['search' => 'published:1']);
 
 ## The collection() function
 
-If you want to retrieve a collection, you can use the `collection($source, $state)` function and it will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
+If you want to retrieve a collection, you can use the `collection($model, $state)` function and it will return a [traversable](https://www.php.net/manual/en/class.traversable.php) object.
 
 The `$state` function parameter should be a php array that defines the specific state to be used to filter the collection.
 
