@@ -9,7 +9,7 @@ A collection can easily be retrieved from any URL.
 A web service collection is defined by specifying the URL where the collection should be retrieved from, for example:
 ```yaml
 collection:
-   source: webservice?url=http://www.example.com
+   model: webservice?url=http://www.example.com
 ```
 *Note:* `webservice` is a shortcut for `com:pages.model.webservice`.
 
@@ -18,7 +18,7 @@ collection:
 The `url` parameter defines the location for the web service collection and can be templated using the template URIs standard. When a template URI is used, the model state will be used to expand the template URL, for example:
 ```yaml
 collection:
-   source: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
+   model: webservice?url=http://example.com{+path}{/segments*}{?query,data*}
    state:
      path: /foo/bar
      segments: ['one', 'two']
