@@ -9,7 +9,7 @@ A pages collection defines a list of pages based on a path and additional state 
 A collection is defined in the frontmatter of the page.
 ```yaml
 collection: 
-   source: pages
+   model: pages
    state:
         recurse: bool
         level: int
