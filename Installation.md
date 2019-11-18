@@ -1,4 +1,4 @@
-Joomlatools Pages can be installed in two ways, using Composer or using our Joomlatools Console.  
+Joomlatools Pages can be installed in three ways, using Joomla Installer, with [Composer]https://getcomposer.org/) or using our [Joomlatools Console](https://github.com/joomlatools/joomlatools-console)
 
 #### Table of contents
 - [Requirements](#requirements)
@@ -19,6 +19,9 @@ This is the default and recommended installation procedure and is intended for i
 
 2. Upload the package using the Joomla installer. 
 
+Or 
+
+1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.15.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.15.0/com_pages_v0.15.0.zip) 
 ## Installing with Composer
 
 1. At the root of your Joomla site, edit `composer.json` and add the following:
