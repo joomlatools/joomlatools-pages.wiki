@@ -2,6 +2,7 @@ Joomlatools Pages can be installed in two ways, using Composer or using our Joom
 
 #### Table of contents
 - [Requirements](#requirements)
+- [Installing with Installer](#installing-with-installer)
 - [Installing with Composer](#installing-with-composer) (for testing)
 - [Installing with Console ](#installing-with-console)  (for development)
 
@@ -10,18 +11,17 @@ Joomlatools Pages can be installed in two ways, using Composer or using our Joom
 * Joomla 3.6.5 
 * PHP7 or newer
 
-## Installing with Composer
+## Installing with Installer
 
 This is the default and recommended installation procedure and is intended for if you want to start exploring pages for your own Joomla sites. 
 
-1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
+1. Download the package: [com_pages_v0.15.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.15.0/com_pages_v0.15.0.zip)
 
-3. In your Joomlatools Box, create your site.
-```
-$ joomla site:create mysite
-```
+2. Upload the package using the Joomla installer. 
 
-3. At the root of your Joomla site, edit `composer.json` and add the following:
+## Installing with Composer
+
+1. At the root of your Joomla site, edit `composer.json` and add the following:
 ```
 "minimum-stability": "dev"
 ```
@@ -63,4 +63,4 @@ $ joomla extension:register mysite pages component
 6. Login to your site administrator with the login details `admin`/`admin`. 
 7. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
-Congratulations! You are all set to create your first page.
+Congratulations! You are all set to [create your first page](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started)
