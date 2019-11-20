@@ -4,7 +4,7 @@ Joomlatools Pages is a **dynamic page generator with a flat-file bias** for [Joo
 
 Pages takes your custom HTML, PHP or Markdown files and structured data churns through layouts to create a page, then injects that back into your site.  Throughout that process, you can tweak how you want the page to look, what data gets displayed in the layout, and more.
 
-Pages is **flat-file biased**, and **doesn't require a database** to work. Everything happens through the filesystem. Pages can however very easily connect to any database, or webservice.
+Pages is **flat-file biased**, and **doesn't require a database** to work. Everything happens through the filesystem. Pages can however very easily connect to any database, or webservice to fetch data you need.
 
 ## Why Joomlatools Pages?
 
