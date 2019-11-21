@@ -36,7 +36,7 @@ And best of all ... Pages **doesn't need a database** to work, everything happen
 
 ## Who is Joomlatools Pages for?
 
-Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with HTML, JSON, Markdown, etc. Only basic knowledge of PHP is required.
+Joomlatools Pages is for website developers and designers who create bespoke Joomla sites and have experience with HTML, JSON, Markdown, etc. If you know how to use notepad you can work with Pages, knowledge of PHP is not required to get started.
 
 ## Contributing
 
