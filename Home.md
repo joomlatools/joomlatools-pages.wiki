@@ -2,7 +2,7 @@
 
 Joomlatools Pages is an easy to use **dynamic page generator** for [Joomla](http://www.joomla.org) inspired by the ideas and concepts of flat-file CMS systems like [Grav](https://getgrav.org/) and [Statamic](statamic.com) and static site generators like [Jekyll]( https://jekyllrb.com), [Hugo](https://gohugo.io), [Gatsby](https://www.gatsbyjs.org/) etc. 
 
-Pages takes your custom HTML, PHP or Markdown files and structured data churns through layouts to create a page, then injects that back into your site.  Throughout that process, you can tweak how you want the page to look, what data gets displayed in the layout, and more.
+Pages takes your Markdown files, custom HTML, PHP and structured data churns through layouts to create a page, then injects that back into your site.  Throughout that process, you can tweak how you want the page to look, what data gets displayed in the layout, and more.
 
 Pages has a **flat-file bias**, and **doesn't require a database** to work. The content you’ll render on your site is generally written using Markdown, but you can use any kind of data source, like a, MySQL or NoSQL database, a [headless CMS](https://headlesscms.org) or a web service like [Contentful](https://www.contentful.com).
 
