@@ -31,7 +31,7 @@ Or
 
 3. In your terminal, go to your Joomla site folder and run the following command (*):
 ```bash
-$ composer require joomlatools/pages:v0.10.0 --ignore-platform-reqs
+$ composer require joomlatools/pages:v0.15.0 --ignore-platform-reqs
 ```
 
 4. Login to your site administrator with the login details `admin`/`admin`. 
