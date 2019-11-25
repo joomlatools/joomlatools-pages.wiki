@@ -1,6 +1,7 @@
 ## HTTP 
 
 - [HTTPwg](https://httpwg.org)
+- [Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content](https://tools.ietf.org/html/rfc7231)
 
 ### HTTP Caching
 
@@ -12,3 +13,17 @@
 - [Effective Cache Control](https://sookocheff.com/post/api/effective-caching/)
 - [Caching Tutorial](https://www.mnot.net/cache_docs/)
 - [Things Caches Do](https://tomayko.com/blog/2008/things-caches-do)
+
+## Web API
+
+- [Web Concepts](http://webconcepts.info)
+- [Standards.REST](https://standards.rest)
+- [API Handyman](https://apihandyman.io)
+
+### REST Guidelines
+
+- [Zalando](https://opensource.zalando.com/restful-api-guidelines/index.html)
+- [Atlassian](https://developer.atlassian.com/server/framework/atlassian-sdk/atlassian-rest-api-design-guidelines-version-1/)
+- [Introspected REST](https://introspected.rest/)
+- [National Bank of Belgium](https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki)
+- [ATO](https://github.com/Robinyo/restful-api-design-guidelines/)
