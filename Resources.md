@@ -2,7 +2,7 @@
 
 - [HTTPwg](https://httpwg.org)
 
-### Caching
+### HTTP Caching
 
 - [Hypertext Transfer Protocol (HTTP/1.1): Caching](https://tools.ietf.org/html/rfc7234)
 - [HTTP Caching Tests](https://cache-tests.fyi)
