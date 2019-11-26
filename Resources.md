@@ -13,6 +13,7 @@
 - [Effective Cache Control](https://sookocheff.com/post/api/effective-caching/)
 - [Caching Tutorial](https://www.mnot.net/cache_docs/)
 - [Things Caches Do](https://tomayko.com/blog/2008/things-caches-do)
+- [Browser Caching](https://www.mnot.net/blog/2017/03/16/browser-caching)
 
 ## Web API
 
