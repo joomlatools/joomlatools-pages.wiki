@@ -14,6 +14,7 @@
 - [Caching Tutorial](https://www.mnot.net/cache_docs/)
 - [Things Caches Do](https://tomayko.com/blog/2008/things-caches-do)
 - [Browser Caching](https://www.mnot.net/blog/2017/03/16/browser-caching)
+- [Working with the Http Cache](https://www.brianstorti.com/working-with-http-cache)
 
 ## Web API
 
