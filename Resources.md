@@ -29,3 +29,11 @@
 - [Introspected REST](https://introspected.rest/)
 - [National Bank of Belgium](https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki)
 - [ATO](https://github.com/Robinyo/restful-api-design-guidelines/)
+
+## Browser
+
+### Images
+
+- [Complete Guide to Responsive Images (2019)](https://medium.com/@elad/a-complete-guide-for-responsive-images-b13db359c6c7)
+- [Responsive Images Series (2015)](https://cloudfour.com/thinks/responsive-images-101-definitions)
+- [Srcset and Sizes (2014)](https://ericportis.com/posts/2014/srcset-sizes/)
