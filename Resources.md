@@ -32,7 +32,7 @@
 
 ## Browser
 
-### Images
+### Responsive Images
 
 - [Complete Guide to Responsive Images (2019)](https://medium.com/@elad/a-complete-guide-for-responsive-images-b13db359c6c7)
 - [Responsive Images Series (2015)](https://cloudfour.com/thinks/responsive-images-101-definitions)
