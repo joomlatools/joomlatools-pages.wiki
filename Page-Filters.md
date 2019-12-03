@@ -9,7 +9,7 @@ Some filters are enabled by default while others need to be specified in the pag
 * [Code highlighter](code-highlighter)
 * [Multiple filters](multiple-filters)
 
-## Partial
+## Inline Partial
 To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. This can, for example, be used to render a piece of Markdown inline.
 
 Example:
