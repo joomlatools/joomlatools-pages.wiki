@@ -16,13 +16,13 @@
 - [Browser Caching](https://www.mnot.net/blog/2017/03/16/browser-caching)
 - [Working with the Http Cache](https://www.brianstorti.com/working-with-http-cache)
 
-## Web API
+## REST API
 
 - [Web Concepts](http://webconcepts.info)
 - [Standards.REST](https://standards.rest)
 - [API Handyman](https://apihandyman.io)
 
-### REST Guidelines
+### Guidelines
 
 - [Zalando](https://opensource.zalando.com/restful-api-guidelines/index.html)
 - [Atlassian](https://developer.atlassian.com/server/framework/atlassian-sdk/atlassian-rest-api-design-guidelines-version-1/)
