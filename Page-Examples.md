@@ -1,0 +1,44 @@
+#### Table of contents
+- [HTML Page](#html-page)
+- [Markdown Page](#markdown-page)
+- [PHP Page](#page-page) 
+
+## HTML Page
+
+````html
+---
+title: A html page
+summary: This page is a static html page.
+---
+
+<h2>Hello World</h2>
+
+<p>Hello World from Markdown!</p>
+````
+
+## Markdown Page
+
+````md
+---
+title: A php page
+summary: This page is rendered by the Markdown engine.
+---
+
+## Hello World
+
+Hello World from Markdown!
+````
+
+## PHP Page
+
+````php
+---
+title: A markdown page
+summary: This page is rendered by the PHP engine.
+---
+
+<h2>Hello World</h2>
+
+<? $greeting = 'Hello World from PHP' ?>
+<?= $greeting ?>
+````
