@@ -5,7 +5,7 @@
 
 ## HTML Page
 
-````html
+````
 ---
 title: A html page
 summary: This page is a static html page.
@@ -18,7 +18,7 @@ summary: This page is a static html page.
 
 ## Markdown Page
 
-````md
+````
 ---
 title: A php page
 summary: This page is rendered by the Markdown engine.
@@ -31,7 +31,7 @@ Hello World from Markdown!
 
 ## PHP Page
 
-````php
+````
 ---
 title: A markdown page
 summary: This page is rendered by the PHP engine.
