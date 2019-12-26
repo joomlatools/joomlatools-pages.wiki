@@ -60,6 +60,8 @@ To add additional sites in our [Joomlatools Vagrant Box](https://www.joomlatools
 
 ## Routing sites
 
+### Subdomain
+
 Instead of defining a single route per site, it's possible define a route that can route multiple domains. For example to dynamically route all subdomains you can use the following route:
 
 ````php
@@ -70,6 +72,8 @@ return array(
     ],
 );
 ````
+
+### Subfolder
 
 In case you want to create multiple sites as subfolders you need be careful to make sure that your `/pages` directory maps to the absolute url path. For example:
 
