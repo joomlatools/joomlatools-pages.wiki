@@ -5,6 +5,8 @@
 
 ## HTML Page
 
+file: `/joomlatools-pages/pages/index.html`
+
 ````
 ---
 title: A html page
@@ -18,6 +20,8 @@ summary: This page is a static html page.
 
 ## Markdown Page
 
+file: `/joomlatools-pages/pages/index.html.md`
+
 ````
 ---
 title: A php page
@@ -30,6 +34,8 @@ Hello World from Markdown!
 ````
 
 ## PHP Page
+
+file: `/joomlatools-pages/pages/index.html.php`
 
 ````
 ---
