@@ -24,7 +24,7 @@ file: `/joomlatools-pages/pages/index.html.md`
 
 ````
 ---
-title: A php page
+title: A Markdown page
 summary: This page is rendered by the Markdown engine.
 ---
 
@@ -39,7 +39,7 @@ file: `/joomlatools-pages/pages/index.html.php`
 
 ````
 ---
-title: A markdown page
+title: A PHP page
 summary: This page is rendered by the PHP engine.
 ---
 
