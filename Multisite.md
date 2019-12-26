@@ -71,6 +71,20 @@ return array(
 );
 ````
 
+In case you want to create multiple sites as subfolders you need be careful to make sure that your `/pages` directory maps to the absolute url path. For example:
+
+````php
+<?php
+return array(
+    'sites' => [
+        '[www.]?example.com/[foo|bar:site]/[*]?' => JPATH_ROOT.'/sites/[:site]',
+    ],
+);
+````
+
+In this example there are two sub sites `foo` and `bar` the `/pages` directory needs to contain the `/pages/foo` and/or `/pages/bar` subdirectory or otherwise the pages will not be found. 
+
+
 #### Wildcards
 
 - `[alpha:site]` is a named wildcard that matches the domain. It will only match alphabetic subdomains, and it will not match `example.com`
