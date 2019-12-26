@@ -9,13 +9,13 @@ file: `/joomlatools-pages/pages/index.html`
 
 ````
 ---
-title: A html page
-summary: This page is a static html page.
+title: A HTML page
+summary: This page is a static HTML page.
 ---
 
 <h2>Hello World</h2>
 
-<p>Hello World from Markdown!</p>
+<p>Hello World from HTML!</p>
 ````
 
 ## Markdown Page
@@ -43,8 +43,9 @@ title: A PHP page
 summary: This page is rendered by the PHP engine.
 ---
 
-<h2>Hello World</h2>
+<? $greeting = 'Hello World' ?>
 
-<? $greeting = 'Hello World from PHP' ?>
-<?= $greeting ?>
+<h2><?= $greeting ?></h2>
+
+<?= sprintf('%s from PHP', $greeting); ?>
 ````
