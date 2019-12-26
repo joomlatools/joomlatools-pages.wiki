@@ -33,6 +33,7 @@
 # Performance
 
 - [Web Performance 101](https://3perf.com/talks/web-perf-101)
+- [Fast load times](https://web.dev/fast/)
 - [Preload, prefetch and other link tags](https://3perf.com/blog/link-rels)
 
 ## Images
