@@ -51,6 +51,8 @@ direction: rtl
 ```
 All the frontmatter properties are available as variables in the page except for the `layout` property which is used to load the layout of the page.
 
+The `content`, `text` and `excerpt` properties are based on the content of the page. Setting them as part of the frontmatter would override the  
+
 #### Custom properties
 
 Custom properties can be defined in the frontmatter and become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Collection > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state))
