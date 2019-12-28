@@ -51,7 +51,7 @@ direction: rtl
 ```
 All the frontmatter properties are available as variables in the page except for the `layout` property which is used to load the layout of the page.
 
-The `content`, `text` and `excerpt` properties are based on the content of the page. Setting them as part of the frontmatter would override the  
+The `content`, `text` and `excerpt` properties are based on the content of the page. Setting them as part of the frontmatter will override the page content.
 
 #### Custom properties
 
