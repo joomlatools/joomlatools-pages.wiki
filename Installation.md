@@ -21,7 +21,8 @@ This is the default and recommended installation procedure and is intended for i
 
 Or 
 
-1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.15.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.15.0/com_pages_v0.15.0.zip) 
+1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.16.1.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.16.1/com_pages_v0.16.1.zip) 
+
 ## Installing with Composer
 
 1. At the root of your Joomla site, edit `composer.json` and add the following:
