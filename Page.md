@@ -46,6 +46,7 @@ metadata:
 process: 
      filters: []
 collection: false
+language: en-GB
 direction: rtl
 ---
 ```
@@ -184,6 +185,9 @@ Possible values:
 * `ltr` : left-to-right
 
 _Note_: `auto` is supported by all HTML5-capable browsers. With this setting, the browser automatically detects the main language on the page and sets the appropriate direction.
+
+### Language
+Specifies the language of the page. The default value is `en-GB`.  
 
 ## The page() function
 
