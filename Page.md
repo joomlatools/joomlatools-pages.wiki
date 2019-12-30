@@ -84,7 +84,7 @@ The rendered content of the page. If the page hasn't been rendered yet, the cont
 A page has an additional `text` parameter that gives you access to the text of the page. If the page includes a `<!--more-->` tag, it will return the text below the tag. 
 
 ### Excerpt
-The excerpt is the part of the page above the `<--more -!>` tag. If no tag exists, the excerpt will return empty.
+The excerpt is the part of the page above the `<!--more-->` tag. If no tag exists, the excerpt will return empty.
 
 ### Image
 
