@@ -18,7 +18,7 @@ For example:
 * Title: `Hello World`
 * Alias: `hello`
 
-Now save this, and in your browser go to http://example.com/index.php/hello or http://example.com/hello (if you have url rewriting enabled in your Joomla configuration)
+Now save this, and in your browser go to http://example.com/index.php/hello or http://example.com/hello with SEF enabled in Joomla
 
 
 
