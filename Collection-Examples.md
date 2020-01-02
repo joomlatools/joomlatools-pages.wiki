@@ -26,7 +26,7 @@ collection:
 visible: false
 ---
 
-<?= import('com:pages.pages.newsfeed.rss'); ?>
+<?= import('com:pages.collection.newsfeed.rss'); ?>
 ```
 
 ## XML Sitemap
@@ -49,7 +49,7 @@ collection:
 visible: false
 ---
 
-<?= import('com:pages.pages.sitemap.xml'); ?>
+<?= import('com:pages.collection.sitemap.xml'); ?>
 ```
 
 ### Adding pages to the sitemap
