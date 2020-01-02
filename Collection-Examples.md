@@ -47,6 +47,8 @@ collection:
         order: desc
         recurse: false
 visible: false
+metadata:
+    robots: [noindex]
 ---
 
 <?= import('com:pages.collection.sitemap.xml'); ?>
