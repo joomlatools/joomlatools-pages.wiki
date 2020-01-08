@@ -39,7 +39,10 @@ You can also pass variables to a partial. For example, suppose you have a partia
 The `<?= $note ?>` is a variable that gets populated when you import the partial and specify a value for that parameter, like this:
 
 ````php
-<?= import('/partials/note.html, ['title' => 'My Note Title', 'note' => "This is my sample note."]) ?>
+<?= import('/partials/note.html, [
+    'title' => 'My Note Title',  
+    'note' => "This is my sample note."
+]) ?>
 ````
 
 The value of content (which is "This is my sample note") will be inserted into the `$content` variable.
