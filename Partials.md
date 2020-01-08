@@ -41,7 +41,7 @@ The `<?= $note ?>` is a variable that gets populated when you import the partial
 ````php
 <?= import('/partials/note.html, [
     'title' => 'My Note Title',  
-    'note' => "This is my sample note."
+    'content' => "This is my sample note."
 ]) ?>
 ````
 
