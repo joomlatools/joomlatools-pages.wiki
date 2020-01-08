@@ -30,18 +30,19 @@ The following partials are resolved relative to the folder the partials are impo
 You can also pass variables to a partial. For example, suppose you have a partial called `note.html` in your `/partials` directory that contains this formatting:
 
 ````php
+<h3><?= $title ?></h"<
 <div>
-<?= $note ?>
+   <?= $content ?>
 </div>
 ````
 
 The `<?= $note ?>` is a variable that gets populated when you import the partial and specify a value for that parameter, like this:
 
 ````php
-<?= import('/partials/note.html, ['content' => "This is my sample note."]) ?>
+<?= import('/partials/note.html, ['title' => 'My Note Title', 'note' => "This is my sample note."]) ?>
 ````
 
-The value of content (which is "This is my sample note") will be inserted into the `$note` variable.
+The value of content (which is "This is my sample note") will be inserted into the `$content` variable.
 
 Passing variables to includes is especially helpful when you want to hide complex formatting away from your Markdown content.
 
