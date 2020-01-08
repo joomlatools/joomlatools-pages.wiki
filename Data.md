@@ -46,10 +46,14 @@ _Note:_ A non-associative array will be interpreted as an array of data location
 
 ## Methods
 ### Shuffle
-Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffle()` methods. This methods works in the same way as [shuffle](http://php.net/manual/en/function.shuffle.php).
+Data can be shuffled by calling the `shuffle()` or `data('testimonials')->shuffle()` methods. 
+
+This methods works in the same way as [shuffle](http://php.net/manual/en/function.shuffle.php).
 
 ### Slice
-Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. This method works in the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
+Data can be sliced by calling the `slice($offset, $length = NULL)` method or `data('testimonials')->slice(0, 3)` method. 
+
+This method works in the same way as [array_slice](http://php.net/manual/en/function.array-slice.php).
 
 ### Filter
 Data can be filtered by calling the `filter($key, $value = NULL)` method. If only a key is specified, all items will be returned for which the key exists and is not NULL. If a value is set, the key will be matched against the value.
@@ -61,6 +65,8 @@ $data = data('product')->filter('image')
 ````
 
 In this example, all products that have an image will be returned.
+
+This method works in the same way as [array_filter](http://php.net/manual/en/function.array-filter.php).
 
 ### Flatten
 
