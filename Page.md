@@ -30,7 +30,7 @@ content: The content of the page
 text: The text of the page
 excerpt: The excerpt of the page
 image: An image for the page
-date: 01-17-2018 14:30:15
+date: 2018-01-17 14:30:15
 author: The author of the page
 published: true
 category: ''
