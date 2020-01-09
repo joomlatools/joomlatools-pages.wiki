@@ -43,9 +43,9 @@ title: A PHP page
 summary: This page is rendered by the PHP engine.
 ---
 
-<? $greeting = 'Hello World' ?>
+<h2><?= $title ?></h2
 
-<h2><?= $greeting ?></h2>
+<? $greeting = 'Hello World' ?>
 
 <?= sprintf('%s from PHP', $greeting); ?>
 ````
