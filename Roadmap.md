@@ -2,7 +2,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.17: [Joomla Articles](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.16.0)
+- v0.17: [Filtering and Joomla Articles](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.16.0)
 
 #### Planned
 
