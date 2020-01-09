@@ -93,7 +93,7 @@ return array(
 );
 ````
 
-In this example there are two sub sites `foo` and `bar` the `/pages` directory needs to contain the `/pages/foo` and/or `/pages/bar` subdirectory or otherwise pages for each site will not be found. 
+In this example there are two sub sites `/foo` and `/bar`, along with a default site at `/`. The `/pages` directory needs to contain the `/pages/foo` and/or `/pages/bar` subdirectory or otherwise pages for each site will not be found. 
 
 See also: [Using Menus > Creating a Page Menu Item](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Menus#creating-a-page-menu-item)
 
