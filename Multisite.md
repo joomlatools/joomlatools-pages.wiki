@@ -87,7 +87,8 @@ In case you want to create multiple sites as subfolders you need be careful to m
 <?php
 return array(
     'sites' => [
-        '[www.]?example.com/[foo|bar:site]/[*]?' => JPATH_ROOT.'/sites/[:site]',
+        '[*]/[foo|bar:site]/[**]?' => JPATH_ROOT.'/sites/[:site]',
+        '[*]' => JPATH_ROOT . '/sites/default'
     ],
 );
 ````
