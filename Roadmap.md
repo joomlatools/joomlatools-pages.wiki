@@ -2,7 +2,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.17: [Dom Parsing and Filtering](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.17.0)
+- v0.17: [Import Html and Filtering](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.17.0)
 - v0.18: [Joomla Articles](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.18.0)
 
 #### Planned
