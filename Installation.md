@@ -15,13 +15,13 @@ Joomlatools Pages can be installed in three ways, using Joomla Installer, with [
 
 This is the default and recommended installation procedure and is intended for if you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.16.2.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.16.2/com_pages_v0.16.2.zip)
+1. Download the latest release package: [com_pages_v0.17.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.17.0/com_pages_v0.17.0.zip)
 
 2. Upload the package using the Joomla installer. 
 
 Or 
 
-1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.16.2.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.16.1/com_pages_v0.16.2.zip) 
+1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.17.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.17.0/com_pages_v0.17.0.zip) 
 
 ## Installing with Composer
 
@@ -32,7 +32,7 @@ Or
 
 3. In your terminal, go to your Joomla site folder and run the following command (*):
 ```bash
-$ composer require joomlatools/pages:v0.16.1 --ignore-platform-reqs
+$ composer require joomlatools/pages:v0.17.0 --ignore-platform-reqs
 ```
 
 4. Login to your site administrator with the login details `admin`/`admin`. 
