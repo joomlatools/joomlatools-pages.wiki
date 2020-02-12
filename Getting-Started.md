@@ -16,7 +16,7 @@ Now save this, and in your browser go to http://example.com/index.php/hello
 
 If you have url rewriting enabled (recommended) in Joomla you can drop the /index.php and use http://example.com/hello 
 
-### Creating the menu item
+### Creating a menu item (optional)
 
 The following steps are options and not required, however if you want Joomla to show a menu item for your page you can do so by creating one. 
 
