@@ -18,7 +18,7 @@ If you have url rewriting enabled (recommended) in Joomla you can drop the /inde
 
 ### Creating the menu item
 
-> __Note: Since Pages 0.17.0 following steps are optional.__
+The following steps are options and not required, however if you want Joomla to show a menu item for your page you can do so by creating one. 
 
 In the administrator interface, go to your menu manager and create a new menu item. The Menu Item Type should be **Pages > Default**. Add the title and alias, making sure that the alias matches the file you created.
 For example:
