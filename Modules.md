@@ -75,7 +75,7 @@ Module parameters can be defined as custom attributes, for example:
 To define a module position use the following syntax:
 
 ```html
-<html:modules position="[position]" condition="[condition]">
+<ktml:modules position="[position]" condition="[condition]">
 ```
 
 where `[position]` is the name of the position and `[condition]` is an optional condition. Only if the condition evaluates to TRUE the modules will be rendered. 
