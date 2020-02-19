@@ -47,3 +47,6 @@
 - [Responsive Images Series (2015)](https://cloudfour.com/thinks/responsive-images-101-definitions)
 - [Srcset and Sizes (2014)](https://ericportis.com/posts/2014/srcset-sizes/)
 
+# Architecture
+
+- [Web Framework](https://en.wikipedia.org/wiki/Web_framework)
