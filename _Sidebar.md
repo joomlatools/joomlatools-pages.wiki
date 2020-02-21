@@ -1,7 +1,7 @@
 * [[Home]]
    * [[Community]]
    * [[Roadmap]]
-* Basics
+* [[Basics]]
     * [[Installation]]
     * [[Getting Started]]
     * [[Folder Structure]]
