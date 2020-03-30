@@ -209,7 +209,7 @@ The `collections` setting allows you to define named collections which you can t
       'state' => ['level' => 1, 'visible' => true]
     ],
     'repositories' => [
-       'source' => 'webservice?url=https://api.github.com/path/to/repo',
+       'model' => 'webservice?url=https://api.github.com/path/to/repo',
     ]
 ],
 ````
