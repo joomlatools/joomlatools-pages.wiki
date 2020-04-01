@@ -39,5 +39,7 @@
     * [[Decoration]] 
     * [[Multisite]]
     * [[Debugging]]
+
+* [[Cookbook]]
    
 * [[Resources]]
