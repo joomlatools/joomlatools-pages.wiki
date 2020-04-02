@@ -49,13 +49,13 @@ More info https://github.com/joomlatools/joomlatools-pages/wiki/Modules
 
 Often you want to create a simple form on your site, for example a contact form. Pages makes that super simple, no code required just a form definition: https://github.com/joomlatools/joomlatools-pages/issues/168 without spam filtering included.
 
-Forms submissions can be send through email, or stored in a csv, or json file, or they send to a webservice using a webhook, all this can be configured through the frontmatter.
+Forms submissions can be sent through email, stored in a `.csv` or `.json` file, or they can be sent to a webservice using a webhook, all this can be configured through the frontmatter.
 
 ### 7. Going more advanced
 
-- Pages allows you to build REST API without writing any code. You create a page, define a collection, set it as json and you have a full working JSON REST API: https://github.com/joomlatools/joomlatools-pages/pull/174
+- Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working JSON REST API: https://github.com/joomlatools/joomlatools-pages/pull/174
 
-- Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, super fast. Up to 10msec or less: https://github.com/joomlatools/joomlatools-pages/pull/22 and https://github.com/joomlatools/joomlatools-pages/pull/210
+- Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less: https://github.com/joomlatools/joomlatools-pages/pull/22 and https://github.com/joomlatools/joomlatools-pages/pull/210
 
 - Pages comes with proper routing support, SEF and routing issues are a thing of the past. You can create routes using wildcards, you can define redirects, etc: https://github.com/joomlatools/joomlatools-pages/wiki/Routes
 
