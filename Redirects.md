@@ -91,9 +91,8 @@ redirect: http://example.com/path/to/page
 
 ### Best Practices
 Browsers cache 301 redirects aggressively, so use these accordingly. Ideally, 301 redirects should be handled via rules in a .htaccess file or nginx conf rule. Server level redirects are faster because the requests don’t have to run Pages to find where to send the request to.
+``
 
+##
 
-
-
-
-
+[Previous: Routes](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
