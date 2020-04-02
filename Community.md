@@ -28,4 +28,4 @@ A friendly reminder: The Github issue tracker is not a support channel. If you f
 
 ##
 
-[Previous: Home](https://github.com/joomlatools/joomlatools-pages/wiki/Home)    [Next: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Roadmap)
+[Previous: Home](https://github.com/joomlatools/joomlatools-pages/wiki/Home) | [Next: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Roadmap)
