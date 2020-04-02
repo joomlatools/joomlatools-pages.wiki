@@ -1,4 +1,4 @@
-Joomlatools Pages is a flat-file based component there is no database that underpins it, the folder structure is very important to properly setup Pages. At the top level of your Pages installation the folder structure looks like:
+Joomlatools Pages is a flat-file based component there is no database that underpins it, to set up Pages properly the folder structure is very important. At the top level of your Pages installation the folder structure should look like this:
 
 ````
 /pages
@@ -22,9 +22,9 @@ config.php
 ````
 
 ### /pages
-This is the heart of Pages. The `/pages` folder is where you create and edit your content. Pages are the most basic building block for content, they are a special type of templates that have the ability to create URLs based on how they are arranged in your folder tree. 
+This is the heart of Pages. The `/pages` folder is where you create and edit your content. Pages are the most basic building block for content, they are special types of templates that have the ability to create URLs based on how they are arranged in your folder tree. 
 
-The simplest way of adding a page is to add an HTML file in the root directory with a suitable filename. You can also write a page in Markdown using a .md extension which converts to HTML on build. For a simple company site here’s what your directory structure and associated URLs might look like:
+The simplest way of adding a page is to add an HTML file in the `/pages` root directory with a suitable filename. You can also write a page in Markdown using a `.md` extension which will be automatically converted to HTML on build. For a simple company site here’s what your directory structure and associated URLs might look like:
 
 ````
 └── index.html        # => http://example.com/
