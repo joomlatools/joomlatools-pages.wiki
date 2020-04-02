@@ -64,3 +64,7 @@ metadata:
     robots: [noindex]
 ---
 ```
+
+##
+
+[Previous: Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection) | [Next: Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
