@@ -61,3 +61,6 @@ Forms submissions can be sent through email, stored in a `.csv` or `.json` file,
 
 - Pages even has multisite support allowing you to setup different sites with Pages using a single Joomla installation. This is useful if you are building landing pages, or micro-sites etc: https://github.com/joomlatools/joomlatools-pages/wiki/Multisite
 
+##
+
+[Previous: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Roadmap) | [Next: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation)
