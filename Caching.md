@@ -140,3 +140,7 @@ process:
      cache: [true, false,  time]
 ```
 The time is specified in seconds.
+
+##
+
+[Previous: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration) | [Next: Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
