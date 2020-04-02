@@ -185,3 +185,8 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 ##
 
 [Previous: Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials) | [Next: Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
+
+
+##
+
+[Previous: Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions) | [Next: Modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules)
