@@ -59,3 +59,7 @@ If these URLs are both for the same product, choosing one as the canonical URL t
 A canonical URL is always created for a page (even if the canonical route is used). This ensures clean self-referential URLs. Pages handles this out-of-the-box for you.
 
 See also: [Using Rel Canonical on All Pages for Duplicate Content Protection](http://www.thesempost.com/using-rel-canonical-on-all-pages-for-duplicate-content-protection/)
+
+##
+
+[Previous: URLs and Linking](https://github.com/joomlatools/joomlatools-pages/wiki/URLs-and-Linking) | [Next: Routes](https://github.com/joomlatools/joomlatools-pages/wiki/Routes)
