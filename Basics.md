@@ -37,7 +37,7 @@ Pages solves this by offering a decorator, https://github.com/joomlatools/joomla
 
 ### 5. Modules on steroids
 
-Modules are great tools though, but you have limited control over them. With Pages I have further developed the modules to allows you to:
+Modules are great tools though, but you have limited control over them. With Pages I have further developed the modules to allow you to:
 
 - inject content into any module position by creating a virtual module
 - instantiate an existing module on the fly
