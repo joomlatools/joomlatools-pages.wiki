@@ -70,3 +70,8 @@ Partials are generally small and reusable chunks of template code. You can build
 Partials can live anywhere but for the sake of consistency, it is best to place them in the '/partials' directory.
 
 See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
+
+
+##
+
+[Previous: Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples) | [Next: Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts)
