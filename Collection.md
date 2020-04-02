@@ -140,3 +140,7 @@ state();
 ```
 
 See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
+
+##
+
+[Previous: Modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules) | [Next: Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
