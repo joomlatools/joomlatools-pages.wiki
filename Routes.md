@@ -82,3 +82,7 @@ or
 ```
 $url = route(page()#fragment);
 ```
+
+##
+
+[Previous: Links](https://github.com/joomlatools/joomlatools-pages/wiki/Links) | [Next: Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects)
