@@ -1,17 +1,17 @@
-Joomlatools Pages can be installed in three ways, using Joomla Installer, with [Composer](https://getcomposer.org/) or using our [Joomlatools Console](https://github.com/joomlatools/joomlatools-console)
+Joomlatools Pages can be installed in any one of three ways, using the Joomla Installer, with [Composer](https://getcomposer.org/) or using [Joomlatools Console](https://github.com/joomlatools/joomlatools-console)
 
 #### Table of contents
 - [Requirements](#requirements)
-- [Installing with Installer](#installing-with-installer)
+- [Installing with the Joomla Installer](#installing-with-installer)
 - [Installing with Composer](#installing-with-composer) (for testing)
-- [Installing with Console ](#installing-with-console)  (for development)
+- [Installing with Joomlatools Console ](#installing-with-console)  (for development)
 
 ## Requirements
 
 * Joomla 3.6.5 
 * PHP7 or newer
 
-## Installing with Installer
+## Installing with the Joomla Installer
 
 This is the default and recommended installation procedure and is intended for if you want to start exploring pages for your own Joomla sites. 
 
@@ -38,10 +38,9 @@ $ composer require joomlatools/pages:v0.17.0 --ignore-platform-reqs
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
-(*) You need to use the `--ignore-platform-reqs` flag if not the installation fails due to a mismatch in the 
-platform constraint. Joomla requires PHP 5.3.10 as a minimum while Joomlatools Pages is set to minimum PHP7
+(*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7 as a minimum.
 
-## Installation with Console 
+## Installation with Joomlatools Console 
 
 This installation procedure is intended for if you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PRs. 
 
