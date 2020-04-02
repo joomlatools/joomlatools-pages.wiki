@@ -100,3 +100,7 @@ See also: [Using Menus > Creating a Page Menu Item](https://github.com/joomlatoo
 ## Limitations
 
 The multi-site support only works for content and data managed through Joomlatools Pages, and thus stored on the filesystem, it's not capable to create a full database driven multi-site environment in Joomla.
+
+##
+
+[Previous: Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration) | [Next: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debuging)
