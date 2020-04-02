@@ -93,3 +93,7 @@ See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Cachin
 Joomlatools Pages gives you a lot of flexibility to customise how it builds your pages. These options can be specified in a `config.php` file placed in your `/pages` root directory. The config file defines settings for caching, metadata, and more... 
 
 See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
+
+##
+
+[Previous: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
