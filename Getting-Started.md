@@ -25,4 +25,6 @@ For example:
 * Title: `Hello World`
 * Alias: `hello`
 
+##
 
+[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
