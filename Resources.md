@@ -50,3 +50,8 @@
 # Architecture
 
 - [Web Framework](https://en.wikipedia.org/wiki/Web_framework)
+
+
+##
+
+[Previous: Cookbook](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook)
