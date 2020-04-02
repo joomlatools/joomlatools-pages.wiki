@@ -1,6 +1,6 @@
 Joomlatools Pages has a built-in debugger to help you understand errors and exceptions. To enable it, set the **Debug Joomla** configuration to **Yes**, and **Error Reporting** to **development** in Joomla's global configuration.
 
-![](https://www.joomlatools.com/images/developer/framework/xjoomlatools-framework-debugger.png.pagespeed.ic.HXtlnSnnI8.png)
+![](https://www.joomlatools.com/images/developer/framework/x-joomlatools-framework-debugger.png.pagespeed.ic.HXtlnSnnI8.png)
 
 ## Using Xdebug
 
@@ -14,3 +14,7 @@ We have also written specific tutorials on how to debug with our favourite IDEs,
 
 - PHPStorm: Using PhpStorm as IDE? Check our blog post on [Debugging Joomla with PhpStorm & Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-phpstorm/).
 - SublimeText: [Debugging Joomla with SublimeText and Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-sublimetext-and-xdebug)
+
+##
+
+[Previous: Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) | [Next: Cookbook](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook)
