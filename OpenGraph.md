@@ -18,7 +18,7 @@ Default properties are taken from the page frontmatter.
 * `og:description` defaults to `page >> summary`
 * `og:url` defaults to the page URL
 
-To add OpenGraph metadata to a page you need to define, at least, both the `og:type` and `og:image` properties.
+To add OpenGraph metadata to a page both the `og:type` and `og:image` properties must be also defined.
 
 ## Custom properties
 Properties can be added, or custom values for defaults can be defined, by specifying them in the page frontmatter `metadata`
@@ -45,7 +45,7 @@ return array(
 );
 ```
 
-The image should be a site absolute image path or an URL. If it's a path, the path will be transformed into an URL when the metadata is being rendered.
+The image should be a site absolute image path or an URL. If it's a path, the path will be transformed into an URL when the metadata is rendered.
 
 ## Disabling OpenGraph
 OpenGraph support can be disabled by setting the `'og:type'` metadata property to false.
