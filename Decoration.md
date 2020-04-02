@@ -61,3 +61,8 @@ summary: Description override
 Pages offers out-of-the-box support for [[Opengraph]] and Opengraph metadata will automatically be added to your page if you are decorating it.
 
 See also: [[Page]] 
+
+
+##
+
+[Previous: Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching) | [Next: Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite)
