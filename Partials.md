@@ -86,3 +86,6 @@ is equivalent to:
 
 This will include the following file `/root/templates/[active]/includes/folder/file.php` where `[active]` is the active theme in Joomla.
 
+##
+
+[Previous: Layouts](https://github.com/joomlatools/joomlatools-pages/wiki/Layouts) | [Next: Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions)
