@@ -1,4 +1,4 @@
-Joomlatools Pages is a flat-file based component there is no database that underpins it, to set up Pages properly the folder structure is very important. At the top level of your Pages installation the folder structure should look like this:
+Joomlatools Pages is a flat-file based component there is no database that underpins it, to set up Pages properly the folder structure is very important. At the top level of your Pages installation the folder structure might look like this:
 
 ````
 /pages
