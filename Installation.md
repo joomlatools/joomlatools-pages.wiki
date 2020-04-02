@@ -13,7 +13,7 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 
 ## Installing with the Joomla Installer
 
-This is the default and recommended installation procedure and is intended for if you want to start exploring pages for your own Joomla sites. 
+This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
 1. Download the latest release package: [com_pages_v0.17.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.17.0/com_pages_v0.17.0.zip)
 
@@ -42,7 +42,7 @@ $ composer require joomlatools/pages:v0.17.0 --ignore-platform-reqs
 
 ## Installation with Joomlatools Console 
 
-This installation procedure is intended for if you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PRs. 
+This installation procedure is intended for when you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PRs. 
 
 1. Install [Joomlatools Vagrant Box](https://github.com/joomlatools/joomlatools-vagrant)
 
