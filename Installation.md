@@ -67,3 +67,7 @@ $ joomla extension:register mysite pages component
 7. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 Congratulations! You are all set to [create your first page](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started)
+
+##
+
+[Previous: Basics](https://github.com/joomlatools/joomlatools-pages/wiki/Basics) | [Next: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started)
