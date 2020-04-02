@@ -211,4 +211,4 @@ If you want to exclude a directory and all of its contents you can include a '.i
 
 ##
 
-[Previous: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Filters)
+[Previous: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
