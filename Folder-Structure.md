@@ -37,7 +37,7 @@ The simplest way of adding a page is to add an HTML file in the `/pages` root di
      
 ````
 
-If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site and the index file in the folder represent the content for the folder path. 
+If you have a lot of pages, you can organise them into subfolders, a subfolder will become a subpath in your site and the index file in the folder represents the content for the folder path. 
 
 For example:
 
@@ -90,6 +90,6 @@ See also: [Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Cachin
 
 ### config.php
 
-Joomlatools Pages gives you a lot of flexibility to customise how it builds your pages. These options can be specified in a `config.php` file placed in your root directory. The config file defines settings for caching, metadata, and more... 
+Joomlatools Pages gives you a lot of flexibility to customise how it builds your pages. These options can be specified in a `config.php` file placed in your `/pages` root directory. The config file defines settings for caching, metadata, and more... 
 
 See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
