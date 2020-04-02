@@ -47,7 +47,7 @@ More info https://github.com/joomlatools/joomlatools-pages/wiki/Modules
 
 ### 6. Creating forms
 
-Often you want to create a simple form on your site, for example a contact form. Pages makes that super simple, no code required just a form definition: https://github.com/joomlatools/joomlatools-pages/issues/168 without spam filtering included.
+Often you want to create a simple form on your site, for example a contact form. Pages makes that super simple, no code required just a form definition: https://github.com/joomlatools/joomlatools-pages/issues/168 with spam filtering included.
 
 Forms submissions can be sent through email, stored in a `.csv` or `.json` file, or they can be sent to a webservice using a webhook, all this can be configured through the frontmatter.
 
