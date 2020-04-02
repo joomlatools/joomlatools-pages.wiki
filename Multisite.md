@@ -103,4 +103,4 @@ The multi-site support only works for content and data managed through Joomlatoo
 
 ##
 
-[Previous: Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration) | [Next: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debuging)
+[Previous: Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration) | [Next: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debugging)
