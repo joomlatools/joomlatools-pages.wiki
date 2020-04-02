@@ -25,4 +25,6 @@ What this does is:
 
 Using this formula, it's possible to extend this out to include other matched data. Adding in usernames is a great example. 
 
+##
 
+[Previous: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debugging) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
