@@ -24,3 +24,7 @@ To create custom filesystem collections you need to extend the [`ComPagesModelDa
 ## Example
 
 [todo]
+
+##
+
+[Previous: Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection) | [Next: Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
