@@ -1,6 +1,6 @@
 Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the **page**, its **layout**, and any **partials** that are loaded within the page itself. 
 
-Some filters are enabled by default while others need to be specified in the page frontmatter to be activated.
+Some filters are enabled by default while others need to be specified in the page frontmatter in order to be activated.
 
 **Table of Contents**
 * [Inline partial](#inline-partial)
@@ -10,7 +10,7 @@ Some filters are enabled by default while others need to be specified in the pag
 * [Multiple filters](#multiple-filters)
 
 ## Inline Partial
-To render an inline partial, that's different from the current page format, use the `<ktml:partial>` tag and specify the format. This can, for example, be used to render a piece of Markdown inline.
+To render an inline partial, that has a different format from the current page's format, use the `<ktml:partial>` tag and specify the format. This can, for example, be used to render a piece of Markdown inline.
 
 Example:
 ```html
@@ -45,7 +45,7 @@ process:
 ```
 
 ## Table of contents
-Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use h1 to h6. The min and max headers can be configured using the min and max attributes. `<ktml:toc min="2" max="4">` will only use the headings 2,3,4.
+Generate a table of contents (toc) from a page's HTML headers by adding a `<ktml:toc>` tag to the page. By default, the toc will use `<h1>` to `<h6>`. The min and max headers can be configured using the min and max attributes. `<ktml:toc min="2" max="4">` will only use the headings `<h2>`,`<h3>`,`<h4>`.
 
 Dynamic anchors are added to the header tags automatically using [anchor.js](https://www.bryanbraun.com/anchorjs/).
 
