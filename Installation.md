@@ -1,4 +1,4 @@
-Joomlatools Pages can be installed in any one of three ways, using the Joomla Installer, with [Composer](https://getcomposer.org/) or using [Joomlatools Console](https://github.com/joomlatools/joomlatools-console)
+Joomlatools Pages can be installed in any one of three ways: using the Joomla Installer; with [Composer](https://getcomposer.org/); or, using [Joomlatools Console](https://github.com/joomlatools/joomlatools-console)
 
 #### Table of contents
 - [Requirements](#requirements)
