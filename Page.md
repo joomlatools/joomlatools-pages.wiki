@@ -9,7 +9,7 @@ By default, pages files are loaded from the `/pages` directory. They have the ab
 
 ## Frontmatter
 
-The headers (alternatively known as frontmatter) at the top of a page are completely optional, you do not need them at all for a page to display. 
+The headers (alternatively known as frontmatter) at the top of a page are completely optional, you don't need headers at all for a page to display. 
 
 The page frontmatter contains useful information about your page such as the `title`, `description`, `layout`, and so on.  The frontmatter block begins and ends with triple-dashed lines (`---`).
 
@@ -24,7 +24,7 @@ The page object supports the following built-in properties:
 layout: default
 name: Page
 title: The title of the page
-summary: A super duper summary for this page.
+summary: A super-duper summary for this page.
 slug: The slug of the page used in URLs
 content: The content of the page
 text: The text of the page
@@ -56,7 +56,7 @@ _Note_: The `content`, `text` and `excerpt` properties are based on the content 
 
 #### Custom properties
 
-Custom properties can be defined in the frontmatter and become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Collection > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state))
+Custom properties can be defined in the frontmatter and they then become available in the page. If the page is part of a collection the property can also be used as a filter (See: [Collection > State](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#state))
 
 ### Layout
 This is used to render a page. By default, the built-in default layout is used. You can create your own layouts as template overrides then set them here.
@@ -126,13 +126,13 @@ The category for the page. For collections, the category reflects the directory 
 ### Access
 The access defines which user can access the page. This has two sub-properties:
 
-* Groups: an array of users groups the user needs to be part of. Default: `[public, guest]`
-* Roles: an array of access levels the user needs to be part of. Default: `[public]`
+* Groups: an array of users groups the user needs to be part of in order to access the page. Default: `[public, guest]`
+* Roles: an array of access levels the user needs to be part of in order to access the page. Default: `[public]`
 
 If the user is not part of any of the roles and groups, access is denied.
 
 ### Metadata
-Meta headers allow you to set the standard set of HTML tags for each page as well as OpenGraph, Facebook, and Twitter. Valid value is a named array of headers to set.
+Meta headers allow you to set the standard set of HTML meta tags for each page as well as OpenGraph, Facebook, and Twitter meta tags. The valid value is a named array of headers to set.
 
 See also: [Page > Opengraph](https://github.com/joomlatools/joomlatools-pages/wiki/Opengraph)
 
@@ -144,7 +144,7 @@ See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlato
 ### Process
 
 #### Cache
-The cache can be disabled per page and the cache time can also be set. The time is specified in seconds.
+The cache can be disabled per page and the cache time, specified in seconds, can also be set.
 
 Possible values:
 
@@ -172,12 +172,12 @@ Possible values:
 See also: [Advanced > Decoration](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration)
 
 ### Collection
-A collection is a list of data items which is retrieved from a specific source: pages, filesystem, database, or webservice.
+A collection is a list of data items which is retrieved from a specific source: pages, filesystem, database, or web service.
 
 See also: [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection)
 
 ### Direction
-Specifies the base direction that text should be displayed in. Some languages are read from left to right, while others are read from right to left.
+Specifies the base reading direction that text should be displayed in. Some languages are read from left to right, while others are read from right to left.
 
 Possible values:
 * `auto` : the default value
@@ -207,7 +207,7 @@ See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pag
 
 If you want to exclude a page from being indexed you can prefix it with an '_' underscore. For example '_mypage.html.php'. 
 
-If you want to exclude a directory and all of its contents you can include a '.ignore' file in the directory and Pages will not index the directory and it's contents. 
+If you want to exclude a directory and all of its contents you can include a '.ignore' file in the directory and Pages will not index the directory nor it's contents. 
 
 ##
 
