@@ -33,7 +33,7 @@ The simplest way of adding a page is to add an HTML file in the `/pages` root di
       └── index.html.php    # => http://example.com/company
       └── about             
         └── index.html.php  # => http://example.com/company/about
-        └── team.html.php   # => http://example.com/company/team
+        └── team.html.php   # => http://example.com/company/about/team
      
 ````
 
