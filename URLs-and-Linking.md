@@ -26,3 +26,6 @@ Redirects can be defined either in the page frontmatter or in the configuration.
 
 See also: [URLs and Linking > Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) 
 
+##
+
+[Previous: Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data) | [Next: Links](https://github.com/joomlatools/joomlatools-pages/wiki/Links)
