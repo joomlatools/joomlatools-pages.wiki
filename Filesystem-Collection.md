@@ -35,3 +35,6 @@ To create custom filesystem collections you need to extend the [`ComPagesModelFi
 ## Example
 
 [todo]
+##
+
+[Previous: Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection) | [Next: Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
