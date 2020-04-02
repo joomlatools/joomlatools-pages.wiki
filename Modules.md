@@ -125,3 +125,7 @@ _Note:_ If an individual module in the position has its own style defined the mo
 #### Custom
 
 Custom module position attributes are passed to the [`onRenderModule` and `onAfterRenderModule` events](https://docs.joomla.org/Plugin/Events/Module) and can be used by plugins. For more information please refer to the plugin documentation of the specific module plugin for more information on what parameters they support.
+
+##
+
+[Previous: Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers) | [Next: Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection)
