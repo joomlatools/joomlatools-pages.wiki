@@ -38,7 +38,7 @@ collection:
 
 View yoursite.com/articles in a browser and if Pages has been installed correctly, and you have articles in your database, you will see a list of article titles.
 
-If you are viewing your database, you will also be able to retrieve additional content, by using the column name. For example, if you wanted to retrieve the introtext, it's very easy to add that to the list of fields you want to display:
+By viewing your database (either via CLI or graphical interface like phpMyAdmin), you will also be able to retrieve additional content by using the column name. For example, if you wanted to retrieve the introtext, it's very easy to add that to the list of fields you want to display:
 
 ```
 ---
