@@ -7,7 +7,7 @@ The first thing we need to do is to create a [collection](https://github.com/joo
 
 TIP: While working with Pages in the early stages, it's very handy to have phpMyAdmin open inspecting the columns of the database table you're working with.
 
-The [https://github.com/joomlatools/joomlatools-pages/wiki/Page#frontmatter](Frontmatter) of the page would look like this:
+The [Frontmatter](https://github.com/joomlatools/joomlatools-pages/wiki/Page#frontmatter) of the page would look like this:
 
 ```
 ---
