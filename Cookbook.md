@@ -61,6 +61,7 @@ To make a route in this case, we need to be able to do the following:
 * create a link using that route, based on the 'articles' collection we've already built
 
 **Defining the route**
+
 Defining the route is a simple addition to the frontmatter:
 
 ```
@@ -77,7 +78,8 @@ This defines 'articles' (the collection we've already created with our articles.
 
 By doing this, we are stating that our individual article pages will follow that route or path.
 
-**Filtering by 'isUnique'***
+**Filtering by 'isUnique'**
+
 state()->isUnique(); is a simple statement that filters results if they match a unique index set in the database. To put it simply, in table of articles, the only absolutely reliable column that will contain unique data in each field is the 'id' field. 
 
 It's important to understand that 'isUnique' only works on the entire table. Even if you are filtering the results by another method, unless that field data in that column is unique for the entire table, it won't work.
@@ -102,6 +104,7 @@ collection:
 The above shows us how to display all articles either as a list, or as an individual article... but it doesn't provide us with the link to get from list items to articles.
 
 **Creating a route**
+
 
 ```
 ---
