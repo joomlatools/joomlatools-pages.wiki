@@ -51,7 +51,7 @@ collection:
 <? endforeach; ?>
 ```
 
-### Showing a single article
+### Extend the file to show both lists & single articles
 Showing a single article is not much more difficult, but it does help to become familiar with how [routes](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) work.
 
 To make a route in this case, we need to be able to do the following:
@@ -130,6 +130,122 @@ Let's break down that route in the link:
 We are saying to use the collection 'articles' (which has defined the route pattern in its frontmatter), and then to use the id of the current article data being displayed as the unique identifier in the URL of the single article.
 
 You should now be able to go yoursite.com/articles/1 and see the content from the article with the ID of 1 in your Joomla database.
+
+## Separating out the the list & article views
+Sometimes it's necessary to separate the list and article views. One reason for this might be because the particular filter you need might not support isUnique. For example, if you wanted to filter by 'created_by' (the user id of the article author in Joomla), then isUnique will fail; it only works if the value is unique across the entire column.
+
+**NOTE** It may be worth reviewing the Pages [folder structure documentation](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) at this point.
+
+Let's look at creating a 'team' page with sub-pages for individual team members. We'll use the Joomla article system to create a category called 'team' and then each article will be a person's bio with the title as the name, content as the bio, and photo as the headshot.
+
+
+This is what our structure might look like:
+
+`
+/pages
+-- people.html.php
+-- person.html.php
+`
+
+The first thing we'll do is to add a filter to the frontmatter that restricts our collection to the correct category. Because the com_content table only contains the catid of the article's category, we need to use that to filter by:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        filter:
+            catid: 2
+---
+```
+
+In this example, the collection will only return items from the category with the id of 2.
+
+Note that I also have no route data in this frontmatter.
+
+Now I need to show a list of articles in that category:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        filter:
+            catid: 2
+---
+<ul>
+<? foreach(collection() as $person): ?>
+   <li><?= $person->title ?></li>
+<? endforeach; ?>
+</ul>
+```
+
+Now I have a list of 'people' articles, but not the individual team member pages. I'm going to need to do two things to make this work;
+
+1. Build the 'person' page
+2. Reference the route to the person page in the links from the team page
+
+### Building the 'person' page
+
+```
+---
+route: people/[:alias]
+collection:
+    model: database?table=content
+    state:
+        filter:
+            catid: 2
+---
+<div class="person">
+    <h1><?= collection()->title; ?></h1>
+    <?= collection()->introtext; ?>
+    <?= collection()->fulltext; ?>
+</div>
+```
+
+Now we have a fairly simple 'person' page, that displays the title, introtext and fulltext of the article.
+
+We also have defined a route that specifies that the path to this page will be 'people/article-alias'.
+
+So now we can go back to our 'people' list page, and add in the route to the 'person' page:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        filter:
+            catid: 2
+---
+<ul>
+<? foreach(collection() as $person): ?>
+   <li><a href="<?= route('person', ['alias' => $person->alias]" ?>"><?= $article->title ?></a></li>
+<? endforeach; ?>
+</ul>
+```
+
+Voila! We've built a route that looks at the route data in the frontmatter of person.html.php to build the route.
+
+If you decided to use folders for organisation instead of just files, you only have minor changes. Let's look at a folder structure that looks like this:
+
+```
+/pages
+    /people
+        index.html.php
+        person.html.php
+```
+
+In this case, we've renamed people.html.php to index.html.php to ensure our paths are simple: /people will work as a path whether it's a file named people.html.php in the pages root, or if it's a folder named 'people' in the root with an index.html.php file inside.
+
+The only change we make is to the route construction in the index.html.php page:
+
+```
+<?= route('people/person', ['alias' => $person->alias]" ?>
+```
+
+The important thing to note here is that because the 'person' route frontmatter is defined as 'route: people/[:alias]' that's how the path will be constructed. 
+
+The first part of the route in a link doesn't define the output in the path, it defines where to find the route data.
 
 
 ## Creating a MYSQL view to merge data from Joomla categories and articles 
