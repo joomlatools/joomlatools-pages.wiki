@@ -289,8 +289,53 @@ If I want to restrict that further to articles that are featured, then you can a
 
 In this case 'featured' is the name of a column in the content table, but it's also a core filter for Pages. Not all columns are supported for filtering by default, but it is possible to create a custom filter for the table that will extend which columns are supported.
 
-## Collection filters
+Now you have the ability to display a single, featured 'person' from the people collection. You can use any of the columns, including 'images', 'introtext', and more to build a dynamic section on a page that would have previously required a module, and possibly template overrides to style.
 
+## Collection filters
+We've previously looked at simple filtering in a page's frontmatter:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        filter:
+            catid: 2
+---
+``
+
+In this case the only 'state' we're filtering by is the category id. We can also add in other states, including ordering:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        sort: ordering
+        filter:
+            catid: 2
+---
+```
+
+'Ordering' is the name of a column in the content table, and when we use Joomla's article ordering inside a category, it will assign a numerical 'position' to indicate its order. 
+
+In this example, we've used it to specify that we want to order our collection via the ordering column.
+
+If we wanted to order things chronologically, we'd use a different column 'created'. However, without specifying an additional direction, we'll get the oldest articles first (which might be the desired outcome). To make the order reverse chronological, we'd do this:
+
+```
+---
+collection:
+    model: database?table=content
+    state:
+        sort: created
+        order: desc
+        filter:
+            catid: 2
+---
+```
+
+In this way we can make collections behave in ways we're used to using the Joomla category manager.
 
 ## Creating a MYSQL view to merge data from Joomla categories and articles 
 
