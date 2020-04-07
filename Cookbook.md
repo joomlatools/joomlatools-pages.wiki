@@ -247,6 +247,50 @@ The important thing to note here is that because the 'person' route frontmatter 
 
 The first part of the route in a link doesn't define the output in the path, it defines where to find the route data.
 
+## How to avoid using modules with collection limits & filtering
+As we learned previously, it's easy to create a collection and a route to that collection. You can also use this on any page to pull in data from other collections.
+
+### The scourge that is module-itis
+One of the biggest issues that Joomla web designers face is that of 'module-itis'; where the solution to ever layout problem is to add another module. Even in relatively small sites, this can mean a large number of modules that make editing the site unwieldy. Clients often have difficulty understanding what modules do or how to edit them, and if the module was installed specifically to solve a particular challenge it can add additional scripts and styles which cause performance issues on the site.
+
+Pages allows you the flexibility of using existing article data on pages without the need to create modules. It encourages developers to think differently about where and how they store data, and how it's accessed.
+
+### How to use collections instead of modules
+If you wanted to create a 'featured' module that showed the most recent featured article, it would usually require a module to do so. 
+
+Instead, with pages we're able to use a collection that filters the article data and provide us with what we need.
+
+Using our previous 'people' collection as an example, let's assume we want to create a 'Featured Person' module on another page.
+
+If the collection exists at /pages/people.html.php we can use the following:
+
+```
+<? foreach(collection('people') as $person):?>
+   <h2><?= $person->title; ?></h2>
+<? endforeach; ?>
+```
+
+To generate a list of article titles from that collection.
+
+### Adding filters
+If I want to grab just one person, I can use the 'limit' filter:
+
+```
+<? foreach(collection('people', ['limit' => 1]) as $person:?>
+```
+
+This will limit it to just 1 result, which will in turn be influenced by the collection's frontmatter. This is documented in the Wiki, but will be covered shortly in this cookbook. If the collection is sorted by date created, descending, then the limit will return the most recent article from the collection.
+
+If I want to restrict that further to articles that are featured, then you can add an additional filter:
+
+```
+<? foreach(collection('people', ['limit' => 1, 'featured' => 1]) as $person:?>
+```
+
+In this case 'featured' is the name of a column in the content table, but it's also a core filter for Pages. Not all columns are supported for filtering by default, but it is possible to create a custom filter for the table that will extend which columns are supported.
+
+## Collection filters
+
 
 ## Creating a MYSQL view to merge data from Joomla categories and articles 
 
