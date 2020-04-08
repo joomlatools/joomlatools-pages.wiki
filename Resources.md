@@ -35,6 +35,7 @@
 - [Web Performance 101](https://3perf.com/talks/web-perf-101)
 - [Fast load times](https://web.dev/fast/)
 - [Preload, prefetch and other link tags](https://3perf.com/blog/link-rels)
+- [Web Speed Report](https://frontpagedata.com/projects/backlinko/pagespeed/Analysis_final.html#which-content-management-systems-cms-have-the-best-performance)
 
 ## Images
 
