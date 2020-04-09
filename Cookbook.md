@@ -256,6 +256,7 @@ One of the biggest issues that Joomla web designers face is that of 'module-itis
 Pages allows you the flexibility of using existing article data on pages without the need to create modules. It encourages developers to think differently about where and how they store data, and how it's accessed.
 
 ### How to use collections instead of modules
+
 If you wanted to create a 'featured' module that showed the most recent featured article, it would usually require a module to do so. 
 
 Instead, with pages we're able to use a collection that filters the article data and provide us with what we need.
@@ -273,6 +274,7 @@ If the collection exists at /pages/people.html.php we can use the following:
 To generate a list of article titles from that collection.
 
 ### Adding filters
+
 If I want to grab just one person, I can use the 'limit' filter:
 
 ```
@@ -292,6 +294,7 @@ In this case 'featured' is the name of a column in the content table, but it's a
 Now you have the ability to display a single, featured 'person' from the people collection. You can use any of the columns, including 'images', 'introtext', and more to build a dynamic section on a page that would have previously required a module, and possibly template overrides to style.
 
 ## Collection filters
+
 We've previously looked at simple filtering in a page's frontmatter:
 
 ```
@@ -302,7 +305,7 @@ collection:
         filter:
             catid: 2
 ---
-``
+```
 
 In this case the only 'state' we're filtering by is the category id. We can also add in other states, including ordering:
 
