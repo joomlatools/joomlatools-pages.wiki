@@ -7,7 +7,36 @@ Getting started is very easy, first install the component in Joomla following th
 - Installation: https://github.com/joomlatools/joomlatools-pages/wiki/Installation
 - Getting Started: https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started
 
-## Functionality overview
+## Not a static site generator
+
+Pages is not a static site generator (SSG). Pages is an easy to use dynamic page generator for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby etc.
+
+An SSG is a compromise between using a hand-coded static site and a full CMS. You generate an HTML-only website using raw data (such as Markdown files) and templates. The resulting build is transferred to your live server.
+
+SSG have [lots of drawbacks](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) Pages implements some of the concepts found in SSG, for example the [collections concept](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) of Jekyll or the use of [YAML based frontmatter](https://jekyllrb.com/docs/front-matter/).
+
+That doesn't make Pages a static site generator, like any Joomla extension Pages dynamically generates output. It just does in a different and much more developer friendly, cacheable and flexible way than most Joomla components do today.
+
+In essence the big different between a SSG and Pages and Joomla is that Pages only generates  a page when it has changed.
+
+- In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it need to generate it on each request, this is very slow and very expensive. No cache means lots of bandwith 
+getting wasted.
+
+- In a SSG the page is generate each time the site is being build. This is less frequent then Joomla, ones build it's uploaded to the server and is then it's static html and cacheable.
+
+Pages however generates a cache on the fly and it only regenerates this cache if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there is no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
+
+## How does Pages work?
+
+Pages offers a data centric solution and uses plain php data arrays. It can interface with any other component in 3 different ways:
+
+- By directly getting data out of the database tables from those components
+- By creating a database view that joins different database tables
+- By creating a custom collection (using PHP code) to interface with the API of a component.
+
+Pages can also interface with external systems using the webservice layer and has full out of the box support for [JSONAPI v1](https://jsonapi.org/).
+
+## What can Pages do?
 
 Pages can do a lot, with more functionality and features being added every new release. Here is an overview of some of the things it can do already.
 
