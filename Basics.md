@@ -7,7 +7,7 @@ Getting started is very easy, first install the component in Joomla following th
 - Installation: https://github.com/joomlatools/joomlatools-pages/wiki/Installation
 - Getting Started: https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started
 
-## Not a static site generator
+## Pages is not a static site generator
 
 Pages is not a static site generator (SSG). Pages is an easy to use dynamic page generator for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby etc.
 
