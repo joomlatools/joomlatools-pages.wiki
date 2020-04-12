@@ -25,11 +25,12 @@ That doesn't make Pages a static site generator. The big different between a SSG
 
 ## How does Pages work?
 
-Pages offers support for 3 different data sources:
+Pages offers support for 4 different data sources:
 
 1. Filesystem
 2. Database
 3. Webservice
+4. PHP 
 
 Pages data layer can interface with any other component in 3 different ways:
 
