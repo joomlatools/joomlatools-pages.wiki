@@ -25,13 +25,19 @@ That doesn't make Pages a static site generator. The big different between a SSG
 
 ## How does Pages work?
 
+Pages offers support for 3 different data sources:
+
+1. Filesystem
+2. Database
+3. Webservice
+
 Pages data layer can interface with any other component in 3 different ways:
 
 - By directly getting data out of the database tables from those components
 - By creating a database view that joins different database tables
 - By creating a custom collection (using PHP code) to interface with the API of a component.
 
-Pages can also interface with external systems using the build in webservice support and has full out of the box support for [JSONAPI v1](https://jsonapi.org/) both for consuming an external JSONAPI compliant webservice as providing it. 
+The build in webservice layer offers out of the box support for [JSONAPI v1](https://jsonapi.org/) with full CRUD support.
 
 ## What can Pages do?
 
