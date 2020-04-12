@@ -25,7 +25,7 @@ That doesn't make Pages a static site generator. The big different between a SSG
 
 ## How does Pages work?
 
-Pages offers support for 4 different data sources:
+At the core of Pages everything evolves around data. Pages offers support for 4 different data sources:
 
 1. Filesystem
 2. Database
