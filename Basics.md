@@ -9,7 +9,7 @@ Getting started is very easy, first install the component in Joomla following th
 
 ## Pages is not a static site generator
 
-Pages is not a **static site generator** (SSG). Pages is a** lazy page generator** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby etc.
+Pages is not a **static site generator** (SSG). Pages is a *lazy page generator* for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby etc.
 
 An SSG is a compromise between using a hand-coded static site and a full CMS. You generate an HTML-only website using raw data (such as Markdown files) and templates. The resulting build is transferred to your live server.
 
