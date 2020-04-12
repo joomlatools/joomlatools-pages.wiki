@@ -15,16 +15,13 @@ An SSG is a compromise between using a hand-coded static site and a full CMS. Yo
 
 SSG have [lots of drawbacks](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) Pages implements some of the concepts found in SSG, for example the [collections concept](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) of Jekyll or the use of [YAML based frontmatter](https://jekyllrb.com/docs/front-matter/).
 
-That doesn't make Pages a static site generator, like any Joomla extension Pages dynamically generates output. It just does in a different and much more developer friendly, cacheable and flexible way than most Joomla components do today.
+That doesn't make Pages a static site generator. The big different between a SSG and Pages is that Pages is lazy, is only dynamically regenerates a page when it the layout or content has changed.
 
-In essence the big different between a SSG and Pages and Joomla is that Pages only generates  a page when it has changed.
+- In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it need to generate it on each request, this is very slow and a wast of bandwidth.
 
-- In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it need to generate it on each request, this is very slow and very expensive. No cache means lots of bandwith 
-getting wasted.
+- In a SSG all pages for the whole site are generate each time the site is being build. Ones build all the resulting html is uploaded to the web server and from there is static html and cacheable.
 
-- In a SSG the page is generate each time the site is being build. This is less frequent then Joomla, ones build it's uploaded to the server and is then it's static html and cacheable.
-
-Pages however generates a cache on the fly and it only regenerates this cache if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there is no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
+**Pages does what a SSG does but in a smart and lazy way** it re-generates a cached pages only only if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there is no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
 
 ## How does Pages work?
 
