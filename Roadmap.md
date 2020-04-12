@@ -2,7 +2,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.18: [Async Http Proxy](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.18.0)
+- v0.18: [Caching and Performance](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.18.0)
 - v0.19: [Joomla articles](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.19.0)
 
 #### Planned
