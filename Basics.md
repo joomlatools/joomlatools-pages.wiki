@@ -46,7 +46,7 @@ Pages can do a lot, with more functionality and features being added every new r
 
 ### 1. Creating a custom page (without using an article)
 
-Instead of using the Joomla article manager to create a page you you can create the page in a file using either markdown or html, and Pages will render it nicely in your Joomla template on your site.
+Instead of using the Joomla article manager to create a page you can create the page in a file using either markdown or html, and Pages will render it nicely in your Joomla template on your site.
 
 In your page there is a header block that is called the frontmatter in which you can define all sorts of settings for the page, like the title, meta description, open graph tags: https://github.com/joomlatools/joomlatools-pages/wiki/Page
 
