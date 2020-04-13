@@ -5,7 +5,7 @@
 
 ## HTML Page
 
-file: `/joomlatools-pages/pages/index.html`
+file: `/joomlatools-pages/pages/hello.html`
 
 ````
 ---
@@ -20,7 +20,7 @@ summary: This page is a static HTML page.
 
 ## Markdown Page
 
-file: `/joomlatools-pages/pages/index.html.md`
+file: `/joomlatools-pages/pages/hello.html.md`
 
 ````
 ---
@@ -35,7 +35,7 @@ Hello World from Markdown!
 
 ## PHP Page
 
-file: `/joomlatools-pages/pages/index.html.php`
+file: `/joomlatools-pages/pages/hello.html.php`
 
 ````
 ---
