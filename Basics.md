@@ -38,7 +38,7 @@ Pages data layer can interface with any other component in 3 different ways:
 - By creating a database view that joins different database tables
 - By creating a custom collection (using PHP code) to interface with the API of a component.
 
-The build in webservice layer offers out of the box support for [JSONAPI v1](https://jsonapi.org/) with full CRUD support making it very easy to connect to external applications, or even making a pages setup headless.
+The build in webservice layer offers out of the box support for [JSONAPI v1](https://jsonapi.org/) with full CRUD support making it very easy to connect to external applications, or even making a pages setup into a [Headless CMS](https://en.wikipedia.org/wiki/Headless_content_management_system).
 
 ## What can Pages do?
 
