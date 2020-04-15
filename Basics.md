@@ -30,7 +30,7 @@ At the core of Pages everything evolves around data. Pages offers support for 4 
 1. Filesystem
 2. Database
 3. Webservice
-4. PHP 
+4. PHP (Joomla Component) 
 
 Pages data layer can interface with any other component in 3 different ways:
 
