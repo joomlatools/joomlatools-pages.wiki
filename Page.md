@@ -20,7 +20,7 @@ Page properties are defined in the frontmatter using YAML. All properties are lo
 The page object supports the following built-in properties: 
 
 ```yaml
-----
+---
 layout: default
 name: Page
 title: The title of the page
