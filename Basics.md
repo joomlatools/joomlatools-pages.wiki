@@ -21,7 +21,7 @@ That doesn't make Pages a static site generator. The big difference between an S
 
 - In an SSG all pages for the whole site are generated each time the site is being built. Ones build all pages making up the site are uploaded to a web server. 
 
-**Pages does what a SSG does but work in a dynamic, smart and lazy way** it re-generates cached pages only if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there are no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
+**Pages however works in a dynamic, smart and lazy way** it re-generates cached pages only if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there are no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
 
 ## How does Pages work?
 
