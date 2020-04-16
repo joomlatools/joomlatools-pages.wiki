@@ -15,7 +15,7 @@ An SSG is a compromise between using a hand-coded static site and a full CMS. Yo
 
 SSG have [lots of drawbacks](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) Pages implements some of the concepts found in SSG's, for example the [collections concept](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) of Jekyll or the use of [YAML based frontmatter](https://jekyllrb.com/docs/front-matter/) but without any of the drawbacks.
 
-That doesn't make Pages a static site generator. The big difference between an SSG and Pages is that Pages only dynamically regenerates a page when its layout or content has changed.
+That doesn't make Pages a static site generator. The big difference between an SSG and Pages is that Pages only dynamically re-generates a page when its layout or content has changed.
 
 - In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it needs to generate it on each request.
 
