@@ -8,6 +8,8 @@ Pages takes your Markdown files, custom HTML or PHP code churns through layouts 
 
 Pages has a **flat-file bias**, and **doesn't require a database** to work. The content you’ll render on your site is generally written using Markdown, bbut you can use any kind of data source, for example you could use, a Joomla component, a database table, a headless CMS like [Strapi](https://strapi.io/), or even a webservice like [Airtable](https://airtable.com) or [Google Sheets](https://www.google.com/sheets/about/)
 
+Pages works just like any regular frontend Joomla component, it's 100% compatible with every Joomla template. We built it so that it doesn't get in your way, it's there if you need it.
+
 ## Why Joomlatools Pages?
 
 For the rebuild of [Joomlatools.com](http://joomlatools.test/blog/services/introducing-our-brand-new-website) we needed a solution that would allow us to easily include, and update, content on our site. Using Joomla articles and modules would make the site very hard to manage. Pages solves this in an elegant and simple way, not to mention it's super fast and easy to work with too!
