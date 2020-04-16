@@ -19,7 +19,7 @@ That doesn't make Pages a static site generator. The big difference between an S
 
 - In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it needs to generate it on each request. This is very slow and wastes a lot of bandwidth.
 
-- In an SSG all pages for the whole site are generated each time the site is being built. Ones build all pages making up the site are uploaded to a web server.
+- In an SSG all pages for the whole site are generated each time the site is being built. Ones build all pages making up the site are uploaded to a web server. This makes the site fast, but the generation is a slow process.
 
 **Pages does what a SSG does but work in a dynamic, smart and lazy way** it re-generates cached pages only if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there are no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
 
