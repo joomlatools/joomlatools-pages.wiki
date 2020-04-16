@@ -9,13 +9,13 @@ Getting started is very easy, first install the component in Joomla following th
 
 ## Pages, not a static site generator!
 
-Pages is not a **static site generator** (SSG), it's a **lazy page generator™** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby, etc.
+Pages is not a **static site generator** (SSG), it's a **page generator™** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby, etc.
 
 An SSG is a compromise between using a hand-coded static site and a full CMS. You generate an HTML-only website using raw data (such as Markdown files) and templates. The resulting build is transferred to your live server.
 
 SSG have [lots of drawbacks](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) Pages implements some of the concepts found in SSG's, for example the [collections concept](https://www.sitepoint.com/7-reasons-not-use-static-site-generator/) of Jekyll or the use of [YAML based frontmatter](https://jekyllrb.com/docs/front-matter/).
 
-That doesn't make Pages a static site generator. The big difference between an SSG and Pages is that **Pages is lazy** (_like it's creator_), it only dynamically regenerates a page when its layout or content has changed.
+That doesn't make Pages a static site generator. The big difference between an SSG and Pages is that **Pages is smart**, it only dynamically regenerates a page when its layout or content has changed.
 
 - In Joomla a page is generated each time it's requested, Joomla doesn't cache the page, which means it needs to generate it on each request. This is very slow and wastes a lot of bandwidth.
 
