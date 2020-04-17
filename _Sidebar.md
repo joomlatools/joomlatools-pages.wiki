@@ -41,5 +41,8 @@
     * [[Debugging]]
 
 * [[Cookbook]]
+     * [[Articles]](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
+     * [[XML]](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
+ 
    
 * [[Resources]]
