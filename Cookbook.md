@@ -4,12 +4,12 @@ Whether you’re looking for help using Pages, or just looking for inspiration g
 
 The CookBook is created and contributed by our community and constantly evolves. Check back often. 
 
-Currently we are writing about:
+### Currently we are writing about
 
 - [Working with Joomla Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
 - [Working with third party XML data](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
 
-Contributors:
+### Contributors
 
 - [Kelsey Brookes](https://github.com/kbrookes)
 - [Jonathan Shroyer](https://github.com/learncss)
