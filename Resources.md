@@ -55,4 +55,4 @@
 
 ##
 
-[Previous: Cookbook](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook)
+[Previous: XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
