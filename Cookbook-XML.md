@@ -28,6 +28,12 @@ If your XML uses attributes then you access the values using the filter for attr
 <?= data('volume-1/issue-1/JSHD-201800011')->find('subj-group')->filter('@attributes', ['subj-group-type' => 'Article Type'])->subject; ?>
 ```
 
+## Adding Defaults
 
+If you are using YAML with XML fallback you can set it to default to YAML, then fall back to XML.
+
+```
+$title = $this->title ?? $this->data('volume-1/issue-1/tomo-01-069')->get('article/front/article-meta/title-group/article-title');
+```
 
 [Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
