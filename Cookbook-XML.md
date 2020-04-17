@@ -30,4 +30,4 @@ If your XML uses attributes then you access the values using the filter for attr
 
 
 
-[Previous: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debugging) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
+[Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
