@@ -8,6 +8,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 #### Planned
 
 - [User Authentication](https://github.com/joomlatools/joomlatools-pages/issues/149) 
+- [Dropbox Support](https://github.com/joomlatools/joomlatools-pages/issues/79)
 - [Full Text Search](https://github.com/joomlatools/joomlatools-pages/issues/90)
 
 #### Released
