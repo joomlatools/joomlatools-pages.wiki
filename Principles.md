@@ -2,7 +2,7 @@ Joomlatools Pages is opinionated software. Understanding its principles and what
 
 ## Opinionated but Configurable
 
-Pages is an opinionated system. We strive for smart defaults and patterns that help speed up workflow, enforce consistency, and make it easy to share code between projects and with other developers. 
+Pages is an **opinionated system**. We strive for smart defaults and patterns that help speed up workflow, enforce consistency, and make it easy to share code between projects and with other developers. 
 
 Following these conventions will make switching between multiple sites trivial, eliminating the learning curve. You’ll know right where everything is.
 
