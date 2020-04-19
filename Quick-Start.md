@@ -29,4 +29,4 @@ For example:
 
 ##
 
-[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
+[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles)
