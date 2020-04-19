@@ -5,6 +5,7 @@
     * [[Installation]]
     * [[Quick Start]]
     * [[Folder Structure]]
+    * [[Principles]]
 
 * [[Page]]
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
