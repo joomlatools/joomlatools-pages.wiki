@@ -1,5 +1,3 @@
-## What can Pages do?
-
 Pages can do a lot, with more functionality and features being added every new release. Here is an overview of some of the things it can do already.
 
 ### 1. Creating a custom page (without using an article)
