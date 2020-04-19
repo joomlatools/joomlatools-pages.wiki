@@ -38,4 +38,4 @@ More ideas for future versions can be found in [the backlog](https://github.com/
 
 ##
 
-[Previous: Community](https://github.com/joomlatools/joomlatools-pages/wiki/Community) | [Next: Basics](https://github.com/joomlatools/joomlatools-pages/wiki/Basics)
+[Previous: Community](https://github.com/joomlatools/joomlatools-pages/wiki/Community) | [Next: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started)
