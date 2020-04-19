@@ -58,7 +58,7 @@ Pages takes a different approach, that when combined with our “Bring Your Own 
 
 Pages is **not a product**, it's a project for developers, integrators and hackers alike. Our goal is to help developers increase their own productivity and help make to create more powerful websites and web applications with Joomla.
 
-We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code always has the last word.
+We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code will always has the last word.
 
 ##
 
