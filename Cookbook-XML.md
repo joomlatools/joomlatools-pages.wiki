@@ -36,4 +36,13 @@ If you are using YAML with XML fallback you can set it to default to YAML, then 
 $title = $this->title ?? $this->data('volume-1/issue-1/tomo-01-069')->get('article/front/article-meta/title-group/article-title');
 ```
 
+## Output options
+
+If you echo the XML data it will pull it as an array. Pages will then transform it to JSON. If you want to pull the data and output it as HTML then add ->asHtml to the end.
+
+```
+$abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml;
+```
+Note: This example is within a function which is why $this-> is added.
+
 [Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
