@@ -1,7 +1,3 @@
-Pages is a component /developer toolkit for Joomla. It specifically build for Joomla and allows a site developer or integrator to build web pages, forms, and even REST API's with very limited technical or coding knowledge with Joomla. 
-
-## Getting started
-
 Getting started is very easy, first install the component in Joomla following the installation guide and then you can start creating your first page. 
 
 - Installation: https://github.com/joomlatools/joomlatools-pages/wiki/Installation
