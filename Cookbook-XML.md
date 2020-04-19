@@ -38,7 +38,7 @@ $title = $this->title ?? $this->data('volume-1/issue-1/tomo-01-069')->get('artic
 
 ## Output options
 
-If you echo the XML data it will pull it as an array. Pages will then transform it to JSON. This saves a few steps if you are needing to separate the output by content within tags in the XML. For example with this line of XML '<aff id="aff1">Departments of <label>1</label>Radiology</aff>`. This example is for a list of affiliations with reference numbers, so I am looping through each of them and constructing the output.
+If you echo the XML data it will pull it as an array. Pages will then transform it to JSON. This saves a few steps if you are needing to separate the output by content within tags in the XML. For example with this line of XML `<aff id="aff1">Departments of <label>1</label>Radiology</aff>`. This example is for a list of affiliations with reference numbers, so I am looping through each of them and constructing the output.
 
 ```
 if ( $this->data( $this->article_xml('data-path') )->find('aff') !== '' ) {
