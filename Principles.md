@@ -56,4 +56,4 @@ Pages takes a different approach, that when combined with our “Bring Your Own 
 
 ##
 
-[Previous: ](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
+[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
