@@ -53,3 +53,7 @@ Every Pages setup — just like every fingerprint, person, and company in the wo
 You may be used to content management systems (like Joomla) and platforms that have a long list of explicit pre-built features, or plugins that provide these features, like photo galleries, hero images, and so on.
 
 Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
+
+##
+
+[Previous: ](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
