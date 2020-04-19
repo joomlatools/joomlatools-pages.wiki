@@ -3,7 +3,7 @@
    * [[Roadmap]]
 * [[Basics]]
     * [[Installation]]
-    * [[Getting Started]]
+    * [[Quick Start]]
     * [[Folder Structure]]
 
 * [[Page]]
