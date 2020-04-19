@@ -79,8 +79,8 @@ return function()
 	$data_path = sprintf('volume-%s/issue-%s/%s', $volume, $issue, $file_name);
 
 	/* Load XML file in a way str_replace will work on, save as variable, then close file */
-    $xml_file_path = JPATH_ROOT.'/joomlatools-pages/data/' . $data_path . '.xml';
-    $xml_file_temp = fopen( $xml_file_path, 'r');
+        $xml_file_path = JPATH_ROOT.'/joomlatools-pages/data/' . $data_path . '.xml';
+        $xml_file_temp = fopen( $xml_file_path, 'r');
 	$xml_content = fread($xml_file_temp, filesize( $xml_file_path ));
 	fclose($xml_file_temp);
 
