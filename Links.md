@@ -29,6 +29,8 @@ The slugs used to generate the URL are based on the page file name. To change th
 
 Slugs are primarily used to make URLs more user-friendly, easy to remember and help your users know what to expect before clicking a link. Search engines will rank pages higher if the search word is in the URL.
 
+**Note**: [Routes](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) configuration could override the slugs. The slug would not take effect if the configuration for the `route` is different from the filename.
+
 ## Format
 
 The format of the page can be defined through the URL extension, or by adding `?format=[format]` to the URL. For example `http://example.com/menu.rss` or `http://example.com/menu?format=rss` would look for a menu page with content type RSS. 
