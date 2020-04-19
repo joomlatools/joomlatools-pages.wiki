@@ -10,7 +10,7 @@ Sometimes these conventions don’t fit, or you have your own way of doing thing
 
 > Tip! Don’t break convention unless you have a really, really good reason. Like integrating with an existing Laravel app or when porting a site from another platform.
 
-## Not a static site generator!
+## Not a Static Site Generator!
 
 Pages is not a **static site generator** (SSG), it's a **page generator** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby, etc.
 
