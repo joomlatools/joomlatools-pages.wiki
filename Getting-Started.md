@@ -1,7 +1,7 @@
 Getting started is very easy, first install the component in Joomla following the installation guide and then you can start creating your first page. 
 
 - Installation: https://github.com/joomlatools/joomlatools-pages/wiki/Installation
-- Getting Started: https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start
+- Quick Start: https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start
 
 ## Pages, not a static site generator!
 
