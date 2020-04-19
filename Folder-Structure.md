@@ -96,4 +96,4 @@ See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/
 
 ##
 
-[Previous: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
+[Previous: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles) | [Next: Features](https://github.com/joomlatools/joomlatools-pages/wiki/Features)
