@@ -51,3 +51,7 @@ Forms submissions can be sent through email, stored in a `.csv` or `.json` file,
 - Pages comes with proper routing support, SEF and routing issues are a thing of the past. You can create routes using wildcards, you can define redirects, etc: https://github.com/joomlatools/joomlatools-pages/wiki/Routes
 
 - Pages even has multisite support allowing you to setup different sites with Pages using a single Joomla installation. This is useful if you are building landing pages, or micro-sites etc: https://github.com/joomlatools/joomlatools-pages/wiki/Multisite
+
+##
+
+[Previous: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
