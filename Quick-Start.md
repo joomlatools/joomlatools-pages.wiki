@@ -1,3 +1,5 @@
+This is a step-by-step walkthrough on installing and building your first page with Joomlatools Pages. 
+
 ### Create the root folder
 
 In the root folder of your Joomla installation, create the following folder structure:
