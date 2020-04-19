@@ -54,6 +54,14 @@ You may be used to content management systems (like Joomla) and platforms that h
 
 Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
 
+## Stick to the code
+
+Pages is a project for developers, integrators and hackers alike. It's is not a product, it's not being sold, nor does not try to solve user problems. Our goal is to help developers increase their own productivity and help make to create more powerful websites and web applications with Joomla.
+
+We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code always has the last word.
+
+We realise that developers are inherently lazy, especially when creating documentation. We are no different. We try to write simple yet powerful APIs that speaks for themselves. Our code should be as readable as a good book
+
 ##
 
 [Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
