@@ -70,4 +70,4 @@ Congratulations! You are all set to [create your first page](https://github.com/
 
 ##
 
-[Previous: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting Started) | [Next: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start)
+[Previous: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started) | [Next: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start)
