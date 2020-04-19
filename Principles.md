@@ -48,19 +48,17 @@ Pages doesn't enforce layout, specific HTML, or any styles of its own. That’s 
 
 Every Pages setup — just like every fingerprint, person, and company in the world — is unique. This is not a platform for the generic web. This is a tool used to build your dreams.
 
-## LEGO Bricks
+## A Box of LEGO Bricks
 
 You may be used to content management systems (like Joomla) and platforms that have a long list of explicit pre-built features, or plugins that provide these features, like photo galleries, hero images, and so on.
 
 Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
 
-## Stick to the code
+## Stick to the Code
 
-Pages is a project for developers, integrators and hackers alike. It's is not a product, it's not being sold, nor does not try to solve user problems. Our goal is to help developers increase their own productivity and help make to create more powerful websites and web applications with Joomla.
+Pages is **not a product** a project for developers, integrators and hackers alike. Our goal is to help developers increase their own productivity and help make to create more powerful websites and web applications with Joomla.
 
 We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code always has the last word.
-
-We realise that developers are inherently lazy, especially when creating documentation. We are no different. We try to write simple yet powerful APIs that speaks for themselves. Our code should be as readable as a good book
 
 ##
 
