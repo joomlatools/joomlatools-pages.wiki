@@ -58,6 +58,34 @@ If you want to pull the data and output it as HTML then add ->asHtml to the end.
 $abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml;
 ```
 
+## Creating dynamic paths to XML
+
+For the project in these examples the site is set up with volume, issues, and articles within each issue. XML files are organized in this file structure so it is necessary to dynamically pull each XML file according to which article is being viewed. This function has a switch that allows you to pull the path for other reasons or load the XML file by default.
+
+```
+return function( $type = '' )
+{
+    $volume = $this->volume();
+    $issue  = $this->issue();
+
+    $prefix        = $this->data('site-info')->file_prefix;
+    $starting_page = $this->page()->publishing['starting_page'];
+
+    //Article data
+    $file_name = sprintf("%s-%02d-%03d", $prefix, $volume, $starting_page);
+    $file_name = $this->page()->get('file', $file_name);
+    $data_path = sprintf('volume-%s/issue-%s/%s', $volume, $issue, $file_name);
+
+    if ( $type == 'data-path' ) {
+        $data = $data_path;
+    } else {
+        $data = $this->data($data_path);
+    }
+
+	return $data;
+};
+```
+
 ## XSL
 
 Commenting on every part of this would take quite a bit of time, but here is a function to transform your XML into XSL. Modify as needed.
