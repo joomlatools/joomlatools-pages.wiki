@@ -35,6 +35,7 @@ If you are using YAML with XML fallback you can set it to default to YAML, then 
 ```
 $title = $this->title ?? $this->data('volume-1/issue-1/tomo-01-069')->get('article/front/article-meta/title-group/article-title');
 ```
+Note: This example is within a function which is why $this-> is added.
 
 ## Output options
 
@@ -56,6 +57,58 @@ If you want to pull the data and output it as HTML then add ->asHtml to the end.
 ```
 $abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml;
 ```
-Note: This example is within a function which is why $this-> is added.
+
+## XSL
+
+Commenting on every part of this would take quite a bit of time, but here is a function to transform your XML into XSL. Modify as needed.
+
+```
+use BetterDOMDocument\DOMDoc;
+
+return function()
+{
+	$volume = $this->volume();
+	$issue  = $this->issue();
+
+	$prefix        = $this->data('site-info')->file_prefix;
+	$starting_page = $this->page()->publishing['starting_page'];
+
+	//Article data
+	$file_name = sprintf("%s-%02d-%03d", $prefix, $volume, $starting_page);
+	$file_name = $this->page()->get('file', $file_name);
+	$data_path = sprintf('volume-%s/issue-%s/%s', $volume, $issue, $file_name);
+
+	/* Load XML file in a way str_replace will work on, save as variable, then close file */
+    $xml_file_path = JPATH_ROOT.'/joomlatools-pages/data/' . $data_path . '.xml';
+    $xml_file_temp = fopen( $xml_file_path, 'r');
+	$xml_content = fread($xml_file_temp, filesize( $xml_file_path ));
+	fclose($xml_file_temp);
+
+	/* Replacing content in XML for better HTML output with XSL */
+	// Trim whitespace
+	$xml_updated_content = preg_replace("/>s+</", "><", $xml_content);
+
+	// Change URL to images
+	$base = ltrim($this->getObject('request')->getBaseUrl()->getPath(), '/');
+	$xml_updated_content = str_replace('xlink:href="assets', 'xlink:href="'.$base.'/joomlatools-pages/assets', $xml_content);
+
+	// Make sure there is space between first and last names
+	$xml_updated_content = str_replace("</surname><given-names>", "</surname> <given-names>", $xml_updated_content);
+	$xml_updated_content = str_replace("</given-names><suffix>", "</given-names> <suffix>", $xml_updated_content);
+
+	$xml = new DOMDocument('1.0', 'UTF-8');
+	$xml->loadXml( $xml_updated_content );
+
+	/* Time for some XSL! */
+	$xsl = new  DOMDocument('1.0', 'UTF-8');
+	$xsl->loadXml(file_get_contents(JPATH_ROOT.'/joomlatools-pages/layouts/xsl/jats-html-mod.xsl'));
+	$proc = new XSLTProcessor();
+	$proc->importStyleSheet($xsl); // attach the xsl rules
+	$html = $proc->transformToXML($xml);
+
+	return $html;
+};
+```
+
 
 [Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
