@@ -28,20 +28,19 @@ That doesn't make Pages a static site generator. The big difference between an S
 
 ## Data Comes First
 
-At the core of Pages everything evolves around data. Pages has the ability to adapt to any datastore and currently offers support for 4 different data sources:
+At the core of Pages everything evolves around data. Pages has the ability to adapt to any datastore and currently offers support for 4 different data sources that can be used, no PHP code required:
 
 1. Filesystem 
 2. Database (MySQL)
 3. Webservice
-4. PHP (Joomla Component) 
 
-Pages data layer can interface with any other component in 3 different ways:
+The build in webservice layer can talk to any webservice and supports, XML, JSON, CSV, PHP, INI, YAML, and even HTML. On top of that it offers out of the box support for [JSONAPI v1](https://jsonapi.org/) with full CRUD support making it very easy to connect to external applications, or even making a pages setup into a [Headless CMS](https://en.wikipedia.org/wiki/Headless_content_management_system).
+
+Additionally, Pages data layer can interface with any other Joomla component in 3 different ways:
 
 - By directly getting data out of the database tables from those components
 - By creating a database view that joins different database tables
 - By creating a custom collection (using PHP code) to interface with the API of a component.
-
-The build in webservice layer offers out of the box support for [JSONAPI v1](https://jsonapi.org/) with full CRUD support making it very easy to connect to external applications, or even making a pages setup into a [Headless CMS](https://en.wikipedia.org/wiki/Headless_content_management_system).
 
 ## Bring Your Own HTML
 
