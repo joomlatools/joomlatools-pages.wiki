@@ -28,7 +28,7 @@ That doesn't make Pages a static site generator. The big difference between an S
 
 ## Data Comes First
 
-At the core of Pages everything evolves around data. Pages has the ability to adapt to any datastore and currently offers support for 3 different data sources that can be used, no PHP code required:
+At the core of Pages **everything evolves around data**. Pages has the ability to adapt to any datastore and currently offers support for 3 different data sources that can be used, no PHP code required:
 
 1. Filesystem 
 2. Database (MySQL)
