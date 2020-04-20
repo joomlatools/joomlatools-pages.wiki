@@ -55,7 +55,7 @@ if ( $this->data( $this->article_xml('data-path') )->find('aff') !== '' ) {
 If you want to pull the data and output it as HTML then add ->asHtml to the end.
 
 ```
-$abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml;
+$abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml();
 ```
 
 ## Creating dynamic paths to XML
