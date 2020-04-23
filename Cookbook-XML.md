@@ -60,7 +60,7 @@ $abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('da
 
 ## Selecting node by CSS
 
-If you have CSS in your node you would like to select you can using the select option.
+If you have CSS in your node you would like to select you can using the select option. This is gonna return a nodelist, however there are plans to update it to a string in the future.
 
 ```
 $list = data('test-xml')->toHtml()->select('affs.aff1');
