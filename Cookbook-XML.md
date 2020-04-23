@@ -58,6 +58,14 @@ If you want to pull the data and output it as HTML then add ->asHtml to the end.
 $abstract = $this->publishing['abstract'] ?? $this->data( $this->article_xml('data-path') )->find('abstract')->toHtml();
 ```
 
+## Selecting node by CSS
+
+If you have CSS in your node you would like to select you can using the select option.
+
+```
+$list = data('test-xml')->toHtml()->select('affs.aff1');
+```
+
 ## Creating dynamic paths to XML
 
 For the project in these examples the site is set up with volume, issues, and articles within each issue. XML files are organized in this file structure so it is necessary to dynamically pull each XML file according to which article is being viewed. This function has a switch that allows you to pull the path for other reasons or load the XML file by default.
