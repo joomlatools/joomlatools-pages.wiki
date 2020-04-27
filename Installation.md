@@ -4,7 +4,7 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 - [Requirements](#requirements)
 - [Installing with the Joomla Installer](#installing-with-installer)
 - [Installing with Composer](#installing-with-composer) (for testing)
-- [Installing with Joomlatools Console ](#installing-with-console)  (for development)
+- [Installing with Joomlatools Console ](#installation-with-joomlatools-console)  (for development)
 
 ## Requirements
 
