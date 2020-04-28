@@ -92,12 +92,13 @@ collection:
 ---
 <? if(state()->isUnique()): ?> 
 	<h1><?= collection()->title ?></h1>
-	<article><?= collection()->introtext ?>
+	<article><?= collection()->introtext ?></article>
 <? else : ?>
     <ul>
 	<? foreach(collection() as $article): ?>
        <li><?= $article->title ?></li>
     <? endforeach; ?>
+    </ul>
 <? endif; ?>
 ```
 
@@ -114,18 +115,19 @@ collection:
 ---
 <? if(state()->isUnique()): ?> 
 	<h1><?= collection()->title ?></h1>
-	<article><?= collection()->introtext ?>
+	<article><?= collection()->introtext ?></article>
 <? else : ?>
     <ul>
 	<? foreach(collection() as $article): ?>
-       <li><a href="<?= route('articles', ['id' => $article->id]" ?>"><?= $article->title ?></a></li>
+       <li><a href="<?= route('articles', ['id' => $article->id]) ?>"><?= $article->title ?></a></li>
     <? endforeach; ?>
+    </ul>
 <? endif; ?>
 ```
 
 Let's break down that route in the link:
 
-```<?= route('articles', ['id' => $article->id]" ?>```
+```<?= route('articles', ['id' => $article->id]) ?>```
 
 We are saying to use the collection 'articles' (which has defined the route pattern in its frontmatter), and then to use the id of the current article data being displayed as the unique identifier in the URL of the single article.
 
@@ -219,7 +221,7 @@ collection:
 ---
 <ul>
 <? foreach(collection() as $person): ?>
-   <li><a href="<?= route('person', ['alias' => $person->alias]" ?>"><?= $article->title ?></a></li>
+   <li><a href="<?= route('person', ['alias' => $person->alias]) ?>"><?= $article->title ?></a></li>
 <? endforeach; ?>
 </ul>
 ```
@@ -240,7 +242,7 @@ In this case, we've renamed people.html.php to index.html.php to ensure our path
 The only change we make is to the route construction in the index.html.php page:
 
 ```
-<?= route('people/person', ['alias' => $person->alias]" ?>
+<?= route('people/person', ['alias' => $person->alias]) ?>
 ```
 
 The important thing to note here is that because the 'person' route frontmatter is defined as 'route: people/[:alias]' that's how the path will be constructed. 
