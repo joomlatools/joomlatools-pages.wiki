@@ -350,13 +350,15 @@ To solve this, we need to create a view in MySQL which acts as a virtual table a
 
 Using this query (which can be done in PHPMyAdmin) will create the view:
 
-`CREATE VIEW ##_articles AS
+```
+CREATE VIEW ##_articles AS
 SELECT article.*, 
 	category.alias AS category_alias,
 	category.name AS category_title,
 	category.description AS category_description,
 FROM ##_content AS article
-LEFT JOIN ##_categories AS category ON category.id = article.catid`
+LEFT JOIN ##_categories AS category ON category.id = article.catid
+```
 
 What this does is: 
 
