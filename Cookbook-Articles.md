@@ -357,7 +357,7 @@ CREATE VIEW ##_articles AS
 SELECT article.*, 
 	category.alias AS category_alias,
 	category.name AS category_title,
-	category.description AS category_description,
+	category.description AS category_description
 FROM ##_content AS article
 LEFT JOIN ##_categories AS category ON category.id = article.catid
 ```
