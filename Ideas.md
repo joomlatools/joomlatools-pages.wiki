@@ -76,3 +76,24 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 
 - https://fauna.com/
 - https://www.unbounded.cloud/
+
+## 4. ### Markdown editors
+
+- https://github.com/nhn/tui.editor
+- https://github.com/prosemirror
+- https://mdown.now.sh/
+- https://github.com/pandao/editor.md
+
+### Other
+
+- https://telescope.ac/
+
+### Real-time
+
+- https://tinacms.org/
+
+### Block based editor
+
+- https://editorjs.io/
+- https://www.drupal.org/project/gutenberg
+- https://imperavi.com/article/
