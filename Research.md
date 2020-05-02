@@ -167,3 +167,28 @@ Also:
 
 - https://docs.stdlib.com/overview/introduction/
 - https://docs.storyscript.io/
+
+## 7. Ajax Navigation
+
+##### Navigation:
+
+- https://github.com/MoOx/pjax [tested ++]
+- https://unpoly.com/ [tested --]
+- https://swup.js.org/
+-  https://github.com/turbolinks/turbolinks [tested --]
+- https://sennajs.com/ [tested +]
+- https://highway.js.org/ 
+
+###### Related:
+
+- https://stimulusjs.org/
+- https://intercoolerjs.org/
+
+##### Reading:
+
+- https://dev.to/jerodsanto/why-we-chose-turbolinks-instead-of-building-an-spa-21o0
+- http://uhnomoli.com/2014/01/10/Rolling-your-own-PJAX-implementation-with-History.js/
+
+##### See also: 
+
+- https://github.com/rstacruz/nprogress
