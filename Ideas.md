@@ -1,4 +1,4 @@
-This includes an overview of ideas for Pages that could possible by implemented in the core or through an extension.
+This includes an overview of ideas for Pages that could possiblebly implemented in the core or through an extension. For ideas being considered for implementation in the core please see the [Ideas board](https://github.com/joomlatools/joomlatools-pages/projects/2).
 
 ## 1. Web Scraping
 
