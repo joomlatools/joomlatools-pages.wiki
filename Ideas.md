@@ -77,7 +77,9 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://fauna.com/
 - https://www.unbounded.cloud/
 
-## 4. ### Markdown editors
+## 4. Content editing 
+
+### Markdown editors
 
 - https://github.com/nhn/tui.editor
 - https://github.com/prosemirror
