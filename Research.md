@@ -149,3 +149,21 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://medium.com/kata-engineering/headless-wordpress-next-js-what-we-learned-c10abdf80f6a
 - https://stackoverflow.com/questions/33713084/download-link-for-google-spreadsheets-csv-export-with-multiple-sheets
 - https://blog.usejournal.com/how-to-use-google-sheets-as-a-cms-or-a-database-f9d8e736fdce
+
+## 6. Form Automation
+
+Investigate support for webhooks and form automation
+
+- https://ifttt.com/
+- https://tray.io/
+- https://www.actiondesk.io
+- https://automate.io
+- https://parabola.io
+- https://zapier.com
+- https://www.integromat.com/
+- https://www.getping.info/
+
+Also:
+
+- https://docs.stdlib.com/overview/introduction/
+- https://docs.storyscript.io/
