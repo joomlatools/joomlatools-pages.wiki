@@ -4,12 +4,12 @@ This includes an overview of ideas for Pages that could possiblebly implemented 
 
 Allow importing of content from other sites through a web scraper.
 
-### To CSV
+#### To CSV
 
 - https://www.scrapesimple.com/
 - https://webscraper.io/
 
-### To API
+#### To API
 
 - https://www.octoparse.com/
 - https://www.scraperapi.com/
@@ -17,7 +17,7 @@ Allow importing of content from other sites through a web scraper.
 - https://apify.com/
 - https://www.diffbot.com/
 
-### From Article
+#### From Article
 
 - https://github.com/scotteh/php-goose
 - https://github.com/andreskrey/readability.php
@@ -32,7 +32,7 @@ Allow importing of content from other sites through a web scraper.
 
 ## 2. Form Builder
 
-### Resources: 
+#### Resources: 
 
 - https://json-schema.org/
 - https://github.com/mozilla-services/react-jsonschema-form
@@ -49,52 +49,52 @@ See:
 - https://handsontable.com/
 - https://www.dynatable.com
 
-### Google Charts
+#### Google Charts
 
 - https://developers.google.com/chart
 - https://developers.google.com/chart/interactive/docs/querylanguage
 
-### Also investigate OctoSQL:
+#### Also investigate OctoSQL:
 
 Possible solution to query json, csv and mssql
 See: https://github.com/cube2222/octosql
 
 Also: http://calcite.apache.org and https://drill.apache.org/
 
-### JSONAPI client side implementations
+#### JSONAPI client side implementations
 
 - https://orbitjs.com
 - https://github.com/alex94cp/superagent-jsonapify
 - https://github.com/twg/devour
 
-#### Client side javascript db
+##### Client side javascript db
 
 - https://github.com/typicode/lowdb
 - https://github.com/louischatriot/nedb
 
-### Serverless database
+#### Serverless database
 
 - https://fauna.com/
 - https://www.unbounded.cloud/
 
 ## 4. Content editing 
 
-### Markdown editors
+#### Markdown editors
 
 - https://github.com/nhn/tui.editor
 - https://github.com/prosemirror
 - https://mdown.now.sh/
 - https://github.com/pandao/editor.md
 
-### Other
+#### Other
 
 - https://telescope.ac/
 
-### Real-time
+#### Real-time
 
 - https://tinacms.org/
 
-### Block based editor
+#### Block based editor
 
 - https://editorjs.io/
 - https://www.drupal.org/project/gutenberg
