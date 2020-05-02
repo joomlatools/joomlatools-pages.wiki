@@ -29,6 +29,7 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 ```
 <h1>Contact Form</h1>
 <div class="form">
+    <form method="post">
 	<label>Name:</label>
 	<input type="text" name="name" id="name" size="30" value="">
 	<label>E-mail address:</label>
@@ -39,6 +40,7 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 	<div>
 		<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
 	</div>
+    </form>
 </div>
 ```
 
