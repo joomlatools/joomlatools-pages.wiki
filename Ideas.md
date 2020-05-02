@@ -39,3 +39,38 @@ Allow importing of content from other sites through a web scraper.
 - https://github.com/kevinchappell/formBuilder
 - https://github.com/kiho/react-form-builder
 - https://github.com/json-editor/json-editor
+
+## 3. Data Visualisation
+
+See:
+
+- https://redash.io/integrations/
+- https://datatables.net/
+- https://handsontable.com/
+- https://www.dynatable.com
+
+### Google Charts
+
+- https://developers.google.com/chart
+- https://developers.google.com/chart/interactive/docs/querylanguage
+
+### Also investigate OctoSQL:
+
+Possible solution to query json, csv and mssql
+See: https://github.com/cube2222/octosql
+
+Also: http://calcite.apache.org and https://drill.apache.org/
+
+### JSONAPI client side implementations
+
+- https://orbitjs.com
+- https://github.com/alex94cp/superagent-jsonapify
+- https://github.com/twg/devour
+
+- https://github.com/typicode/lowdb
+- https://github.com/louischatriot/nedb
+
+### Serverless database
+
+- https://fauna.com/
+- https://www.unbounded.cloud/
