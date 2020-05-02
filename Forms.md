@@ -86,4 +86,45 @@ If you created the folder, but don't see the file, try creating the file called 
 
 If it still doesn't work, make sure the permissions and ownership for the folder and file are correct.
 
+## Creating a user
 
+We can also use the Joomla! API to create users. The below example is an extremely simple implementation, with no checking for existing users, and no password validation or strength checks.
+
+### Create the processor
+
+We're going to use Pages extensions feature to extend the capabilities of its data processing.
+
+If you don't already have a folder called 'extensions' under your joomlatools-pages directory, create one now.
+
+Then in the extensions folder, create another called 'processor':
+
+```
+/joomlatools-pages
+- extensions
+- - processor
+```
+
+Create a file called 'user' and add the following code to the file:
+
+```
+<?php
+class ExtensionProcessorUser extends ComPagesControllerProcessorAbstract
+{
+	public function processData(array $data)
+	{
+		$payload = [
+		 	'name'      => sprintf('%s %s', $data['firstName'], $data['lastName']),
+		 	'username'  =>	$data['email'],
+		 	'password1' =>  $data['password'],
+		 	'email1'    =>  $data['email'],
+ 		];
+		$lang = JFactory::getLanguage()->load('com_users', JPATH_SITE);
+		JLoader::register('UsersModelRegistration', JPATH_BASE . '/components/com_users/models/registration.php');
+		$model = JModelLegacy::getInstance('Registration', 'UsersModel');
+		$result = $model->register($payload);
+	}
+}
+```
+
+As you can see, this uses the Joomla API to call the user registration functions, and we're mapping the fields in the form, to the possible fields in the Joomla API.
+ 
