@@ -5,7 +5,7 @@ As with most things in pages, it requires the correct frontmatter as well as the
 
 ### Frontmatter for a basic contact form:
 
-`
+```
 ---
 title: A Form
 summary: A simple contact form
@@ -18,14 +18,15 @@ form:
     redirect: thank-you
     honeypot: name_407d3z05
 ---
-`
+```
 
 This sets up the basics - title, summary, the name of the form and the fields to be used. It also provides for a thank-you page redirect (which is the name of a Pages document without include the '.html.php' part of the filename).
 
 It also sets up an anti-spam honeypot, which does away with the need for other anti-spam measures.
 
 ### HTML for a basic contact form
-`
+
+```
 <h1>Contact Form</h1>
 <form method="post" action="<?= route('form') ?>">
 	<label>Name:</label>
@@ -39,7 +40,7 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 		<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
 	</div>
 </form>
-`
+```
 
 You now have a basic form that will redirect to a thank you page (if you created it!). 
 
@@ -54,7 +55,7 @@ Saving form data to CSV is extremely easy, and supported out-of-the-box by Pages
 
 Note the new 'processors' section below:
 
-`
+```
 ---
 title: A Form
 summary: A simple contact form
@@ -69,7 +70,8 @@ form:
     redirect: thank-you
     honeypot: name_407d3z05
 ---
-`
+```
+
 Now, create a folder called 'logs' inside joomlatools-pages.
 
 If you submit your form now, you should have a file called 'form.csv' in the logs folder that has the submission data.
