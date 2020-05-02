@@ -1,5 +1,14 @@
 This includes an overview of ideas for Pages that could possiblebly implemented in the core or through an extension. For ideas being considered for implementation in the core please see the [Ideas board](https://github.com/joomlatools/joomlatools-pages/projects/2).
 
+#### Table of contents
+- [Web Scraping](#1-web-scraping)
+- [Form Builder](#2-form-builder)
+- [Data Visualisation](#3-data-visualisation) 
+- [Content Editing](#4-content-editing)
+- [Headless CMS](#5-headless-cms)
+- [Form Automation](#6-form-automation)
+- [Ajax Navigation](#7-ajax-navigation)
+
 ## 1. Web Scraping
 
 Allow importing of content from other sites through a web scraper.
