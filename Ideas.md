@@ -67,6 +67,8 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://github.com/alex94cp/superagent-jsonapify
 - https://github.com/twg/devour
 
+#### Client side javascript db
+
 - https://github.com/typicode/lowdb
 - https://github.com/louischatriot/nedb
 
