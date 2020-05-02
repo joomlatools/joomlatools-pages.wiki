@@ -28,7 +28,7 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 
 ```
 <h1>Contact Form</h1>
-<form method="post" action="<?= route('form') ?>">
+<div class="form">
 	<label>Name:</label>
 	<input type="text" name="name" id="name" size="30" value="">
 	<label>E-mail address:</label>
@@ -39,7 +39,7 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 	<div>
 		<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
 	</div>
-</form>
+</div>
 ```
 
 You now have a basic form that will redirect to a thank you page (if you created it!). 
