@@ -42,8 +42,6 @@ Allow importing of content from other sites through a web scraper.
 
 ## 3. Data Visualisation
 
-See:
-
 - https://redash.io/integrations/
 - https://datatables.net/
 - https://handsontable.com/
