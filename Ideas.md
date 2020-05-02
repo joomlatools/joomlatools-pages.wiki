@@ -1,0 +1,41 @@
+This includes an overview of ideas for Pages that could possible by implemented in the core or through an extension.
+
+## 1. Web Scraping
+
+Allow importing of content from other sites through a web scraper.
+
+### To CSV
+
+- https://www.scrapesimple.com/
+- https://webscraper.io/
+
+### To API
+
+- https://www.octoparse.com/
+- https://www.scraperapi.com/
+- https://www.parsehub.com/
+- https://apify.com/
+- https://www.diffbot.com/
+
+### From Article
+
+- https://github.com/scotteh/php-goose
+- https://github.com/andreskrey/readability.php
+- https://github.com/Elephant418/Markdownify
+
+### Open source
+
+- https://scrapy.org/ (python)
+- https://github.com/FriendsOfPHP/Goutte (php)
+
+=> https://www.scraperapi.com/blog/the-10-best-web-scraping-tools/
+
+## 2. Form Builder
+
+### Resources: 
+
+- https://json-schema.org/
+- https://github.com/mozilla-services/react-jsonschema-form
+- https://github.com/kevinchappell/formBuilder
+- https://github.com/kiho/react-form-builder
+- https://github.com/json-editor/json-editor
