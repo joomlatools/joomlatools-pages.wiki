@@ -97,3 +97,55 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://editorjs.io/
 - https://www.drupal.org/project/gutenberg
 - https://imperavi.com/article/
+
+## 5. Headless CMS
+
+Implement support for one or more headless cms systems, best candidates would be systems supporting JSON API and/or Graph SQL.
+
+#### Google Sheets
+
+- https://sheety.co 
+- https://sheetsu.com
+- https://sheetdb.io/
+- https://sheetapi.co
+- https://community.bearer.sh/pushtogsheet/
+- https://steinhq.com/
+
+#### Spreadsheets
+
+- https://airtable.com/
+
+#### Others
+
+- https://www.contentful.com/
+- https://www.comfortable.io/
+- https://www.takeshape.io/
+- https://www.storyblok.com/
+- https://www.sanity.io/
+- https://kenticocloud.com (great editor UI)
+- https://prismic.io/  (great editor UI)
+- https://www.datocms.com
+- https://www.flatfile.io/ (data import)
+
+#### Opensource
+
+- https://ghost.org/ (great for content publishing)
+- https://squidex.io/
+- https://www.webiny.com/ and https://github.com/Webiny/webiny-js
+- https://strapi.io/
+- https://www.netlifycms.org/
+- https://getcockpit.com/
+- http://prose.io (great for github editing)
+- https://directus.io/ (php)
+
+=> https://headlesscms.org/
+
+#### Database as a service
+
+- https://apisentris.com/
+
+##### Resources
+
+- https://medium.com/kata-engineering/headless-wordpress-next-js-what-we-learned-c10abdf80f6a
+- https://stackoverflow.com/questions/33713084/download-link-for-google-spreadsheets-csv-export-with-multiple-sheets
+- https://blog.usejournal.com/how-to-use-google-sheets-as-a-cms-or-a-database-f9d8e736fdce
