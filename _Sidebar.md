@@ -49,4 +49,4 @@
  
    
 * [[Resources]]
-* [[Research]]
+* [[Ideas]]
