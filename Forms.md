@@ -28,20 +28,18 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
 
 ```
 <h1>Contact Form</h1>
-<div class="form">
-    <form method="post">
-	<label>Name:</label>
-	<input type="text" name="name" id="name" size="30" value="">
-	<label>E-mail address:</label>
-	<input type="email" id="email" name="email" size="30" value="" maxlength="100">
-	<label>Message:</label>
-	<input type="textarea" id="message" name="message">
-	<?= helper('form.honeypot', page()->form->honeypot); ?>
-	<div>
-		<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
-	</div>
-    </form>
-</div>
+<form method="post">
+    <label>Name:</label>
+    <input type="text" name="name" id="name" size="30" value="">
+    <label>E-mail address:</label>
+    <input type="email" id="email" name="email" size="30" value="" maxlength="100">
+    <label>Message:</label>
+    <input type="textarea" id="message" name="message">
+    <?= helper('form.honeypot', page()->form->honeypot); ?>
+    <div>
+	<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
+    </div>
+</form>
 ```
 
 You now have a basic form that will redirect to a thank you page (if you created it!). 
@@ -113,7 +111,7 @@ class ExtensionProcessorUser extends ComPagesControllerProcessorAbstract
 	public function processData(array $data)
 	{
 		$payload = [
-		 	'name'      => sprintf('%s %s', $data['firstName'], $data['lastName']),
+		 	'name'      =>  $data['name'],
 		 	'username'  =>	$data['email'],
 		 	'password1' =>  $data['password'],
 		 	'email1'    =>  $data['email'],
@@ -126,5 +124,53 @@ class ExtensionProcessorUser extends ComPagesControllerProcessorAbstract
 }
 ```
 
-As you can see, this uses the Joomla API to call the user registration functions, and we're mapping the fields in the form, to the possible fields in the Joomla API.
- 
+As you can see, this uses the Joomla API to call the user registration functions, and we're mapping the fields in the form to the possible fields in the Joomla API. This includes email2 and password2 for validating those entries. In this case I'm also making the email the username for simplicity's sake.
+
+
+Now we can create our form. Our frontmatter looks like this:
+
+```
+---
+title: User registration
+summary: A simple user registration form
+form:
+    name: form
+    processors:
+        - csv
+        - ext:processor.user
+    schema:
+        name: [string, required]
+        email: [email, required]
+        password: [string, required]
+    redirect: thank-you
+    honeypot: name_407d3z05
+---
+```
+
+You can see that we have added an extension called 'processor.user' to the processors list, calling the function we created earlier.
+
+Now we just build the form fields:
+
+```
+<h1>Contact Form</h1>
+<form method="post">
+    <label>Name:</label>
+    <input type="text" name="name" id="name" size="30" value="">
+    <label>E-mail address:</label>
+    <input type="email" id="email" name="email" size="30" value="" maxlength="100">
+    <label>Password:</label>
+    <input type="password" id="password" name="password">
+    <?= helper('form.honeypot', page()->form->honeypot); ?>
+    <div>
+	<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>. 
+    </div>
+</form>
+```
+
+Before submitting the form, go to your Users menu, choose 'Manage', then click the 'options' button in the top right corner.
+
+Make sure 'Allow user registration' is turned on. You may also want to ensure that the user either self-activates, or is activated by the admin.
+
+Now try submitting your form - after which there should be a new user in your database!
+
+**NOTE** As mentioned previously, the above implementation doesn't do any checks for existing users, it's a very simple implementation that should be expanded further.
