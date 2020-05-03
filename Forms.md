@@ -73,7 +73,16 @@ form:
 ---
 ```
 
-The recipients field is comma-separated if you need to add additional recipients.
+If you need multiple recipients you can overwrite it as an array:
+
+```
+processors:
+        - csv
+        - 'email':
+            recipients: 
+                - me@myself.net
+                - you@yourself.net
+```
 
 ## Saving the data
 Saving form data to CSV is extremely easy, and supported out-of-the-box by Pages, requiring only a minor change to the frontmatter.
