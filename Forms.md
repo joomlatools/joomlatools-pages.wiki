@@ -48,12 +48,37 @@ The only problem we now have is... what to do with the data?
 
 ## Sending the data
 
-TBD
+Sending the data is a built in feature of Pages, which includes support for both standard 'processors' and using the extensions function to add your own.
+
+Here's what adding the processor for sending the contents of the form looks like in the frontmatter:
+
+```
+---
+title: A Form
+summary: A simple contact form
+form:
+    name: form
+    processors:
+        - csv
+        - 'email':
+            recipients: me@myself.net
+            title: The title of the form
+            subject: The subject of the form
+    schema:
+        name: [string, required]
+        email: [email, required]
+        message: [string, required]
+    redirect: thank-you
+    honeypot: name_407d3z05
+---
+```
+
+The recipients field is comma-separated if you need to add additional recipients.
 
 ## Saving the data
 Saving form data to CSV is extremely easy, and supported out-of-the-box by Pages, requiring only a minor change to the frontmatter.
 
-Note the new 'processors' section below:
+Note the new csv option in the processors section below:
 
 ```
 ---
