@@ -8,6 +8,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Headless CMS](#5-headless-cms)
 - [Form Automation](#6-form-automation)
 - [Ajax Navigation](#7-ajax-navigation)
+- [Graph QL](#8-graph-ql)
 
 ## 1. Web Scraping
 
