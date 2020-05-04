@@ -202,3 +202,20 @@ Also:
 ##### See also: 
 
 - https://github.com/rstacruz/nprogress
+
+## 8. Graph QL
+
+#### Tools
+
+- https://github.com/graphql/graphiql
+
+#### Libraries
+
+- https://github.com/digiaonline/graphql-php
+- https://github.com/webonyx/graphql-php
+
+#### Reading
+
+- https://graphql.org/code/#php
+- https://github.com/webonyx/graphql-php/tree/master/examples/01-blog
+- https://webkul.com/blog/how-to-use-graphql-in-php/
