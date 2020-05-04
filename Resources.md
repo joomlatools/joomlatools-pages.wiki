@@ -30,6 +30,10 @@
 - [National Bank of Belgium](https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki)
 - [ATO](https://github.com/Robinyo/restful-api-design-guidelines/)
 
+### Reading
+
+- [Choosing a hypermedia type for your API](https://sookocheff.com/post/api/on-choosing-a-hypermedia-format)
+
 # Performance
 
 - [Web Performance 101](https://3perf.com/talks/web-perf-101)
