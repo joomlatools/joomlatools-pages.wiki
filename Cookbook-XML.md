@@ -147,4 +147,4 @@ return function()
 ```
 
 
-[Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
+[Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Forms)
