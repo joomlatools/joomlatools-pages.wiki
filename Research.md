@@ -219,3 +219,5 @@ Also:
 - https://graphql.org/code/#php
 - https://github.com/webonyx/graphql-php/tree/master/examples/01-blog
 - https://webkul.com/blog/how-to-use-graphql-in-php/
+
+[Previous: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
