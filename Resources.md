@@ -59,4 +59,4 @@
 
 ##
 
-[Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Forms) | [Next: Research](https://github.com/joomlatools/joomlatools-pages/wiki/Research)
+[Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms) | [Next: Research](https://github.com/joomlatools/joomlatools-pages/wiki/Research)
