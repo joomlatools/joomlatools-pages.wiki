@@ -175,8 +175,9 @@ Investigate support for webhooks and form automation
 
 Also:
 
-- https://docs.stdlib.com/overview/introduction/
-- https://docs.storyscript.io/
+- https://stdlib.com/
+- https://storyscript.io/
+- https://pipedream.com/
 
 ## 7. Ajax Navigation
 
