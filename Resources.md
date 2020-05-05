@@ -59,4 +59,4 @@
 
 ##
 
-[Previous: XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
+[Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Forms)
