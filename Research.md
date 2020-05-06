@@ -85,6 +85,10 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://fauna.com/
 - https://www.unbounded.cloud/
 
+#### Metrics 
+
+- https://quickmetrics.io/
+
 ## 4. Content editing 
 
 #### Markdown editors
