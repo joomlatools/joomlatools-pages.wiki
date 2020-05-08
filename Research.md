@@ -17,7 +17,6 @@ Allow importing of content from other sites through a web scraper.
 
 #### To CSV
 
-- https://www.scrapesimple.com/
 - https://webscraper.io/
 
 #### To API
@@ -27,6 +26,11 @@ Allow importing of content from other sites through a web scraper.
 - https://www.parsehub.com/
 - https://apify.com/
 - https://www.diffbot.com/
+
+### Other
+
+- https://www.agenty.com/
+- https://www.proxiesapi.com/
 
 #### From Article
 
