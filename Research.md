@@ -131,7 +131,6 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://www.storyblok.com/
 - https://www.sanity.io/
 - https://kenticocloud.com (great editor UI)
-
 - https://www.datocms.com
 - https://www.flatfile.io/ (data import)
 
