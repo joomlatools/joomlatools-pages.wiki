@@ -9,6 +9,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Form Automation](#6-form-automation)
 - [Ajax Navigation](#7-ajax-navigation)
 - [Graph QL](#8-graph-ql)
+- [Cloud Database](#9-cloud-database)
 
 ## 1. Web Scraping
 
@@ -97,6 +98,7 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://github.com/prosemirror
 - https://mdown.now.sh/
 - https://github.com/pandao/editor.md
+- https://ckeditor.com/docs/ckeditor5/latest/features/markdown.html
 
 #### Other
 
@@ -116,28 +118,16 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 
 Implement support for one or more headless cms systems, best candidates would be systems supporting JSON API and/or Graph SQL.
 
-#### Google Sheets
-
-- https://sheety.co 
-- https://sheetsu.com
-- https://sheetdb.io/
-- https://sheetapi.co
-- https://community.bearer.sh/pushtogsheet/
-- https://steinhq.com/
-
-#### Spreadsheets
-
-- https://airtable.com/
-
 #### Others
 
+- https://prismic.io/  (great editor UI)
 - https://www.contentful.com/
 - https://www.comfortable.io/
 - https://www.takeshape.io/
 - https://www.storyblok.com/
 - https://www.sanity.io/
 - https://kenticocloud.com (great editor UI)
-- https://prismic.io/  (great editor UI)
+
 - https://www.datocms.com
 - https://www.flatfile.io/ (data import)
 
@@ -153,10 +143,6 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://directus.io/ (php)
 
 => https://headlesscms.org/
-
-#### Database as a service
-
-- https://apisentris.com/
 
 ##### Resources
 
@@ -226,3 +212,22 @@ Also:
 - https://webkul.com/blog/how-to-use-graphql-in-php/
 
 [Previous: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
+
+## 9. Cloud Database
+
+- https://www.unbounded.cloud/
+- https://fauna.com/
+- https://apisentris.com/
+
+### Spreadsheets
+
+- https://airtable.com/
+
+#### Google Sheets
+
+- https://sheety.co 
+- https://sheetsu.com
+- https://sheetdb.io/
+- https://sheetapi.co
+- https://community.bearer.sh/pushtogsheet/
+- https://steinhq.com/
