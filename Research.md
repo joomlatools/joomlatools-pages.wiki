@@ -124,8 +124,6 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://sheetapi.co
 - https://community.bearer.sh/pushtogsheet/
 - https://steinhq.com/
-- https://medium.com/@dmccoy/how-to-submit-an-html-form-to-google-sheets-without-google-forms-b833952cc175
-- https://dev.to/omerlahav/submit-a-form-to-a-google-spreadsheet-1bia
 
 #### Spreadsheets
 
