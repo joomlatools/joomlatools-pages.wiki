@@ -37,6 +37,7 @@ Allow importing of content from other sites through a web scraper.
 - https://github.com/scotteh/php-goose
 - https://github.com/andreskrey/readability.php
 - https://github.com/Elephant418/Markdownify
+- https://microlink.io
 
 
 ### Open source
