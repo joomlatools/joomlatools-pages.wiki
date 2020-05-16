@@ -27,9 +27,9 @@ route:
 *Note:* If multiple routes are defined and you wish to include the absolute page route, you need to manually add it again. If you define it first, it will be the canonical route.
 
 ### Configuring routes
-Wildcards let you capture multiple routes at once. Wildcards are available anywhere in your route pattern and there aren’t any limits to how many you can use.
+Wildcards let you capture multiple routes at once. Wildcards are available anywhere in your route and there aren’t any limits to how many you can use.
 
-Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a match type. 
+Wildcards need to be placed between `[...]` and can contain a named parameter prefixed by a constraint. 
 
 *Example:* `/users/[digit:id]`
 
@@ -50,7 +50,7 @@ For example can use the following wildcards in your routes.
 - [**:trailing]        // Catch all (possessive - will match the rest of the URI)
 - .[:format]?          // Match an optional parameter 'format' - a / or . before the block is also optional
 ```
-The character before the colon (the 'match type') is a shortcut for one of the following regular expressions:
+The character before the colon (the 'constraint') is a shortcut for one of the following regular expressions:
 
 ```
 'digit' => '[0-9]++'       //numeric
