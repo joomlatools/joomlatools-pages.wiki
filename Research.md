@@ -227,6 +227,7 @@ Also:
 - https://www.unbounded.cloud/
 - https://fauna.com/
 - https://apisentris.com/
+- https://www.yugabyte.com/
 
 ### Spreadsheets
 
