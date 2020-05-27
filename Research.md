@@ -228,6 +228,7 @@ Also:
 - https://fauna.com/
 - https://apisentris.com/
 - https://www.yugabyte.com/
+- https://supabase.io/ (offers db notifications)
 
 ### Spreadsheets
 
