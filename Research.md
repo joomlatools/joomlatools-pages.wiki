@@ -65,6 +65,7 @@ Allow importing of content from other sites through a web scraper.
 - https://datatables.net/
 - https://handsontable.com/
 - https://www.dynatable.com
+- https://gridjs.io/
 
 #### Google Charts
 
