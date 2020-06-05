@@ -40,13 +40,15 @@ Often you want to create a simple form on your site, for example a contact form.
 
 Forms submissions can be sent through email, stored in a `.csv` or `.json` file, or they can be sent to a webservice using a webhook, all of this can be configured through the frontmatter.
 
-### 7. Going more advanced
+### 7. Routing and redirects
+
+Pages comes with proper routing support, SEF and routing issues are a thing of the past. You can create routes using wildcards, you can define redirects, etc: https://github.com/joomlatools/joomlatools-pages/wiki/Routes
+
+### 8. Going more advanced
 
 - Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working JSON REST API: https://github.com/joomlatools/joomlatools-pages/pull/174
 
 - Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less: https://github.com/joomlatools/joomlatools-pages/pull/22 and https://github.com/joomlatools/joomlatools-pages/pull/210
-
-- Pages comes with proper routing support, SEF and routing issues are a thing of the past. You can create routes using wildcards, you can define redirects, etc: https://github.com/joomlatools/joomlatools-pages/wiki/Routes
 
 - Pages even has multisite support allowing you to setup different sites with Pages using a single Joomla installation. This is useful if you are building landing pages, or micro-sites etc: https://github.com/joomlatools/joomlatools-pages/wiki/Multisite
 
