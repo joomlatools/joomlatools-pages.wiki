@@ -5,7 +5,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 - v0.18: [Caching and Performance](https://github.com/joomlatools/joomlatools-pages/projects/3)
 - v0.19: [XML/HTML Parsing](https://github.com/joomlatools/joomlatools-pages/projects/5)
 - v0.20: [Routing improvements](https://github.com/joomlatools/joomlatools-pages/projects/6)
-- v0.21: [Joomla content and K2 support](https://github.com/joomlatools/joomlatools-pages/projects/7)
+- v0.21: [Joomla articles and K2 support](https://github.com/joomlatools/joomlatools-pages/projects/7)
 
 #### Planned
 
