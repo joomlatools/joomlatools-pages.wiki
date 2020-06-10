@@ -41,6 +41,13 @@
 - [Preload, prefetch and other link tags](https://3perf.com/blog/link-rels)
 - [Web Speed Report](https://frontpagedata.com/projects/backlinko/pagespeed/Analysis_final.html#which-content-management-systems-cms-have-the-best-performance)
 
+
+## Example Data Services
+
+- https://example-data.draftbit.com/
+- https://docs.spacexdata.com/
+- https://www.thecocktaildb.com/
+
 ## Images
 
 - [Images.guide](https://images.guide)
