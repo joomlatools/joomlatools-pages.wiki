@@ -50,3 +50,4 @@
    
 * [[Resources]]
 * [[Research]]
+* [[Inspiration]]
