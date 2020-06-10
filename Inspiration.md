@@ -1,3 +1,11 @@
+# Concepts
+
+## Reading
+
+- https://formidable.com/blog/2019/modern-cdns-lambda/
+
+# Tools
+
 ## Gatsby
 
 - https://www.gatsbyjs.org/
