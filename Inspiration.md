@@ -6,3 +6,6 @@
 #### Reading
 
 - https://www.mediacurrent.com/blog/what-is-gatsbyjs/
+- https://joshwcomeau.com/gatsby/a-static-future/
+- https://joshwcomeau.com/gatsby/incredimental-builds/
+- https://joshwcomeau.com/gatsby/seo-friendly-sitemap/
