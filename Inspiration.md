@@ -9,3 +9,8 @@
 - https://joshwcomeau.com/gatsby/a-static-future/
 - https://joshwcomeau.com/gatsby/incredimental-builds/
 - https://joshwcomeau.com/gatsby/seo-friendly-sitemap/
+
+## Timber
+
+- https://www.upstatement.com/timber/
+- https://wordpress.org/plugins/timber-library/
