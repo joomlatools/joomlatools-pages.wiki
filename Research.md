@@ -100,6 +100,10 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 
 - https://quickmetrics.io/
 
+#### Other
+
+- https://immudb.io/
+
 ## 4. Content editing 
 
 #### Markdown editors
