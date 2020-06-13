@@ -47,6 +47,7 @@
 - https://example-data.draftbit.com/
 - https://docs.spacexdata.com/
 - https://www.thecocktaildb.com/
+- https://jsonplaceholder.typicode.com/guide.html
 
 ## Images
 
