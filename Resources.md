@@ -61,6 +61,16 @@
 - [Responsive Images Series (2015)](https://cloudfour.com/thinks/responsive-images-101-definitions)
 - [Srcset and Sizes (2014)](https://ericportis.com/posts/2014/srcset-sizes/)
 
+# SEO 
+
+- [Google Ranking Factors](https://backlinko.com/google-ranking-factors)
+
+## Web Vitals
+
+- [Web Vitals](https://web.dev/vitals/)
+- [Introducing Web Vitals: essential metrics for a healthy site](https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html)
+- [Web Vitals – What you need to know](https://www.mariehaynes.com/core-web-vitals/)
+- [6 Ways to Measure Core Web Vitals](https://www.searchenginejournal.com/google-now-has-6-ways-to-measure-core-web-vitals/370824/)
 # Architecture
 
 - [Web Framework](https://en.wikipedia.org/wiki/Web_framework)
