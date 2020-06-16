@@ -6,7 +6,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Data Visualisation](#3-data-visualisation) 
 - [Content Editing](#4-content-editing)
 - [Headless CMS](#5-headless-cms)
-- [Form Automation](#6-form-automation)
+- [Automation](#6-automation)
 - [Ajax Navigation](#7-ajax-navigation)
 - [Graph QL](#8-graph-ql)
 - [Cloud Database](#9-cloud-database)
@@ -167,9 +167,9 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://stackoverflow.com/questions/33713084/download-link-for-google-spreadsheets-csv-export-with-multiple-sheets
 - https://blog.usejournal.com/how-to-use-google-sheets-as-a-cms-or-a-database-f9d8e736fdce
 
-## 6. Form Automation
+## 6. Automation
 
-Investigate support for webhooks and form automation
+Investigate support for webhooks and utomation
 
 - https://ifttt.com/
 - https://tray.io/
@@ -185,6 +185,10 @@ Also:
 - https://stdlib.com/
 - https://storyscript.io/
 - https://pipedream.com/
+
+Files:
+
+- https://cloudconvert.com/
 
 ## 7. Ajax Navigation
 
