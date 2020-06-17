@@ -5,7 +5,11 @@
 - https://formidable.com/blog/2019/modern-cdns-lambda/
 - https://preston.so/writing/the-distributed-cms-how-the-decoupled-cms-endgame-will-impact-your-organization/
 - https://frankchimero.com/blog/2018/everything-easy/
+
+### Low/no-code 
+
 - https://medium.com/inc./welcome-to-the-no-code-software-revolution-6b75ee967df7
+- https://www.inc.com/soren-kaplan/why-no-code-low-code-software-is-industry-disruptor-you-should-pay-attention-to.html
 
 # Tools
 
