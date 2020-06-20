@@ -42,7 +42,7 @@ If you have a lot of pages, you can organise them into subfolders, a subfolder w
 For example:
 
 ````
-└── company.html.php  # => http://example.com/contact
+└── company.html.php  # => http://example.com/company
 ````
 
 is the same as
