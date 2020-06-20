@@ -6,11 +6,6 @@ In the root folder of your Joomla installation, create the following folder stru
 
 - joomlatools-pages
    - pages
-   - cache
-
-### Setup filesystem permissions
-
-Pages has a build in transparent self re-validating cache. The `/joomlatools-pages/` cache directory will be used by Pages to store cache and **needs to be writable by PHP**. 
 
 ### Create your first page 
 
