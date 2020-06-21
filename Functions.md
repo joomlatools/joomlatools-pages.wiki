@@ -105,7 +105,7 @@ For example:
 
 For example:
 ```html
-<a <?= attribute(['class' => $classes, 'id' => 'id');?> <!-- if $classes is empty, it will not generate a class attribute.-->
+<a <?= attribute(['class' => $classes, 'id' => 'id']);?> <!-- if $classes is empty, it will not generate a class attribute.-->
 ```
 
 ## helper()
