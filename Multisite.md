@@ -1,6 +1,6 @@
 Joomlatools Pages has built-in multi-site support, and allows to add additional sites, which is a great way to use a single Joomla installation to create different mirco-sites, landingpages or squeezepages ... 
 
-The multisite feature makes it also possible to configure the root Pages directory `/joomlatools-pages` and point it to a custom location.
+The multisite feature makes it also possible to configure the root Pages directory `/joomlatools-pages` and point it to a custom location. 
 
 #### Table of contents
 - [Configure Default](#configure-default)
@@ -9,6 +9,10 @@ The multisite feature makes it also possible to configure the root Pages directo
 - [Limitations](#limitations) 
 
 ## Configure default
+
+If you've followed the wiki so far you'll have a `/joomlatools-pages` directory in your Joomla root.
+
+The default value for the sites config option is `[*] => JPATH_ROOT.'/joomlatools-pages'`
 
 To re-configure the default site you need to add a `configuration-pages.php` to your Joomla root, or in case of [Joomlatools Platform](https://www.joomlatools.com/developer/platform) to `/config` directory.  The configuration will re-define the location of your site:
 
@@ -20,8 +24,6 @@ return array(
     ],
 );
 ````
-
-The default value for the sites config option is `[*] => JPATH_ROOT.'/joomlatools-pages'`
 
 ## Adding sites
 
