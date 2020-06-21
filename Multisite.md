@@ -16,7 +16,7 @@ To re-configure the default site you need to add a `configuration-pages.php` to 
 <?php
 return array(
     'sites' => [
-        '[*]' => JPATH_ROOT.'/joomlatools-pages/sites/mysite.com',
+        '[*]' => JPATH_ROOT.'/sites/mysite.com',
     ],
 );
 ````
