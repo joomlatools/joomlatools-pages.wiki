@@ -2,10 +2,9 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.18: [Caching and Performance](https://github.com/joomlatools/joomlatools-pages/projects/3)
-- v0.19: [XML/HTML Parsing](https://github.com/joomlatools/joomlatools-pages/projects/5)
+- v0.19: [Template improvements](https://github.com/joomlatools/joomlatools-pages/projects/5)
 - v0.20: [Routing improvements](https://github.com/joomlatools/joomlatools-pages/projects/6)
-- v0.21: [Joomla articles and K2 support](https://github.com/joomlatools/joomlatools-pages/projects/7)
+- v0.21: [Extension API](https://github.com/joomlatools/joomlatools-pages/projects/7)
 
 #### Planned
 
@@ -15,6 +14,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
+- v0.18: [Caching and Performance](https://github.com/joomlatools/joomlatools-pages/issues/384)
 - v0.17: [Import html and filtering](https://github.com/joomlatools/joomlatools-pages/issues/276)
 - v0.16: [Editable collections and caching](https://github.com/joomlatools/joomlatools-pages/issues/219)
 - v0.15: [Joomla installer support](https://github.com/joomlatools/joomlatools-pages/issues/209)
