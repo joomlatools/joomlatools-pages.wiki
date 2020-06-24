@@ -27,7 +27,7 @@ There are no set rules regarding the structure of a Pages theme. You can use any
 
 ##  HTML document layout
 
-Pages offers complete complete control over the generated HTML and can run outside of the context of Joomla. To make Pages aware you do not want to include the generated page in the Joomla template you need to generate a complete HTML document. Pages will detect the presence of a `<html>` element and will output the page directly, and not forward it to Joomla for further processing.
+Pages offers complete complete control over the generated HTML and can run outside of the context of Joomla. To do so you need to generate a complete HTML document. Pages will detect the presence of a `<html>` element and will output the page directly, and not forward it to Joomla for further processing.
 
 To make this easy you can use following HTML5 document layout.  
 
