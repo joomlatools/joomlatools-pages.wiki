@@ -66,7 +66,7 @@ or
 npm i -g @joomlatools/mason
 ```
 
-Go ti your `/joomlatools-pages/theme` folder and run `$ mason` to generate the `mason.js` file for your theme. 
+Go to your `/joomlatools-pages/theme` folder and run `$ mason` to generate the `mason.js` file for your theme. 
 ### How it works?
 
 Open the `mason.js` file in this folder and examine it. The most important part is this line:
