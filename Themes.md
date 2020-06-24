@@ -4,7 +4,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 - [Basics](#basics)
 - [Theme structure](#theme-structure)
 - [HTML document layout](#html-document-layout)
-- [Including assets](#including-assets)
+- [Including static assets](#including-static-assets)
 - [Process CSS with Mason](#process-css-with-Mason)
 
 ## Basics
@@ -64,7 +64,7 @@ layout: document
 ---
 ```
 
-## Including assets
+## Including static assets
 
 Theme assets can very easily be included in your site using the `theme://` url alias. Pages will replace this on the fly with the correct base path to your theme folder. For example:
 
