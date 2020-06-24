@@ -88,7 +88,7 @@ See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 ### /theme
 Pages is build to work with any Joomla template out of the box and this will probably the way you get started. It does however also offer you the option to build a custom designs that don't use a Joomla template, this is called a `theme`.  
 
-The `/theme` directory is used to store you theme assets: css, js, images, fonts, etc.
+The `/theme` directory is used to store you theme assets: css, js, images, fonts, etc making it easy for Pages to find them and include them. 
 
 See also: [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes)
 
