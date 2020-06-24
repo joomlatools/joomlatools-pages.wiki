@@ -30,12 +30,12 @@
    
 * [[Data]]
 
-* [[Themes]]
-
 * [[URLs and Linking]]
     * [[Links]]
     * [[Routes]]
     * [[Redirects]]
+
+* [[Themes]]
 
 * [[Configuration]]
 * Advanced
