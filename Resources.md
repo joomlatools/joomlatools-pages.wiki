@@ -3,7 +3,7 @@
 - [HTTP](#http)
 - [Performance](#performance)
 - [SEO](#seo) 
-- [Installing with Joomlatools Console ](#installation-with-joomlatools-console)  (for development)
+- [PWA](#pwa) 
 
 # HTTP 
 
