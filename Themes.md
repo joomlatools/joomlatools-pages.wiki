@@ -4,7 +4,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 - [Basics](#basics)
 - [Theme structure](#theme-structure)
 - [Including assets](#including-assets)
-– [Process CSS with Mason](#process-css-with-Mason] 
+– [Process CSS with Mason](#process-css-with-Mason)
 
 ## Bascis
 
