@@ -64,7 +64,9 @@ layout: document
 ---
 ```
 
-**NOTE:** Do not edit this document layout. Pages will automatically replace the `<ktml>`placeholders for you, and set the `language` and `direction` attributes based on you page frontmatter. If you need to include additional scripts on all your pages it's best to do that using an additional layout that references this one. 
+**NOTE1:** Do not edit this document layout. Pages will automatically replace the `<ktml>`placeholders for you, and set the `language` and `direction` attributes based on you page frontmatter. You include additional scripts, and stylesheets through your pages, and additional layouts. 
+
+**NOTE2:** This layout is being moved into the core as part of 0.19 release. For more info see following PR [Extension template locator #369](https://github.com/joomlatools/joomlatools-pages/pull/369)
 
 ## Including static assets
 
