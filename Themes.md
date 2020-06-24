@@ -4,6 +4,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 - [Basics](#basics)
 - [Theme structure](#theme-structure)
 - [Including assets](#including-assets)
+– [Process CSS with Mason](#process-css-with-Mason] 
 
 ## Bascis
 
@@ -43,3 +44,74 @@ Theme assets can very easily be included in your site using the `theme://` url a
 <link href="theme://images/favicon.png" rel="icon" type="image/png" />
 ````
 
+## Process CSS with Mason
+
+### What is Mason?
+
+Joomlatools Mason is a batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development.
+
+### Why use Mason?
+
+We believe task runners should give a simple interface for you to do your magic and get out of the way as much as possible. While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs.
+
+Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
+
+### Installation
+
+```shell script
+brew install joomlatools/mason/mason
+#or
+npm i -g @joomlatools/mason
+```
+
+Go ti your '/joomlatools-pages/theme' folder and run `$ mason` to generate the `mason.js` file for your theme. 
+### How it works?
+
+Open the `mason.js` file in this folder and examine it. The most important part is this line:
+
+```javascript
+await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
+```
+
+There is a lengthy explanation in the file itself but to summarize here:
+
+* `mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline. 
+* By default it runs the file through: 
+    * [Tailwind](https://tailwindcss.com/)
+    * [autoprefixer](https://github.com/postcss/autoprefixer)
+    * [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
+    * [cssnano](https://github.com/cssnano/cssnano) (for minification) 
+* It generates `output.css` (second parameter) and `output.min.css` 
+* You can adjust the configuration for each step by passing the third options parameter. For example: 
+
+```javascript
+await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {
+ tailwind: {
+   theme: {
+     screens: {
+       sm: '640px',
+       md: '768px',
+       lg: '1024px',
+       xl: '1280px',
+     },
+   }
+ }
+}); 
+
+``` 
+
+### Running Mason
+
+You can run `mason` from the command line. Run `mason inspect` to see what options are available.
+
+```shell script
+$ mason inspect 
+```
+
+You can run the default tasks by just running `mason`. This will run CSS compilation and watch for changes. 
+
+```shell script
+$ mason
+  ✔ Running css…
+  ⠙ Watching for changes…
+```
