@@ -15,7 +15,7 @@ You are 100% free to choose how to generate your CSS. We typically use [Tailwind
 
 ## Structure 
 
-There are no set rules regarding the structure of a Pages theme. We prefer the following default:
+There are no set rules regarding the structure of a Pages theme. You can use any structure you like. We prefer the following default:
 
 ````
 /theme
