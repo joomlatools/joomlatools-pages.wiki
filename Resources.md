@@ -85,8 +85,8 @@
 
 # PWA
 
-- [Progressive Web Apps: They Simply Work Much Better Than Your Typical Mobile Website](https://ymedialabs.com/progressive-web-apps)
-- [Progressive Web Apps](https://web.dev/progressive-web-apps)
+- [They Simply Work Much Better Than Your Typical Mobile Website](https://ymedialabs.com/progressive-web-apps)
+- [Web.dev - Progressive Web Apps](https://web.dev/progressive-web-apps)
 
 
 ##
