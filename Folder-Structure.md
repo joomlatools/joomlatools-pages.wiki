@@ -86,7 +86,9 @@ The `/data` directory is used to store structured data. Pages offers support for
 See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
 
 ### /theme
-Pages is build to work with any Joomla template out of the box and this will probably the way you get started. It does however also offer you the option to build a custom designs that don't use a Joomla template, this is called a `theme`.  The `/theme` directory is used to store you theme assets: css, js, images, fonts, etc.
+Pages is build to work with any Joomla template out of the box and this will probably the way you get started. It does however also offer you the option to build a custom designs that don't use a Joomla template, this is called a `theme`.  
+
+The `/theme` directory is used to store you theme assets: css, js, images, fonts, etc.
 
 See also: [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes)
 
