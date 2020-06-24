@@ -6,7 +6,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 - [Including assets](#including-assets)
 - [Process CSS with Mason](#process-css-with-Mason)
 
-## Bascis
+## Basics
 
 Themes in Pages are quite simple and they allow you to customize your site’s presentation. Themes package up assets and stylesheets in a way that can be overridden by your site’s content.
 
