@@ -48,13 +48,11 @@ Theme assets can very easily be included in your site using the `theme://` url a
 
 ### What is Mason?
 
-Joomlatools Mason is a batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development.
+Joomlatools Mason is a batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development. Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
 
 ### Why use Mason?
 
 We believe task runners should give a simple interface for you to do your magic and get out of the way as much as possible. While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs.
-
-Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
 
 ### Installation
 
