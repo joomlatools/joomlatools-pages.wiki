@@ -2,7 +2,7 @@ Pages is build to work with any Joomla template out of the box and this will pro
 
 #### Table of contents
 - [Basics](#basics)
-- [Structure](#structure)
+- [Theme structure](#theme-structure)
 - [Including assets](#including-assets)
 
 ## Bascis
