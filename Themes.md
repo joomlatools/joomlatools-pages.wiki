@@ -3,6 +3,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 #### Table of contents
 - [Basics](#basics)
 - [Theme structure](#theme-structure)
+- [HTML document layout](#html-document-layout)
 - [Including assets](#including-assets)
 - [Process CSS with Mason](#process-css-with-Mason)
 
@@ -23,6 +24,45 @@ There are no set rules regarding the structure of a Pages theme. We prefer the f
   ├── fonts
   └── images
 ````
+
+##  HTML document layout
+
+Pages offers complete complete control over the generated HTML and can run outside of the context of Joomla. To make Pages aware you do not want to include the generated page in the Joomla template you need to generate a complete HTML document. Pages will detect the presence of a `<html>` element and will output the page directly, and not forward it to Joomla for further processing.
+
+To make this easy you can use following HTML5 document layout.  
+
+```php
+<!DOCTYPE html>
+<html xmlns:og="http://opengraphprotocol.org/schema/" lang="<?= language() ?>" dir="<?= direction() ?>" vocab="http://schema.org/">
+<head>
+    <meta charset="utf-8"/>
+    <base href="<?= url(); ?>" />
+
+    <ktml:title>
+    <ktml:meta>
+    <ktml:link>
+    <ktml:style>
+    <ktml:script>
+
+    <title><?= title() ?></title>
+
+</head>
+
+<body>
+
+<ktml:content>
+
+</body>
+</html>
+```
+
+Put it in `/joomlatools-pages/layouts/document.html.php` and then include it in your pages frontmatter as follows:
+
+```yaml
+---
+layout: document
+---
+```
 
 ## Including assets
 
