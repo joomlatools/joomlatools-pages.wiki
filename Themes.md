@@ -64,6 +64,8 @@ layout: document
 ---
 ```
 
+**NOTE:** Do not edit this document layout. Pages will automatically replace the `<ktml>`placeholders for you, and set the `language` and `direction` attributes based on you page frontmatter. If you need to include additional scripts on all your pages it's best to do that using an additional layout that references this one. 
+
 ## Including static assets
 
 Theme assets can very easily be included in your site using the `theme://` url alias. Pages will replace this on the fly with the correct base path to your theme folder. For example:
