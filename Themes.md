@@ -60,7 +60,11 @@ Mason also doesn't pull in any files to your project folder. It's a portable bin
 
 ```shell script
 brew install joomlatools/mason/mason
-#or
+```
+
+or
+
+```shell script
 npm i -g @joomlatools/mason
 ```
 
