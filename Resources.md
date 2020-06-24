@@ -1,3 +1,10 @@
+
+#### Table of contents
+- [HTTP](#http)
+- [Performance](#performance)
+- [SEO](#seo) 
+- [Installing with Joomlatools Console ](#installation-with-joomlatools-console)  (for development)
+
 # HTTP 
 
 - [HTTPwg](https://httpwg.org)
@@ -71,11 +78,18 @@
 - [Introducing Web Vitals: essential metrics for a healthy site](https://blog.chromium.org/2020/05/introducing-web-vitals-essential-metrics.html)
 - [Web Vitals – What you need to know](https://www.mariehaynes.com/core-web-vitals/)
 - [6 Ways to Measure Core Web Vitals](https://www.searchenginejournal.com/google-now-has-6-ways-to-measure-core-web-vitals/370824/)
+
 # Architecture
 
 - [Web Framework](https://en.wikipedia.org/wiki/Web_framework)
+
+# PWA
+
+- [Progressive Web Apps: They Simply Work Much Better Than Your Typical Mobile Website](https://ymedialabs.com/progressive-web-apps)
+- [Progressive Web Apps](https://web.dev/progressive-web-apps)
 
 
 ##
 
 [Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms) | [Next: Research](https://github.com/joomlatools/joomlatools-pages/wiki/Research)
+
