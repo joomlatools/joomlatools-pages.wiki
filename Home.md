@@ -38,6 +38,8 @@ A lot! Joomlatools Pages is more than just a page generator, Pages:
 
 - ... comes with [multisite support](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) making it super easy to create different micro-sites, landing pages squeeze pages with a single Joomla installation! 
 
+- ... allows you to use any Joomla template and/or gives you full control over you site design through custom [themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes). You can choose per page what template to use, or you can use your own theme. We added extra batteries with Joomlatools Mason, our own CSS and JS processor. 
+
 And best of all ... Pages **doesn't need a database** to work, everything happens through the filesystem.
 
 ## Who is Joomlatools Pages for?
