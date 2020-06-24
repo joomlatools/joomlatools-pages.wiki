@@ -26,7 +26,7 @@ There are no set rules regarding the structure of a Pages theme. We prefer the f
 
 ## Including assets
 
-Theme assets can very easily be included in your site using the `theme://` url alias. Pages will replace this on the fly with the correct path to your theme folder. For example:
+Theme assets can very easily be included in your site using the `theme://` url alias. Pages will replace this on the fly with the correct base path to your theme folder. For example:
 
 #### Javascript 
 
