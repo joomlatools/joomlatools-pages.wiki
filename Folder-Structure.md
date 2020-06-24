@@ -79,7 +79,7 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 
 ### /data
 
-The `/data` directory is where you can store additional data for Pages to use when generating your pages. These files must be YAML, JSON, INI, PHP, XML or MD (markdown) (using either the .yml, .yaml, .json, .ini, .php, .xml, md, or extension), and they will be accessible via site.data.
+The `/data` directory is where you can store additional data for Pages to use when generating your pages. These files must be YAML, JSON, INI, PHP, XML or MD (markdown) (using either the .yml, .yaml, .json, .ini, .php, .xml, md, or extension), and they will be accessible via the `data()` template function.
 
 The `/data` directory is used to store structured data. Pages offers support for different types of files YAML, JSON, INI, PHP, XML and MD (markdown). 
 
