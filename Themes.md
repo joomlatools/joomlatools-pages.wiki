@@ -27,13 +27,17 @@ There are no set rules regarding the structure of a Pages theme. We prefer the f
 
 Theme assets can very easily be included in your site using the `theme://` url alias. Pages will replace this on the fly with the correct path to your theme folder. For example:
 
+#### Javascript 
+
 ````html
 <script src="theme://js/scripts.js"></script>
 ````
+#### Stylesheet
 
 ````html
 <link href="theme://css/styles.css" rel="stylesheet" />
 ````
+#### Image
 
 ````html
 <link href="theme://images/favicon.png" rel="icon" type="image/png" />
