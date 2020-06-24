@@ -1,4 +1,4 @@
-Pages is build to work with any Joomla template out of the box and this will probably be the way you get started. For designers who prefer to create a custom design Pages also offers the option to build a custom `theme` either for your whole site or only for specific pages.
+Pages is built to work with any Joomla template out of the box and this will probably be the way you get started. For designers who prefer to create a custom design Pages also offers the option to build a custom `theme` either for your whole site or only for specific pages.
 
 #### Table of contents
 - [Basics](#basics)
