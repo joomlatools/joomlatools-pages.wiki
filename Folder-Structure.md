@@ -17,6 +17,11 @@ Joomlatools Pages is a flat-file based component there is no database that under
 /data
   ├── products.yaml
   └── footer.json
+/theme
+  ├── css
+  ├── js
+  ├── fonts
+  └── images
 /cache
 config.php
 ````
@@ -79,6 +84,11 @@ The `/data` directory is where you can store additional data for Pages to use wh
 The `/data` directory is used to store structured data. Pages offers support for different types of files YAML, JSON, INI, PHP, XML and MD (markdown). 
 
 See also: [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Data)
+
+### /theme
+Pages is build to work with any Joomla template out of the box and this will probably the way you get started. It does however also offer you the option to build a custom designs that don't use a Joomla template, this is called a `theme`.  The `/theme` directory is used to store you theme assets: css, js, images, fonts, etc.
+
+See also: [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes)
 
 ### /cache
 
