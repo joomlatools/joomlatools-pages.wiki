@@ -355,7 +355,7 @@ But don’t just take our word for it; why not try out css-size, a module especi
 
 An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
 
-Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, postcss-colormin will not trim whitespace inside color functions as this is handled by postcss-normalize-whitespace.
+Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside color functions as this is handled by `postcss-normalize-whitespace`.
 
 You can find a complete list of optimisations here: https://cssnano.co/guides/optimisations
 
