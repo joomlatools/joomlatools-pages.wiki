@@ -12,6 +12,8 @@ We believe task runners should give a simple interface for you to do your magic 
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
    - [Configuration](#configuration-2)
+- [CSSnano](#cssnano)
+
 
 # Mason
 
