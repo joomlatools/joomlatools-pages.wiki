@@ -225,7 +225,41 @@ Using [`postcssImport`](https://github.com/postcss/postcss-import) you can impor
 
 You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
 
-For configuration options: https://github.com/postcss/postcss-import#options### Importing plugin
+```css
+/* can consume `node_modules`, `web_modules` or local modules */
+@import "cssrecipes-defaults"; /* == @import "../node_modules/cssrecipes-defaults/index.css"; */
+@import "normalize.css"; /* == @import "../node_modules/normalize.css/normalize.css"; */
+
+@import "foo.css"; /* relative to css/ according to `from` option above */
+
+@import "bar.css" (min-width: 25em);
+````
+
+result
+
+```css
+/* ... content of ../node_modules/cssrecipes-defaults/index.css */
+/* ... content of ../node_modules/normalize.css/normalize.css */
+
+/* ... content of css/foo.css */
+
+@media (min-width: 25em) {
+/* ... content of css/bar.css */
+}
+
+body {
+  background: black;
+}
+
+body {
+  background: black;
+}
+
+```
+
+- Checkout the tests for more examples: https://github.com/postcss/postcss-import/tree/master/test
+- For configuration options: https://github.com/postcss/postcss-import#options
+
 
 ## Further reading
 
