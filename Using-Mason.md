@@ -6,6 +6,7 @@
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
    - [Configuration](#configuration-1)
+   - [Importing plugins](#importing-plugins)
    - [Further reading](#further-reading)
 - [Browsersync](#browsersync)
    - [Features](#features)
