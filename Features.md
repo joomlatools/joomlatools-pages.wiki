@@ -54,4 +54,4 @@ Pages comes with proper routing support, SEF and routing issues are a thing of t
 
 ##
 
-[Previous: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
+[Previous: Request Cycle](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
