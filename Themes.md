@@ -110,4 +110,4 @@ See also: [Themes > Using Mason](https://github.com/joomlatools/joomlatools-page
 
 ##
 
-[Previous: Home](https://github.com/joomlatools/joomlatools-pages/wiki/Redirect) | [Next: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason)
+[Previous: URLs and Linking > Redirect](https://github.com/joomlatools/joomlatools-pages/wiki/Redirect) | [Next: Themes > Using Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason)
