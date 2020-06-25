@@ -10,7 +10,9 @@ Learn more: [Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
 
 ### 2. Including a existing (remote) html page
 
-Sometimes you want to be able to include custom html in your site. This is very hard to do in Joomla right now and a problem that often comes back. In Pages this is very simple: https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples#html-page
+Sometimes you want to be able to include custom html in your site. This is very hard to do in Joomla right now and a problem that often comes back. In Pages this is very simple
+
+Learn more: [Page > Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples#html-page)
 
 But that is not all, Pages takes this a step further and you can now include a page by it's url. For example, you can include parts of a published Google document in a site: 
 
