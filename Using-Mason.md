@@ -39,8 +39,10 @@ async function css() {
 async function bs() {
   mason.browserSync({
     watch: true,
-    server: '',
-    files: '*.css',
+    server: {
+       baseDir: './joomlatools-pages/theme'
+    },
+    files: 'css/*.css',
   });
 }
 
@@ -231,7 +233,7 @@ These several options are more than enough to get you started with using `postcs
 
 - **URL history**: BrowserSync logs all browsing history so you can push a test URL to all devices.
 
-## How does it work?(anchor)
+## How does it work?
 
 BrowserSync creates a small server, but if you already have a server setup, BrowserSync can hook into that server and act as a proxy. 
 
@@ -241,6 +243,6 @@ This file makes use of WebSockets to communicate between the server and the clie
 
 ## Configuration
 
-By default browsersync is configured to watch for `
+By default browsersync is configured to watch for `css/*.css` in the `/joomlatools-pages/theme` directory.  BrowserSync has more options. Take a look at some of the other options: https://www.browsersync.io/docs/options/
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
