@@ -11,7 +11,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 
 Themes in Pages are quite simple and they allow you to customize your site’s presentation. Themes package up assets and stylesheets in a way that can be overridden by your site’s content.
 
-You are 100% free to choose how to generate your CSS. We typically use [Tailwind](https://tailwindcss.com/) to generate our CSS files, but there is nothing stopping you from using [SCSS](https://sass-lang.com/), [Less](http://lesscss.org/), or even regular CSS. It simply comes down to your own personal preferences.
+You are 100% free to choose how to generate your CSS. We typically use [Tailwind](https://tailwindcss.com/) to generate our CSS files, but there is nothing stopping you from using [SCSS](https://sass-lang.com/), [Less](http://lesscss.org/), or even [Bootstrap](https://getbootstrap.com/), or regular CSS. It simply comes down to your own personal preferences.
 
 ## Structure 
 
