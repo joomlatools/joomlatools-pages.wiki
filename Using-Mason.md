@@ -2,9 +2,9 @@ We believe task runners should give a simple interface for you to do your magic 
 
 #### Table of contents
 - [Mason](#mason)
--- [Installation](#installation)
--- [How it works](#how-it-works)
--- [Running mason](#running-mason)
+    - [Installation](#installation)
+    - [How it works](#how-it-works)
+    - [Running mason](#running-mason)
 - [PostCSS](#postcss)
 
 # Mason
