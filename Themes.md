@@ -118,27 +118,6 @@ const mason = require('@joomlatools/mason-tools-v1');
 const projectPath = process.cwd();
 
 async function css() {
-  /*
-   Generates output.css and output.min.css from input.css
-   Runs input.css through:
-   - tailwind (https://tailwindcss.com/)
-   - autoprefixer (https://github.com/postcss/autoprefixer)
-   - postcss-preset-env (https://github.com/csstools/postcss-preset-env)
-   And then minifies it with cssnano (https://github.com/cssnano/cssnano)
-   Third property is the options object and can be used to configure specific plugins, for example:
-   {
-     tailwind: {
-      theme: {
-        screens: {
-          sm: '640px',
-          md: '768px',
-          lg: '1024px',
-          xl: '1280px',
-        },
-      }
-     }
-   }
-   */
   await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
 }
 
@@ -159,6 +138,8 @@ module.exports = {
 
 ```
 ### How it works?
+
+
 
 The most important part is this line:
 
