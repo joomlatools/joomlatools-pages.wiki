@@ -173,6 +173,29 @@ await mason.css.process(`input.css`, `output.css`, {
 
 ``` 
 
+#### PostCSS
+
+`postcss-preset-env` is Babel for CSS. It allows you to write CSS using modern and future syntax and transpiles that code to CSS which is widely supported by most browsers. Sounds simple, right?
+
+For example, this allows developers to use CSS variables in their regular CSS code. Depending on the config, postcss-preset-env includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
+
+**Code**
+
+````css
+.cta:hover {
+  background-color: var(--color__cta--darker);
+  color: var(--color__secondary);
+}
+```
+
+**Result**
+
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--8f4_85a---/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/u68aqybwbyc3ux5ncl6n.JPG)
+
+**Config**
+
+I want to cover only the most used and most important config options, and those are **stage**,** features** and **browsers**. You can check the list of all options in the docs.
+
 ### Running Mason
 
 You can run `mason` from the command line. Run `mason inspect` to see what options are available.
