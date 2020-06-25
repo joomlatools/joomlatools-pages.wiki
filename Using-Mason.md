@@ -242,3 +242,5 @@ This file makes use of WebSockets to communicate between the server and the clie
 ## Configuration
 
 By default browsersync is configured to watch for `
+
+[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
