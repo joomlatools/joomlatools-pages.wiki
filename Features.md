@@ -44,7 +44,11 @@ Forms submissions can be sent through email, stored in a `.csv` or `.json` file,
 
 Pages comes with proper routing support, SEF and routing issues are a thing of the past. You can create routes using wildcards, you can define redirects, etc: https://github.com/joomlatools/joomlatools-pages/wiki/Routes
 
-### 8. Going more advanced
+### 8. Creating custom themes
+
+Pages is built to work with any Joomla template out of the box and this will probably be the way you get started. If however you need more control or you are a designer who prefers to create custom designs Pages also offers the option to build a custom theme either for your whole site or only for specific pages: https://github.com/joomlatools/joomlatools-pages/wiki/Themes
+
+### 9. Going more advanced
 
 - Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working JSON REST API: https://github.com/joomlatools/joomlatools-pages/pull/174
 
