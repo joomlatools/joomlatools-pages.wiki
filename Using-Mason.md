@@ -6,12 +6,12 @@ We believe task runners should give a simple interface for you to do your magic 
     - [Configuration](#configuration)
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
-   - [Configuration](#configuration)
+   - [Configuration](#configuration-2)
    - [Further reading](#further-reading)
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
-   - [Configuration](#configuration)
+   - [Configuration](#configuration-3)
 
 # Mason
 
@@ -231,7 +231,7 @@ These several options are more than enough to get you started with using `postcs
 
 - **URL history**: BrowserSync logs all browsing history so you can push a test URL to all devices.
 
-## How does it work?
+## How does it work?(anchor)
 
 BrowserSync creates a small server, but if you already have a server setup, BrowserSync can hook into that server and act as a proxy. 
 
