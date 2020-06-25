@@ -163,11 +163,11 @@ We will only cover thet used and most important config options, and those are **
 
 This is similar to ECMAScript proposals used in Babel. The stages represent the steps that each feature (or proposal) in CSS must go through to become a part of the CSS standard. It consists of the following stages:
 
-- Stage 0: Aspirational - an idea or an early draft. Highly unstable and subject to change
-- Stage 1: Experimental - also highly unstable and subject to change, but the proposal is recognized by the members of W3C.
-- Stage 2: Allowable - also highly unstable and subject to change, but it’s actively being worked on.
-- Stage 3: Embraced - stable and subject to little change. This feature will likely become a standard.
-- Stage 4: Standardized - final working solution. supported by all major browsers.
+- _Stage 0_: Aspirational - an idea or an early draft. Highly unstable and subject to change
+- _Stage 1_: Experimental - also highly unstable and subject to change, but the proposal is recognized by the members of W3C.
+- _Stage 2_: Allowable - also highly unstable and subject to change, but it’s actively being worked on.
+- _Stage 3_: Embraced - stable and subject to little change. This feature will likely become a standard.
+- _Stage 4_: Standardized - final working solution. supported by all major browsers.
 
 By setting a `stage` option, we are choosing groups of CSS features that we can be used when writing CSS:
 
