@@ -115,10 +115,8 @@ Copy the following into `/joomlatools-pages/theme/mason.js`
 ```js
 const mason = require('@joomlatools/mason-tools-v1');
 
-const projectPath = process.cwd();
-
 async function css() {
-  await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
+  await mason.css.process(`input.css`, `output.css`, {});
 }
 
 module.exports = {
@@ -126,7 +124,7 @@ module.exports = {
   tasks: {
     css,
     watch: {
-      path: [projectPath],
+      path: ['.'],
       callback: async (path) => {
         if (path.endsWith('input.css')) {
           await css();
@@ -139,12 +137,10 @@ module.exports = {
 ```
 ### How it works?
 
-
-
 The most important part is this line:
 
 ```javascript
-await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
+await mason.css.process(`input.css`, `output.css`, {});
 ```
 
 In summary:
@@ -156,20 +152,23 @@ In summary:
     * [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
     * [cssnano](https://github.com/cssnano/cssnano) (for minification) 
 * It generates `output.css` (second parameter) and `output.min.css` 
-* You can adjust the configuration for each step by passing the third options parameter. For example: 
+* You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your tailwind.config.js file or set the stage option for postcss-preset-env to determine which CSS features to polyfill:
 
 ```javascript
-await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {
- tailwind: {
-   theme: {
-     screens: {
-       sm: '640px',
-       md: '768px',
-       lg: '1024px',
-       xl: '1280px',
-     },
-   }
- }
+await mason.css.process(`input.css`, `output.css`, {
+  tailwind: {
+    theme: {
+      screens: {
+        sm: '640px',
+        md: '768px',
+        lg: '1024px',
+        xl: '1280px',
+      },
+    }
+  },
+  postcssPresetEnv: {
+    stage: 0 // default is 2 (A Working Draft championed by a W3C Working Group.)
+  }
 }); 
 
 ``` 
