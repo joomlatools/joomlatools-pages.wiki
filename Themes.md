@@ -107,3 +107,7 @@ $ mason
 ```
 
 See also: [Themes > Using Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason)
+
+##
+
+[Previous: Home](https://github.com/joomlatools/joomlatools-pages/wiki/Redirect) | [Next: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason)
