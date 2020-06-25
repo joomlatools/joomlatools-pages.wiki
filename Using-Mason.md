@@ -13,6 +13,8 @@ We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machi
    - [How does it work?](#how-does-it-work)
    - [Configuration](#configuration-2)
 - [CSSnano](#cssnano)
+  - [How does it work?](#how-does-it-work-1)
+  - [Configuration](#configuration-3)  
 
 
 # Mason
@@ -258,7 +260,7 @@ Cssnano is a PostCSS plugin that minifies your nicely formatted CSS and running 
 > Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
 
 
-## How it works?
+## How does it work?
 
 **before**
 
