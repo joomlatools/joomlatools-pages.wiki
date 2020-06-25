@@ -108,23 +108,19 @@ await mason.css.process(`input.css`, `output.css`, {
   postcssPresetEnv: {
     stage: 2 // default is 2 (A Working Draft championed by a W3C Working Group.)
   }, 
+
   postcssImport: {
+    root: process.cwd() //define the root where to resolve path (eg: place where node_modules are)
   },
+
   plugins: [
-    // add your own postcss plugins here, they will run after postcss-import and 
-    // before other default plugins
+    // add your own postcss plugins here
+    // they will run after postcss-import and  before other default plugins
+    require('postcss-nested')   
   ]
 }); 
 
 ```
-
-### Importing Postcss plugins
-
-Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any postcss plugin that is not included in Mason. 
-
-You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
-
-For morre information please read: https://github.com/postcss/postcss-import
 
 ## Running Mason
 
@@ -226,6 +222,29 @@ These several options are more than enough to get you started with using `postcs
 
 - https://github.com/csstools/postcss-preset-env
 - https://preset-env.cssdb.org/
+
+### Importing other postcss plugins
+
+Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any postcss plugin that is not included in Mason. 
+
+You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
+
+For configuration options: https://github.com/postcss/postcss-import#options### Importing plugins
+
+Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any postcss plugin that is not included in Mason. 
+
+You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
+
+For configuration options: https://github.com/postcss/postcss-import#options
+
+### Importing plugins
+
+Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any postcss plugin that is not included in Mason. 
+
+You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
+
+For configuration options: https://github.com/postcss/postcss-import#options
+
 
 # Browsersync
  
