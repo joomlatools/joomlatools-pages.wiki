@@ -110,16 +110,63 @@ or
 npm i -g @joomlatools/mason
 ```
 
-Go to your `/joomlatools-pages/theme` folder and run `$ mason` to generate the `mason.js` file for your theme. 
+Copy the following into `/joomlatools-pages/theme/mason.js` 
+
+```js
+const mason = require('@joomlatools/mason-tools-v1');
+
+const projectPath = process.cwd();
+
+async function css() {
+  /*
+   Generates output.css and output.min.css from input.css
+   Runs input.css through:
+   - tailwind (https://tailwindcss.com/)
+   - autoprefixer (https://github.com/postcss/autoprefixer)
+   - postcss-preset-env (https://github.com/csstools/postcss-preset-env)
+   And then minifies it with cssnano (https://github.com/cssnano/cssnano)
+   Third property is the options object and can be used to configure specific plugins, for example:
+   {
+     tailwind: {
+      theme: {
+        screens: {
+          sm: '640px',
+          md: '768px',
+          lg: '1024px',
+          xl: '1280px',
+        },
+      }
+     }
+   }
+   */
+  await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
+}
+
+module.exports = {
+  version: '1.0',
+  tasks: {
+    css,
+    watch: {
+      path: [projectPath],
+      callback: async (path) => {
+        if (path.endsWith('input.css')) {
+          await css();
+        }
+      },
+    },
+  },
+};
+
+```
 ### How it works?
 
-Open the `mason.js` file in this folder and examine it. The most important part is this line:
+The most important part is this line:
 
 ```javascript
 await mason.css.process(`${projectPath}/input.css`, `${projectPath}/output.css`, {});
 ```
 
-There is a lengthy explanation in the file itself but to summarize here:
+In summary:
 
 * `mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline. 
 * By default it runs the file through: 
