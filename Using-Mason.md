@@ -6,12 +6,12 @@ We believe task runners should give a simple interface for you to do your magic 
     - [Configuration](#configuration)
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
-   - [Configuration](#configuration-2)
+   - [Configuration](#configuration-1)
    - [Further reading](#further-reading)
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
-   - [Configuration](#configuration-3)
+   - [Configuration](#configuration-2)
 
 # Mason
 
