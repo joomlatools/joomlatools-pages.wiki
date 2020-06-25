@@ -167,7 +167,7 @@ await mason.css.process(`input.css`, `output.css`, {
     }
   },
   postcssPresetEnv: {
-    stage: 0 // default is 2 (A Working Draft championed by a W3C Working Group.)
+    stage: 2 // default is 2 (A Working Draft championed by a W3C Working Group.)
   }
 }); 
 
