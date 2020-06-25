@@ -92,7 +92,7 @@ Theme assets can very easily be included in your site using the `theme://` url a
 
 Joomlatools Mason is a batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development. Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
 
-After you installed Mason you can run `mason` from the command line. Run `mason inspect` to see what options are available.
+After you [installed Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason#mason) you can run `mason` from the command line. Run `mason inspect` to see what options are available.
 
 ```shell script
 $ mason inspect 
