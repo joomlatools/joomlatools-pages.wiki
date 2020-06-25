@@ -1,4 +1,4 @@
-We believe task runners should give a simple interface for you to do your magic and get out of the way as much as possible. While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs.
+We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machines-productive-task-runners) should give a simple interface for you to do your magic and get out of the way as much as possible. While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs.
 
 #### Table of contents
 - [Mason](#mason)
