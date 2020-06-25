@@ -237,7 +237,7 @@ These several options are more than enough to get you started with using `postcs
 
 - **Interaction synchronization**: It means that all your actions are mirrored across every browser. This little feature is useful for testing, especially, when testing across many devices. You can also customize what actions are mirrored across browsers.
 
-- ** Simulate slower connections**: I believe you are expecting users from all over the world, and some countries are not fortunate enough to have fast internet connection.
+- **Simulate slower connections**: I believe you are expecting users from all over the world, and some countries are not fortunate enough to have fast internet connection.
 
 - **URL history**: BrowserSync logs all browsing history so you can push a test URL to all devices.
 
