@@ -7,7 +7,11 @@ We believe task runners should give a simple interface for you to do your magic 
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
    - [Configuration](#configuration)
-- [Browsersync](#browsersync]
+   - [Further reading](#further-reading)
+- [Browsersync](#browsersync)
+   - [Features](#features)
+   - [How does it work?](#how-does-it-work)
+   - [Configuration](#configuration)
 
 # Mason
 
@@ -32,10 +36,19 @@ async function css() {
   await mason.css.process(`input.css`, `output.css`, {});
 }
 
+async function bs() {
+  mason.browserSync({
+    watch: true,
+    server: '',
+    files: '*.css',
+  });
+}
+
 module.exports = {
   version: '1.0',
   tasks: {
     css,
+    bs,
     watch: {
       path: ['.'],
       callback: async (path) => {
@@ -121,7 +134,7 @@ For example, this allows developers to use CSS variables in their regular CSS co
 
 ## Configuration
 
-I want to cover only the most used and most important config options, and those are **stage**, **features** and **browsers**. You can check the list of all options in the docs.
+We will only cover thet used and most important config options, and those are **stage**, **features** and **browsers**. You can check the list of all options in the docs.
 
 ### Stage
 
@@ -186,13 +199,27 @@ These several options are more than enough to get you started with using `postcs
 - https://preset-env.cssdb.org/
 
 # Browsersync
-
-Browsersync keeps multiple browsers & devices in sync when building websites.
-
-## Requirements
-
-Browsersync works by injecting an asynchronous script tag (<script async>...</script>) right after the <body> tag during initial request. In order for this to work properly the <body> tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions)
+ 
+[Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites. It makes your tweaking and testing faster by syncronising file changes and interactions across multiple devices.
 
 ## Features
 
-Please visit browsersync.io for a full run-down of features
+- **Live reloading**: This is probably the most important feature of BrowserSync. change your code and the page is auto-reloaded. Live reloading works across many browsers and devices.
+
+- **Interaction synchronization**: It means that all your actions are mirrored across every browser. This little feature is useful for testing, especially, when testing across many devices. You can also customize what actions are mirrored across browsers.
+
+- ** Simulate slower connections**: I believe you are expecting users from all over the world, and some countries are not fortunate enough to have fast internet connection.
+
+- **URL history**: BrowserSync logs all browsing history so you can push a test URL to all devices.
+
+## How does it work?
+
+BrowserSync creates a small server, but if you already have a server setup, BrowserSync can hook into that server and act as a proxy. 
+
+Next, Browsersync works by injecting an asynchronous script tag (<script async>...</script>) right after the <body> tag during initial request. In order for this to work properly the <body> tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions)
+
+This file makes use of WebSockets to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
+
+## Configuration
+
+By default browsersync is configured to watch for `
