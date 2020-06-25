@@ -176,6 +176,7 @@ postcssPresetEnv: {
         "nesting-rules": true
       }
 }; 
+```
 
 ### Further reading
 
