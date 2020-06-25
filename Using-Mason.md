@@ -71,12 +71,14 @@ await mason.css.process(`input.css`, `output.css`, {});
 
 `mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through
 
+1. [postcss-import](https://github.com/postcss/postcss-import) 
 1. [Tailwind](https://tailwindcss.com/)
-2. [autoprefixer](https://github.com/postcss/autoprefixer)
 3. [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
 4. [cssnano](https://github.com/cssnano/cssnano) (for minification) 
 
-It generates `output.css` and `output.min.css` You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your [`tailwind.config.js`](https://tailwindcss.com/docs/configuration) file or set the stage option for [`postcss-preset-env`](https://github.com/csstools/postcss-preset-env#options) to determine which CSS features to polyfill:
+It generates `output.css` and `output.min.css` 
+
+You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your [`tailwind.config.js`](https://tailwindcss.com/docs/configuration) file or set the stage option for [`postcss-preset-env`](https://github.com/csstools/postcss-preset-env#options) to determine which CSS features to polyfill:
 
 ```javascript
 await mason.css.process(`input.css`, `output.css`, {
@@ -88,11 +90,19 @@ await mason.css.process(`input.css`, `output.css`, {
         lg: '1024px',
         xl: '1280px',
       },
+      variants: {
+        opacity: ['responsive', 'hover']
+      }
     }
   },
   postcssPresetEnv: {
     stage: 2 // default is 2 (A Working Draft championed by a W3C Working Group.)
-  }
+  }, 
+  postcssImport: {
+  },
+  plugins: [
+    // add your own postcss plugins here, they will run after postcss-import and before other default plugins
+  ]
 }); 
 
 ```
