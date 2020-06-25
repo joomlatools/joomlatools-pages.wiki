@@ -6,6 +6,7 @@
     * [[Quick Start]]
     * [[Principles]]
     * [[Folder Structure]]
+    * [[Request Cycle]]
     * [[Features]]
 
 * [[Page]]
