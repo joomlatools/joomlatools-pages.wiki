@@ -3,9 +3,11 @@ We believe task runners should give a simple interface for you to do your magic 
 #### Table of contents
 - [Mason](#mason)
     - [Installation](#installation)
-    - [How it works](#how-it-works)
+    - [Configuration](#configuration)
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
+   - [Configuration](#configuration)
+- [Browsersync](#browsersync]
 
 # Mason
 
@@ -46,7 +48,7 @@ module.exports = {
 };
 
 ```
-## How it works?
+## Configuration
 
 The most important part is this line:
 
@@ -54,16 +56,14 @@ The most important part is this line:
 await mason.css.process(`input.css`, `output.css`, {});
 ```
 
-In summary:
+`mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through
 
-* `mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline. 
-* By default it runs the file through: 
-    * [Tailwind](https://tailwindcss.com/)
-    * [autoprefixer](https://github.com/postcss/autoprefixer)
-    * [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
-    * [cssnano](https://github.com/cssnano/cssnano) (for minification) 
-* It generates `output.css` (second parameter) and `output.min.css` 
-* You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your tailwind.config.js file or set the stage option for postcss-preset-env to determine which CSS features to polyfill:
+1. [Tailwind](https://tailwindcss.com/)
+2. [autoprefixer](https://github.com/postcss/autoprefixer)
+3. [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
+4. [cssnano](https://github.com/cssnano/cssnano) (for minification) 
+
+It generates `output.css` and `output.min.css` You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your [`tailwind.config.js`](https://tailwindcss.com/docs/configuration) file or set the stage option for [`postcss-preset-env`](https://github.com/csstools/postcss-preset-env#options) to determine which CSS features to polyfill:
 
 ```javascript
 await mason.css.process(`input.css`, `output.css`, {
@@ -108,7 +108,7 @@ For example, this allows developers to use CSS variables in their regular CSS co
 
 **Code**
 
-````css
+```css
 .cta:hover {
   background-color: var(--color__cta--darker);
   color: var(--color__secondary);
@@ -119,7 +119,79 @@ For example, this allows developers to use CSS variables in their regular CSS co
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--8f4_85a---/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/u68aqybwbyc3ux5ncl6n.JPG)
 
-**Config**
+## Configuration
 
-I want to cover only the most used and most important config options, and those are **stage**,** features** and **browsers**. You can check the list of all options in the docs.
+I want to cover only the most used and most important config options, and those are **stage**, **features** and **browsers**. You can check the list of all options in the docs.
 
+### Stage
+
+This is similar to ECMAScript proposals used in Babel. The stages represent the steps that each feature (or proposal) in CSS must go through to become a part of the CSS standard. It consists of the following stages:
+
+- Stage 0: Aspirational - an idea or an early draft. Highly unstable and subject to change
+- Stage 1: Experimental - also highly unstable and subject to change, but the proposal is recognized by the members of W3C.
+- Stage 2: Allowable - also highly unstable and subject to change, but it’s actively being worked on.
+- Stage 3: Embraced - stable and subject to little change. This feature will likely become a standard.
+- Stage 4: Standardized - final working solution. supported by all major browsers.
+
+By setting a `stage` option, we are choosing groups of CSS features that we can be used when writing CSS:
+
+```javascript
+postcssPresetEnv: {
+    stage: 2 // default is 2 (A Working Draft championed by a W3C Working Group.)
+  }
+}; 
+```
+Useful links for keeping track of which CSS features are in what stage:
+
+- https://cssdb.org/
+- https://preset-env.cssdb.org/features
+
+### Features
+
+We can use the feature config to only enable specific CSS features, regardless of which stage option has been set. All feature variables can be found here: https://preset-env.cssdb.org/features
+
+In the following example, we use all `stage 3+` features and we include nesting-rules feature which is a `stage 1` feature.
+
+```javascript
+postcssPresetEnv: {
+   stage: 3,
+      features: {
+        "nesting-rules": true
+      }
+  }
+}; 
+```
+
+### Browsers
+
+This is a standard [Browserlist](https://browserl.ist/) config that is being used by various tools and plugins like Autoprefixer.
+
+In the following example, we are only targeting the last 2 versions of the browser.
+
+```javascript
+postcssPresetEnv: {
+   browsers: "last 2 versions",
+   stage: 3,
+      features: {
+        "nesting-rules": true
+      }
+}; 
+
+### Further reading
+
+These several options are more than enough to get you started with using `postcss-preset-env` and write modern CSS syntax that transpiles down to widely-supported CSS syntax. For the full list of config options and features, you can check the following links
+
+- https://github.com/csstools/postcss-preset-env
+- https://preset-env.cssdb.org/
+
+# Browsersync
+
+Browsersync keeps multiple browsers & devices in sync when building websites.
+
+## Requirements
+
+Browsersync works by injecting an asynchronous script tag (<script async>...</script>) right after the <body> tag during initial request. In order for this to work properly the <body> tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions)
+
+## Features
+
+Please visit browsersync.io for a full run-down of features
