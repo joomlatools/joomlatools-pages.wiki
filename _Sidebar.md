@@ -36,6 +36,7 @@
     * [[Redirects]]
 
 * [[Themes]]
+    * [[Using Mason]]
 
 * [[Configuration]]
 * Advanced
