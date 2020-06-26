@@ -73,18 +73,18 @@ Pages even has multisite support allowing you to setup different sites with Page
 
 Learn More: [Advanced Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite)
 
-### 9. Going more advanced
+### 11. Superb performance and caching
 
-- Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174) 
-
-- Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less.
+Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less.
 
 Learn more: 
 
 - [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/pull/22)
 - [HTTP Cache Status and Validation](https://github.com/joomlatools/joomlatools-pages/pull/210)
 
+### 12. Creating our own webservices
 
+Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174). 
 
 ##
 
