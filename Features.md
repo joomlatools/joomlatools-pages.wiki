@@ -67,13 +67,24 @@ Pages is built to work with any Joomla template out of the box and this will pro
 
 Learn more: [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes)
 
+### 10. Multi-site with a single Joomla install
+
+Pages even has multisite support allowing you to setup different sites with Pages using a single Joomla installation. This is useful if you are building landing pages, or micro-sites etc.
+
+Learn More: [Advanced Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite)
+
 ### 9. Going more advanced
 
-- Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working JSON REST API: https://github.com/joomlatools/joomlatools-pages/pull/174
+- Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174) 
 
-- Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less: https://github.com/joomlatools/joomlatools-pages/pull/22 and https://github.com/joomlatools/joomlatools-pages/pull/210
+- Pages comes with a very advanced caching mechanism allowing you to cache your site and make it super fast, really super fast. Up to 10msec or less.
 
-- Pages even has multisite support allowing you to setup different sites with Pages using a single Joomla installation. This is useful if you are building landing pages, or micro-sites etc: https://github.com/joomlatools/joomlatools-pages/wiki/Multisite
+Learn more: 
+
+- [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/pull/22)
+- [HTTP Cache Status and Validation](https://github.com/joomlatools/joomlatools-pages/pull/210)
+
+
 
 ##
 
