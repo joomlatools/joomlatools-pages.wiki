@@ -84,7 +84,9 @@ Learn more:
 
 ### 12. Creating our own webservices
 
-Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174). 
+Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working.
+
+Learn info: [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174). 
 
 ##
 
