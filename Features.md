@@ -1,5 +1,18 @@
 Pages can do a lot, with more functionality and features being added every new release. Here is an overview of some of the things it can do already.
 
+#### Table of contents
+- [Creating a custom page (without using an article)](#1-creating-a-custom-page-without-using-an-article)
+- [Including a existing (remote) html page](#2-including-a-existing-remote-html-page)
+- [Working with a collection of data](#3-working-with-a-collection-of-data)
+- [Decorating an existing component](#4-decorating-an-existing-component) 
+- [Modules on steroids](#5-modules-on-steroids)
+- [Creating forms](#6-creating-forms) 
+- [Routing and redirects](#7-routing-and-redirects) 
+- [Creating custom themes](#8-creating-custom-themes) 
+- [Multi-site with a single Joomla install](#9-multi-site-with-a-single-joomla-install) 
+- [Superb performance and caching](#10-superb-performance-and-caching) 
+- [Creating our own webservices](#11-creating-our-own-webservices) 
+
 ### 1. Creating a custom page (without using an article)
 
 Instead of using the Joomla article manager to create a page you can create the page in a file using either markdown or html, and Pages will render it nicely in your Joomla template on your site.
