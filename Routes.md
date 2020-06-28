@@ -10,7 +10,7 @@ Routes are defined in the page frontmatter using the `route` property.
 
 ```yaml
 ----
-route:  the-page-route
+route:  /the-page-route
 ---
 ```
 
@@ -21,8 +21,8 @@ Multiple routes can be defined for the same page. The first route is considered 
 
 ```
 route:
-- page/route
-- my-page-alias
+   - /page/route
+   - /my-page-alias
 ```
 
 *Note:* If multiple routes are defined and you wish to include the absolute page route, you need to manually add it again. If you define it first, it will be the canonical route.
