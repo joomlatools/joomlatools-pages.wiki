@@ -14,7 +14,7 @@ Pages has a **flat-file bias**, and **doesn't require a database** to work. The 
 
 Pages works just like any regular frontend Joomla component, it's 100% compatible with every Joomla template, and also offers a very powerful [theme'ing system](https://github.com/joomlatools/joomlatools-pages/wiki/Themes). 
 
-We built it to be your perfect buddy, it doesn't get in your way, it's there if you need it.
+We built it to be your perfect buddy, it doesn't get in your way and it's always there if you need it.
 
 ## Why Joomlatools Pages?
 
