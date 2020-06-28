@@ -2,6 +2,7 @@
 - [Defining Routes](#defining-routes)
 - [Aliasing Routes](#aliasing-routes)
 - [Configuring Routes](#configuring-routes)
+- [Example Routes](#example-routes)
 - [The route() function](#the-route-function)
 
 ### Defining routes
@@ -60,6 +61,23 @@ The character before the colon (the 'constraint') is a shortcut for one of the f
 '**' => '.++'
 '' => '[^/.]++'
 ```
+
+## Example routes
+
+### Show the same page for English, French and German multi-languages
+
+```
+route: 
+   - /en/page
+   - /fr/page
+   - /de/page
+``` 
+
+or
+
+```
+route: /[en|fr|de]/page
+``` 
 
 ## The route() function
 
