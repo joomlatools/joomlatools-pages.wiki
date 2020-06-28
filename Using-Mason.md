@@ -1,8 +1,8 @@
 
 #### Table of contents
 - [Mason](#mason)
-    - [Installation](#installation)
     - [Features](#features)
+    - [Installation](#installation)
     - [Configuration](#configuration)
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
