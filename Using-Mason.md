@@ -8,11 +8,12 @@
 - [PostCSS](#postcss)
    - [Configuration](#configuration-1)
    - [Importing plugins](#importing-plugins)
-   - [postcss-present-env](#postcss-present-env)
+   - [Tailwind](#tailwind)
         - [Configuration](#configuration-2)
-   - [CSSnano](#cssnano)
-        - [Configuration](#configuration-3) 
-   - [Further reading](#further-reading)
+   - [Postcss-present-env](#postcss-present-env)
+        - [Configuration](#configuration-3)
+   - [Cssano](#cssnano)
+        - [Configuration](#configuration-4) 
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
@@ -33,12 +34,12 @@ While Mason comes with many helpers for common tasks, in the end you write pure 
 
 Mason includes the following features:
 
-1. **CSS transformations** using the [PostCSS](https://postcss.org/)
+1. **CSS transformations** using [PostCSS](https://postcss.org/)
 2. **Automatic processing** using [Chokidar](https://github.com/paulmillr/chokidar)
 3. **Live reload** using [Browsersync](https://www.browsersync.io/)
-4. **CSS framework** using [TailwindCSS](https://tailwindcss.com/)
+4. **CSS framework** with [TailwindCSS](https://tailwindcss.com/)
 
-You don't need to use any of these features, if you don’t have a hard requirement, a strong preference, or just want our advice, we recommend giving our default setup a go.
+You don't need to use any of these features, if you don’t have a hard requirement, a strong preference, or just want our advice, we recommend giving our default setup a go. Yes, we did research this. 
 
 ## Installation
 
@@ -164,11 +165,21 @@ $ mason
 
 [PostCSS](https://postcss.org/) is a tool for transforming styles with JS plugins. These plugins can lint your CSS, support variables and mixins, transpile future CSS syntax, inline images, and more.
 
-By default Mason includes the [Autoprefixer](https://github.com/postcss/autoprefixer), [CSSnano](https://cssnano.co/), [postcss-preset-env](https://preset-env.cssdb.org/) and [TailwindCSS](https://tailwindcss.com/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you might require.
+By default Mason includes the [Autoprefixer](https://github.com/postcss/autoprefixer), [CSSnano](https://cssnano.co/), [postcss-preset-env](https://preset-env.cssdb.org/) and [TailwindCSS](https://tailwindcss.com/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
 
-## postcss-preset-env
+## Tailwind
 
-`postcss-preset-env` for example allows developers to use CSS variables in their regular CSS code. Depending on the config, `postcss-preset-env` includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
+[Tailwind CSS](https://tailwindcss.com/) is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override. Tailwind is more than a CSS framework, it's an engine for creating design systems and is a perfect wing-man for Pages. 
+
+Tailwind is written in PostCSS and configured in JavaScript, which means you have the full power of a real programming language at your fingertips.
+
+### Configuration
+
+
+
+## Postcss-preset-env
+
+postcss-preset-env allows developers to use CSS variables in their regular CSS code. Depending on the config, it includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
 
 **Code**
 
@@ -185,7 +196,7 @@ By default Mason includes the [Autoprefixer](https://github.com/postcss/autopref
 
 ### Configuration
 
-We will only cover the used and most important config options, and those are **stage**, **features** and **browsers**. You can check the list of all options in the docs.
+We will only cover the used and most important config options, and those are **stage**, **features** and **browsers**. You can [RTFM](https://en.wikipedia.org/wiki/RTF) for more goodies.
 
 #### Stage
 
@@ -242,9 +253,16 @@ postcssPresetEnv: {
 }; 
 ```
 
+### Further reading
+
+These several options are more than enough to get you started with using `postcss-preset-env` and write modern CSS syntax that transpiles down to widely-supported CSS syntax. For the full list of config options and features, you can check the following links
+
+- https://github.com/csstools/postcss-preset-env
+- https://preset-env.cssdb.org/
+
 ## CSSnano
 
-[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your nicely formatted CSS and running it through many focused optimisations, to ensure that the final result is as small as possible for a production environment.
+[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your to perfection formatted CSS and ruining euh, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
 
 > Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
 
@@ -279,7 +297,7 @@ h1::before, h1:before {
 @charset "utf-8";h1:before{margin:10px 20px;color:red;font-weight:400;background-position:100% 100%;quotes:"«" "»";background:linear-gradient(180deg,#ffe500,#ffe500 50%,#121 0,#121);min-width:0}
 ```
 
-The semantics of this CSS are been kept the same, but the extraneous whitespace has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller CSS for production use.
+The semantics of this CSS are been kept the same, but the extraneous whitespace has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller  CSS for production use.
 
 But don’t just take our word for it; why not try out css-size, a module especially created to measure CSS size before & after minification.
 
@@ -320,9 +338,9 @@ For more info regarding presents please read: https://cssnano.co/guides/presets
 
 ## Importing plugins
 
-Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any postcss plugin that is not included in Mason. 
+Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any Postcss plugin that is not included in Mason. You can consume local files, node modules or web_modules... and totally break things in the process. You been warned! 
 
-You can consume local files, node modules or web_modules. To resolve path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
+To resolve the path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
 
 ```css
 /* can consume `node_modules`, `web_modules` or local modules */
@@ -358,14 +376,6 @@ body {
 
 - Checkout the tests for more examples: https://github.com/postcss/postcss-import/tree/master/test
 - For configuration options: https://github.com/postcss/postcss-import#options
-
-
-## Further reading
-
-These several options are more than enough to get you started with using `postcss-preset-env` and write modern CSS syntax that transpiles down to widely-supported CSS syntax. For the full list of config options and features, you can check the following links
-
-- https://github.com/csstools/postcss-preset-env
-- https://preset-env.cssdb.org/
 
 # Browsersync
  
@@ -408,4 +418,4 @@ On other platforms, the fs.watch-based implementation is the default, which avoi
 
 ## Configuration
 
-By default chokidar is configured to watch for `css/*.css` in the `/joomlatools-pages/theme` directory.  BrowserSync has more options. Take a look at some of the other options: https://github.com/paulmillr/chokidar#api
+By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory.  BrowserSync has more options. Take a look at some of the other options: https://github.com/paulmillr/chokidar#api
