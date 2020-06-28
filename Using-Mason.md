@@ -2,22 +2,24 @@
 #### Table of contents
 - [Mason](#mason)
     - [Installation](#installation)
+    - [Features](#features)
     - [Configuration](#configuration)
     - [Running mason](#running-mason)
 - [PostCSS](#postcss)
    - [Configuration](#configuration-1)
    - [Importing plugins](#importing-plugins)
+   - [postcss-present-env](#postcss-present-env)
+        - [Configuration](#configuration-2)
+   - [CSSnano](#cssnano)
+        - [Configuration](#configuration-3) 
    - [Further reading](#further-reading)
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
-   - [Configuration](#configuration-2)
-- [CSSnano](#cssnano)
-  - [How does it work?](#how-does-it-work-1)
-  - [Configuration](#configuration-3) 
+   - [Configuration](#configuration-4)
 - [Chokidar](#chokidar)
-  - [How does it work?](#how-does-it-work-2)
-   - [Configuration](#configuration-4) 
+  - [How does it work?](#how-does-it-work-1)
+  - [Configuration](#configuration-5) 
 
 # Mason
 
@@ -26,6 +28,13 @@ We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machi
 While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs through the `mason.js` file. 
 
 > A build process is a sequence of tasks, usually automated, that you run each time that you want to deploy a new release of your application. cssnano fits into this build process as a tool that should be run on your development CSS, and in turn will create compressed production assets. These are then uploaded to your production server or CDN.
+
+## Features
+
+Mason includes the following features:
+
+1. **CSS transformations** using the PostCSS
+2. 
 
 ## Installation
 
@@ -149,9 +158,15 @@ $ mason
 
 # PostCSS
 
-`postcss-preset-env` is Babel for CSS. It allows you to write CSS using modern and future syntax and transpiles that code to CSS which is widely supported by most browsers. Sounds simple, right?
+[PostCSS](https://postcss.org/) is a tool for transforming styles with JS plugins. These plugins can lint your CSS, support variables and mixins, transpile future CSS syntax, inline images, and more.
 
-For example, this allows developers to use CSS variables in their regular CSS code. Depending on the config, postcss-preset-env includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
+By default Mason makes use [`autoprefixer`](https://github.com/postcss/autoprefixer), [cssnano](https://cssnano.co/) and [`postcss-preset-env`](https://preset-env.cssdb.org/). 
+
+Additional Mason allows you to load any other PostCSS plugins you might require.
+
+## postcss-preset-env
+
+`postcss-preset-env` for example allows developers to use CSS variables in their regular CSS code. Depending on the config, `postcss-preset-env` includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
 
 **Code**
 
@@ -166,11 +181,11 @@ For example, this allows developers to use CSS variables in their regular CSS co
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--8f4_85a---/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/u68aqybwbyc3ux5ncl6n.JPG)
 
-## Configuration
+### Configuration
 
 We will only cover the used and most important config options, and those are **stage**, **features** and **browsers**. You can check the list of all options in the docs.
 
-### Stage
+#### Stage
 
 This is similar to ECMAScript proposals used in Babel. The stages represent the steps that each feature (or proposal) in CSS must go through to become a part of the CSS standard. It consists of the following stages:
 
@@ -193,7 +208,7 @@ Useful links for keeping track of which CSS features are in what stage:
 - https://cssdb.org/
 - https://preset-env.cssdb.org/features
 
-### Features
+#### Features
 
 We can use the feature config to only enable specific CSS features, regardless of which stage option has been set. All feature variables can be found here: https://preset-env.cssdb.org/features
 
@@ -209,7 +224,7 @@ postcssPresetEnv: {
 }; 
 ```
 
-### Browsers
+#### Browsers
 
 This is a standard [Browserlist](https://browserl.ist/) config that is being used by various tools and plugins like Autoprefixer.
 
@@ -224,6 +239,82 @@ postcssPresetEnv: {
       }
 }; 
 ```
+
+## CSSnano
+
+[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your nicely formatted CSS and running it through many focused optimisations, to ensure that the final result is as small as possible for a production environment.
+
+> Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
+
+**before**
+
+```css
+/* normalize selectors */
+h1::before, h1:before {
+    /* reduce shorthand even further */
+    margin: 10px 20px 10px 20px;
+    /* reduce color values */
+    color: #ff0000;
+    /* remove duplicated properties */
+    font-weight: 400;
+    font-weight: 400;
+    /* reduce position values */
+    background-position: bottom right;
+    /* normalize wrapping quotes */
+    quotes: '«' "»";
+    /* reduce gradient parameters */
+    background: linear-gradient(to bottom, #ffe500 0%, #ffe500 50%, #121 50%, #121 100%);
+    /* replace initial values */
+    min-width: initial;
+}
+/* correct invalid placement */
+@charset "utf-8";
+````
+
+**after**
+
+```css
+@charset "utf-8";h1:before{margin:10px 20px;color:red;font-weight:400;background-position:100% 100%;quotes:"«" "»";background:linear-gradient(180deg,#ffe500,#ffe500 50%,#121 0,#121);min-width:0}
+```
+
+The semantics of this CSS are been kept the same, but the extraneous whitespace has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller CSS for production use.
+
+But don’t just take our word for it; why not try out css-size, a module especially created to measure CSS size before & after minification.
+
+| File             | Size        |
+| -----------------| ----------- |
+| Original (gzip)  | 325 B       |
+| Minified (gzip)  | 177 B       |
+| Difference       | 148 B       |
+|  Percent         | **54.46%**  |
+        
+
+[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
+
+### Configuration
+
+#### Optimisations
+
+An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
+
+Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside color functions as this is handled by `postcss-normalize-whitespace`.
+
+You can find a complete list of optimisations here: https://cssnano.co/guides/optimisations
+
+#### Presets
+
+Presets are a way of loading cssnano with different features, depending on your use case. Now, instead of having to opt-out of advanced transformations, you can choose to opt-in instead. 
+
+```javascript
+cssnano: {
+   preset: [
+      'default', 
+     {"discardComments": {"removeAll": true}}
+   ]
+}; 
+````
+
+For more info regarding presents please read: https://cssnano.co/guides/presets
 
 ## Importing plugins
 
@@ -300,85 +391,6 @@ This file makes use of WebSockets to communicate between the server and the clie
 ## Configuration
 
 By default browsersync is configured to watch for `css/*.css` in the `/joomlatools-pages/theme` directory.  BrowserSync has more options. Take a look at some of the other options: https://www.browsersync.io/docs/options/
-
-# CSSnano
-
-[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your nicely formatted CSS and running it through many focused optimisations, to ensure that the final result is as small as possible for a production environment.
-
-> Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
-
-
-## How does it work?
-
-**before**
-
-```css
-/* normalize selectors */
-h1::before, h1:before {
-    /* reduce shorthand even further */
-    margin: 10px 20px 10px 20px;
-    /* reduce color values */
-    color: #ff0000;
-    /* remove duplicated properties */
-    font-weight: 400;
-    font-weight: 400;
-    /* reduce position values */
-    background-position: bottom right;
-    /* normalize wrapping quotes */
-    quotes: '«' "»";
-    /* reduce gradient parameters */
-    background: linear-gradient(to bottom, #ffe500 0%, #ffe500 50%, #121 50%, #121 100%);
-    /* replace initial values */
-    min-width: initial;
-}
-/* correct invalid placement */
-@charset "utf-8";
-````
-
-**after**
-
-```css
-@charset "utf-8";h1:before{margin:10px 20px;color:red;font-weight:400;background-position:100% 100%;quotes:"«" "»";background:linear-gradient(180deg,#ffe500,#ffe500 50%,#121 0,#121);min-width:0}
-```
-
-The semantics of this CSS are been kept the same, but the extraneous whitespace has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller CSS for production use.
-
-But don’t just take our word for it; why not try out css-size, a module especially created to measure CSS size before & after minification.
-
-| File             | Size        |
-| -----------------| ----------- |
-| Original (gzip)  | 325 B       |
-| Minified (gzip)  | 177 B       |
-| Difference       | 148 B       |
-|  Percent         | **54.46%**  |
-        
-
-[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
-
-## Configuration
-
-### Optimisations
-
-An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
-
-Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside color functions as this is handled by `postcss-normalize-whitespace`.
-
-You can find a complete list of optimisations here: https://cssnano.co/guides/optimisations
-
-### Presets
-
-Presets are a way of loading cssnano with different features, depending on your use case. Now, instead of having to opt-out of advanced transformations, you can choose to opt-in instead. 
-
-```javascript
-cssnano: {
-   preset: [
-      'default', 
-     {"discardComments": {"removeAll": true}}
-   ]
-}; 
-````
-
-For more info regarding presents please read: https://cssnano.co/guides/presets
 
 # Chokidar
 
