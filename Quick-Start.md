@@ -17,7 +17,11 @@ To create a new page, simply go to your `/joomlatools-pages/pages` directory and
 
 Now save this, and in your browser go to http://example.com/index.php/hello 
 
-If you have url rewriting enabled (recommended) in Joomla you can drop the /index.php and use http://example.com/hello 
+> **Tip:** If you have url rewriting enabled (recommended) in Joomla you can drop the /index.php and use http://example.com/hello 
+
+#### Multilingual setup
+
+If your are running a multi-ligual site your page will need to go into in the subfolder that corresponds with your language. For example: `http://example.com/en/hello` you need to create your page in `/joomlatools-pages/pages/en/hello.html`
 
 ### Creating a menu item (optional)
 
