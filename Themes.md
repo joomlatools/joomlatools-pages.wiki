@@ -98,7 +98,7 @@ Theme assets can very easily be included in your site using the `theme://` url a
 
 The real power when building your own custom themes comes from Joomlatools Mason, our batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development. Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
 
-After you [installed Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason#mason) and [configured](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason#configuration) it you can run `mason` from the command line. Run `mason inspect` to see what options are available.
+After you [installed Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason#mason) and [configured](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason#configuration) it you can run `mason` from the command line or `mason inspect` to see what options are available.
 
 ```shell script
 $ mason inspect 
