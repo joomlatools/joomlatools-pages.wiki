@@ -68,15 +68,15 @@ The character before the colon (the 'constraint') is a shortcut for one of the f
 
 ```
 route: 
-   - /en/page
-   - /fr/page
-   - /de/page
+   - /en/the-page-route
+   - /fr/the-page-route
+   - /de/the-page-route
 ``` 
 
 or
 
 ```
-route: /[en|fr|de]/page
+route: /[en|fr|de]/the-page-route
 ``` 
 
 ## The route() function
