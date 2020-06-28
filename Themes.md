@@ -94,7 +94,7 @@ Theme assets can very easily be included in your site using the `theme://` url a
 <link href="theme://images/favicon.png" rel="icon" type="image/png" />
 ````
 
-## Process CSS with Mason
+## Process CSS with Joomlatools Mason
 
 The real power when building your own custom themes comes from Joomlatools Mason, our batteries-included NodeJS task runner. It comes as a single binary with all dependencies included to perform common tasks for web development. Mason also doesn't pull in any files to your project folder. It's a portable binary that you can run from anywhere.
 
