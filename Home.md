@@ -57,7 +57,7 @@ We have [contributing guidelines](https://github.com/joomlatools/joomlatools-pag
 
 ## Contributors
 
-See the list of [contributors](https://github.com/joomlatools/joomlatools-pages/contributors).
+See the list of [contributors](https://github.com/joomlatools/joomlatools-pages/contributors). Get your own name in the list and earn eternal fame!
 
 ## License
 
