@@ -11,11 +11,11 @@ Pages is built to work with any Joomla template out of the box and this will pro
 
 Themes in Pages are quite simple and they allow you to customize your site’s presentation. Themes package up assets and stylesheets in a way that can be overridden by your site’s content.
 
-The real power when building your own custom themes comes from Joomlatools Mason, our batteries-included NodeJS task runner. Mason, comes with all the designer goodies your heart desires, it brings support for **CSS transformations**, **automatic processing**, **live reload**, and comes included with TailWindCSS. 
+The real power when building your own custom themes comes from [Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason), our batteries-included NodeJS task runner. Mason, comes with all the designer goodies your heart desires, it brings support for **CSS transformations**, **automatic processing**, **live reload**, and comes included with TailWindCSS. 
 
 ### Path of Least Resistance
 
-You are 100% free to choose how to generate your CSS. If you don’t have a hard requirement, a strong preference, or just want our advice, we recommend writing your own HTML, using PHP in said HTML, use [TailwindCSS](https://tailwindcss.com/) as your CSS framework, and let [Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason) mix, transpile and minify any CSS and Javascript as necessary.
+You are 100% free to choose how to generate your CSS. If you don’t have a hard requirement, a strong preference, or just want our advice, we recommend writing your own HTML, using PHP in said HTML, use [TailwindCSS](https://tailwindcss.com/) as your CSS framework, and let Mason mix, transpile and minify any CSS and Javascript as necessary.
 
 Ofcourse there is nothing stopping you from using [SCSS](https://sass-lang.com/), [Less](http://lesscss.org/), or even [Bootstrap](https://getbootstrap.com/), or regular CSS. It simply comes down to your own personal preferences.
 
