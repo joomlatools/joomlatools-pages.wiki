@@ -14,8 +14,10 @@
    - [Configuration](#configuration-2)
 - [CSSnano](#cssnano)
   - [How does it work?](#how-does-it-work-1)
-  - [Configuration](#configuration-3)  
-
+  - [Configuration](#configuration-3) 
+- [Chokidar](#chokidar)
+  - [How does it work?](#how-does-it-work-2)
+   - [Configuration](#configuration-4) 
 
 # Mason
 
@@ -115,6 +117,10 @@ await mason.css.process(`input.css`, `output.css`, {
   postcssImport: {
     root: process.cwd() //define the root where to resolve path (eg: place where node_modules are)
   },
+
+  chokidar: {
+      //TODO
+  }
 
   plugins: [
     // add your own postcss plugins here
@@ -297,7 +303,7 @@ By default browsersync is configured to watch for `css/*.css` in the `/joomlatoo
 
 # CSSnano
 
-Cssnano is a PostCSS plugin that minifies your nicely formatted CSS and running it through many focused optimisations, to ensure that the final result is as small as possible for a production environment.
+[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your nicely formatted CSS and running it through many focused optimisations, to ensure that the final result is as small as possible for a production environment.
 
 > Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
 
@@ -373,3 +379,19 @@ cssnano: {
 ````
 
 For more info regarding presents please read: https://cssnano.co/guides/presets
+
+# Chokidar
+
+[Chokidar](https://github.com/paulmillr/chokidar) is a fast file watcher for node.js. You give it a bunch of files, it watches them for changes and notifies you every time an old file is edited; or a new file is created.
+
+## How does it work?
+
+Chokidar does relies heavily on the Node.js core fs module, but when using fs.watch and fs.watchFile for watching, it normalizes the events it receives, often checking for truth by getting file stats and/or dir contents.
+
+On MacOS, chokidar by default uses a native extension exposing the Darwin FSEvents API. This provides very efficient recursive watching compared with implementations like kqueue available on most *nix platforms. Chokidar still does have to do some work to normalize the events received that way as well.
+
+On other platforms, the fs.watch-based implementation is the default, which avoids polling and keeps CPU usage down. Be advised that chokidar will initiate watchers recursively for everything within scope of the paths that have been specified, so be judicious about not wasting system resources by watching much more than needed.
+
+## Configuration
+
+By default chokidar is configured to watch for `css/*.css` in the `/joomlatools-pages/theme` directory.  BrowserSync has more options. Take a look at some of the other options: https://github.com/paulmillr/chokidar#api
