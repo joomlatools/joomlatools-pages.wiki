@@ -379,7 +379,7 @@ body {
 
 # Browsersync
  
-[Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites. It makes your tweaking and testing faster by syncronising file changes and interactions across multiple devices.
+[Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites, and keeps you lazy as toad. It makes your tweaking and testing faster by synchronising file changes and interactions across multiple devices.
 
 ## Features
 
@@ -395,10 +395,9 @@ body {
 
 BrowserSync creates a small server, but if you already have a server setup, BrowserSync can hook into that server and act as a proxy. 
 
-Next, Browsersync works by injecting an asynchronous script tag (`<script async>...</script>`) right after the `<body>` tag during initial request. In order for this to work properly the <body> tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions).
+Next, Browsersync works by injecting an asynchronous script tag (`<script async>...</script>`) right after the `<body>` tag during initial request. In order for this to work properly the `<body>` tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions).
 
-
-This file makes use of WebSockets to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
+This file makes use of WebSockets, not worries everything is safely covered and toddler secured, to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
 
 ## Configuration
 
