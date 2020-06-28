@@ -33,8 +33,12 @@ While Mason comes with many helpers for common tasks, in the end you write pure 
 
 Mason includes the following features:
 
-1. **CSS transformations** using the PostCSS
-2. 
+1. **CSS transformations** using the [PostCSS](https://postcss.org/)
+2. **Automatic processing** using [Chokidar](https://github.com/paulmillr/chokidar)
+3. **Live reload** using [Browsersync](https://www.browsersync.io/)
+4. **CSS framework** using [TailwindCSS](https://tailwindcss.com/)
+
+You don't need to use any of these features, if you don’t have a hard requirement, a strong preference, or just want our advice, we recommend giving our default setup a go.
 
 ## Installation
 
