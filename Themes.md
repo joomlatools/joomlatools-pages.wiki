@@ -15,7 +15,7 @@ The real power when building your own custom themes comes from [Joomlatools Maso
 
 ### Path of Least Resistance
 
-You are 100% free to choose how to generate your CSS. If you don’t have a hard requirement, a strong preference, or just want our advice, we recommend writing your own HTML, using PHP in said HTML, use [TailwindCSS](https://tailwindcss.com/) as your CSS framework, and let Mason mix, transpile and minify any CSS and Javascript as necessary.
+You are 100% free to choose how to generate your CSS. If you don’t have a hard requirement, a strong preference, or just want our advice, we recommend writing your own HTML, using PHP in said HTML, use [TailwindCSS](https://tailwindcss.com/) as your CSS framework, and let Mason mix, transpile and minify any CSS and Javascript like there's no tomorrow.
 
 Ofcourse there is nothing stopping you from using [SCSS](https://sass-lang.com/), [Less](http://lesscss.org/), or even [Bootstrap](https://getbootstrap.com/), or regular CSS. It simply comes down to your own personal preferences.
 
