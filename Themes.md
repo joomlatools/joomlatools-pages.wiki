@@ -21,7 +21,7 @@ Ofcourse there is nothing stopping you from using [SCSS](https://sass-lang.com/)
 
 ## Structure 
 
-There are no set rules regarding the structure of a Pages theme. You can use any structure you like. We prefer the following default:
+There are no set rules regarding the structure of a Pages theme. You can use any structure you like. We prefer the following simple and solid default:
 
 ````
 /theme
