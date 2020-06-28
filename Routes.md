@@ -64,7 +64,7 @@ The character before the colon (the 'constraint') is a shortcut for one of the f
 
 ## Example routes
 
-### Show the same page for English, French and German multi-languages
+### Show the same page for English, French and German
 
 ```
 route: 
