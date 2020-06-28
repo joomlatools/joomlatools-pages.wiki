@@ -40,7 +40,7 @@ A lot! Joomlatools Pages is more than just a page generator, Pages:
 
 - ... comes with [multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) and [multilingual](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#show-the-same-page-for-english-french-and-german) making it super easy to create different micro-sites, landing pages squeeze pages in multi-languages with a single Joomla installation! 
 
-- ... allows you to use any Joomla template and/or gives you full control over you site design through custom [themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes). Choose per page what template to use, or roll your own! Easy as that.
+- ... allows you to use any [Joomla template](https://github.com/joomlatools/joomlatools-pages/pull/269) and/or gives you full control over you site design through custom [themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes). Choose per page what template to use, or roll your own! Easy as that.
 
 And best of all ... Pages **doesn't need a database** to work, everything happens through the filesystem.
 
