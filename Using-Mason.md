@@ -171,11 +171,36 @@ By default Mason includes the [Autoprefixer](https://github.com/postcss/autopref
 
 [Tailwind CSS](https://tailwindcss.com/) is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override. Tailwind is more than a CSS framework, it's an engine for creating design systems and is a perfect wing-man for Pages. 
 
-Tailwind is written in PostCSS and configured in JavaScript, which means you have the full power of a real programming language at your fingertips.
+Tailwind is written in PostCSS and configured in JavaScript, which means you have the full power of a real programming language at your fingertips, well [as real javascript gets](https://www.crockford.com/javascript/javascript.html) at least.
 
 ### Configuration
 
+Because Tailwind is a framework for building bespoke user interfaces, it has been designed from the ground up with customization in mind. Configuration can easily be added to your `mason.js` file to define any customizations.
 
+```js
+tailwind: {
+  theme: {
+    fontFamily: {
+      display: ['Gilroy', 'sans-serif'],
+      body: ['Graphik', 'sans-serif'],
+    },
+    extend: {
+      colors: {
+        cyan: '#9cdbff',
+      },
+      margin: {
+        '96': '24rem',
+        '128': '32rem',
+      },
+    }
+  },
+  variants: {
+    opacity: ['responsive', 'hover']
+  }
+}
+```
+
+You can find all config option in the [TailWindCSS docs]. Every section of the config file is optional, so you only have to specify what you'd like to change. Any missing sections will fall back to Tailwind's [default configuration](https://github.com/tailwindcss/tailwindcss/blob/master/stubs/defaultConfig.stub.js).
 
 ## Postcss-preset-env
 
