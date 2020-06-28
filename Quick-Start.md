@@ -21,7 +21,9 @@ Now save this, and in your browser go to http://example.com/index.php/hello
 
 #### Multilingual setup
 
-The location of your page on the filesystem follows the absolute path of your url. So if your are running a multi-ligual site your page will need to go into in the subfolder that corresponds with your language, otherwise Pages will not be able to find it. For example: `http://example.com/en/hello` you need to create your page in `/joomlatools-pages/pages/en/hello.html`
+The location of your page on the filesystem follows the absolute path of your url. So if your are running a multi-ligual site your page will need to go into in the subfolder that corresponds with your language, otherwise Pages will not be able to find it. 
+
+For example: `http://example.com/en/hello` you need to create your page in `/joomlatools-pages/pages/en/hello.html`
 
 ### Creating a menu item (optional)
 
