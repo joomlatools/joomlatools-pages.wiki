@@ -11,7 +11,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 
 Themes in Pages are quite simple and they allow you to customize your site’s presentation. Themes package up assets and stylesheets in a way that can be overridden by your site’s content.
 
-The real power when building your own custom themes comes from [Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason), our batteries-included NodeJS task runner. Mason, comes with all the designer goodies your heart desires, it brings support for **CSS transformations**, **automatic processing**, **live reload**, and comes included with TailWindCSS. 
+The real power when building your own custom themes comes from [Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason), our batteries-included NodeJS task runner. Mason, comes with all the designer goodies your heart desires, it brings support for **CSS transformations**, **automatic processing**, **live reload**, and comes included with **TailWindCSS**. 
 
 ### Path of Least Resistance
 
