@@ -5,7 +5,7 @@ Pages is built to work with any Joomla template out of the box and this will pro
 - [Theme structure](#theme-structure)
 - [HTML document layout](#html-document-layout)
 - [Including static assets](#including-static-assets)
-- [Process CSS with Mason](#process-css-with-Mason)
+- [Process CSS with Joomlatools Mason](#process-css-with-Mason)
 
 ## Basics
 
