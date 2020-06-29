@@ -48,5 +48,6 @@ Pages is **not a product**, it's a project for developers, integrators and hacke
 
 We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code will always have the last word.
 
+##
 
 [Previous: Developer Joy](https://github.com/joomlatools/joomlatools-pages/wiki/Developer-Joy) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
