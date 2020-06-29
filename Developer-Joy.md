@@ -18,7 +18,7 @@ Sometimes these conventions don’t fit, or you have your own way of doing thing
 
 ## Live Fluent Coding
 
-One of the major productivity problems that face most Joomla developers is traditional PHP development workflow. For most web developers this will generally be:
+One of the major productivity problems that face most Joomla developers is the traditional PHP development workflow. For most web developers this will generally be:
 
 _Write Code →  Compile → Refresh Browser → Repeat_
 
