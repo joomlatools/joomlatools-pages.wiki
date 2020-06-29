@@ -1,5 +1,11 @@
 Joomlatools Pages is opinionated software. Understanding its principles and whatnot will help fine-tune your intuition and help you understand how to take advantage of its efficiencies.
 
+## A Box of LEGO Bricks
+
+You may be used to content management systems (like Joomla) and platforms that have a long list of explicit pre-built features, or plugins that provide these features, like photo galleries, hero images, and so on.
+
+Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
+
 ## Not a Static Site Generator
 
 Pages is not a **static site generator** (SSG), it's a **page generator** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby, etc.
