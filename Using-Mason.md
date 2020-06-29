@@ -10,17 +10,19 @@
    - [Importing plugins](#importing-plugins)
    - [Tailwind](#tailwind)
         - [Configuration](#configuration-2)
-   - [Postcss-present-env](#postcss-present-env)
+   - [Postcss Present Env](#postcss-present-env)
         - [Configuration](#configuration-3)
+   - [Autoprefixer](#autoprefixer)
+        - [Configuration](#configuration-4)
    - [Cssano](#cssnano)
-        - [Configuration](#configuration-4) 
+        - [Configuration](#configuration-5) 
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
    - [Configuration](#configuration-4)
 - [Chokidar](#chokidar)
   - [How does it work?](#how-does-it-work-1)
-  - [Configuration](#configuration-5) 
+  - [Configuration](#configuration-6) 
 
 # Mason
 
@@ -101,8 +103,8 @@ await mason.css.process(`input.css`, `output.css`, {});
 
 1. [postcss-import](https://github.com/postcss/postcss-import) 
 2. [Tailwind](https://tailwindcss.com/)
-3. [postcss-preset-env](https://github.com/csstools/postcss-preset-env)
-4. [cssnano](https://github.com/cssnano/cssnano) (for minification) 
+3. [PostCSS Preset Env](https://github.com/csstools/postcss-preset-env)
+4. [CSSnano](https://github.com/cssnano/cssnano) (for minification) 
 
 It generates `output.css` and `output.min.css` 
 
@@ -161,7 +163,7 @@ $ mason
 
 [PostCSS](https://postcss.org/) is a tool for transforming styles with JS plugins. These plugins can lint your CSS, support variables and mixins, transpile future CSS syntax, inline images, and more.
 
-By default Mason includes the [Autoprefixer](https://github.com/postcss/autoprefixer), [CSSnano](https://cssnano.co/), [postcss-preset-env](https://preset-env.cssdb.org/) and [TailwindCSS](https://tailwindcss.com/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
+By default Mason includes the TailwindCSS](https://tailwindcss.com/), PostCSS Preset Env](https://preset-env.cssdb.org/) which also includes the [Autoprefixer](https://github.com/postcss/autoprefixer), and [CSSnano](https://cssnano.co/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
 
 ## Tailwind
 
@@ -198,9 +200,9 @@ tailwind: {
 
 You can find all config option in the [TailWindCSS docs]. Every section of the config file is optional, so you only have to specify what you'd like to change. Any missing sections will fall back to Tailwind's [default configuration](https://github.com/tailwindcss/tailwindcss/blob/master/stubs/defaultConfig.stub.js).
 
-## Postcss-preset-env
+## PostCSS Preset Env
 
-postcss-preset-env allows developers to use CSS variables in their regular CSS code. Depending on the config, it includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
+[PostCSS Preset Env](https://github.com/csstools/postcss-preset-env) allows developers to use CSS variables in their regular CSS code. Depending on the config, it includes regular values alongside CSS variables as fallback for browsers that do not support CSS variables.
 
 **Code**
 
@@ -281,6 +283,68 @@ These several options are more than enough to get you started with using `postcs
 - https://github.com/csstools/postcss-preset-env
 - https://preset-env.cssdb.org/
 
+## Autoprefixer
+
+[Autoprefixer](https://github.com/postcss/autoprefixer) is a PostCSS plugin to parse CSS and add vendor prefixes to CSS rules using values from [Can I Use](https://caniuse.com/).
+
+Write your CSS rules without vendor prefixes (in fact, forget about them entirely):
+
+```css
+::placeholder {
+  color: gray;
+}
+
+.image {
+  background-image: url(image@1x.png);
+}
+@media (min-resolution: 2dppx) {
+  .image {
+    background-image: url(image@2x.png);
+  }
+}
+```
+
+Autoprefixer will use the data based on current browser popularity and property support to apply prefixes for you. You can try the [interactive demo](https://autoprefixer.github.io/) of Autoprefixer.
+
+```css
+::-moz-placeholder {
+  color: gray;
+}
+:-ms-input-placeholder {
+  color: gray;
+}
+::-ms-input-placeholder {
+  color: gray;
+}
+::placeholder {
+  color: gray;
+}
+
+.image {
+  background-image: url(image@1x.png);
+}
+@media (-webkit-min-device-pixel-ratio: 2),
+       (min-resolution: 2dppx) {
+  .image {
+    background-image: url(image@2x.png);
+  }
+}
+```
+
+### Configuration
+
+[PostCSS Preset Env](https://github.com/csstools/postcss-preset-env#autoprefixer) includes Autoprefixer and browsers option will be passed to it automatically. Specifying the autoprefixer option enables passing additional options into autoprefixer.
+
+```javascript
+postcssPresetEnv({
+  autoprefixer: { grid: true }
+})
+```
+
+Passing `autoprefixer: false` disables autoprefixer. 
+
+For configuration options: https://github.com/postcss/autoprefixer#options
+
 ## CSSnano
 
 [CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your to perfection formatted CSS and ruining euh, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
@@ -329,8 +393,6 @@ But don’t just take our word for it; why not try out css-size, a module especi
 | Difference       | 148 B       |
 |  Percent         | **54.46%**  |
         
-
-[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
 
 ### Configuration
 
@@ -450,3 +512,5 @@ watch: {
       },
     },
 ```
+
+[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
