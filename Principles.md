@@ -37,3 +37,9 @@ Additionally, Pages data layer can interface with any other Joomla component in 
 Pages doesn't enforce layout, specific HTML, or any styles of its own. That’s up to you (or a Joomla template or a Pages theme) to provide.
 
 Every Pages setup — just like every fingerprint, person, and company in the world — is unique. This is not a platform for the generic web. This is a tool used to build your dreams.
+
+## Stick to the Code
+
+Pages is **not a product**, it's a project for developers, integrators and hackers alike. Our goal is to help developers increase their joy wnd productivity and help make to create more powerful websites and web applications with Joomla.
+
+We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code will always have the last word.
