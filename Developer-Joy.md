@@ -4,10 +4,6 @@ Pages is not just about being great for creating Web Sites or Micro-Services wit
 
 We’ve looked for the most useful tools and libraries web ecosystem, we’ve made sure they all work together, that every use-case is covered, that out-of-the-box configuration is the most sensible, that every error helps you to resolve it. More than productivity: **using Pages should be enjoyable**.
 
-## Unified Configuration
-
-Gone are the days of a thousand configuration files and formats. We’re aiming for cohesion, so a single configuration file is all it takes for Pages applications to configure every single setting and extension. Not only that, but we’ve made sure that every configurable option has the most useful and sensible defaults so you can get started with no configuration whatsoever.
-
 ## Opinionated but Nimble
 
 We get it: there are a thousand ways to write the same code. Every company has traditions about how a project should be structured, and that can be fine. But it makes it really hard to write simple documentation, to onboard new developers, and to make things simple.
@@ -31,6 +27,11 @@ This can be a major drain on productivity, as the asset compile often take a few
 _Write Code → Repeat_
 
 This will work out of the box, with no special setup required. This works for php files, application config, and static resources.
+
+
+## Unified Configuration
+
+Gone are the days of a thousand configuration files and formats. We’re aiming for cohesion, so a single configuration file is all it takes for Pages applications to configure every single setting and extension. Not only that, but we’ve made sure that every configurable option has the most useful and sensible defaults so you can get started with no configuration whatsoever.
 
 ## Works on all the things
 
