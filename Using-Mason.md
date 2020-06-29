@@ -500,7 +500,7 @@ Be advised that chokidar will initiate watchers recursively for everything withi
 
 By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory. It skips dotfiles (files starting with `.`) `callback` property accepts a function that has the changed file as the first parameter. You can do custom processing on the changed file in the callback function: 
 
-```
+```javascript
 watch: {
       path: ['.'],
       callback: async (path) => {
