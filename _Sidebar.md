@@ -5,6 +5,7 @@
     * [[Installation]]
     * [[Quick Start]]
     * [[Developer Joy]]
+    * [[Principles]]
     * [[Folder Structure]]
     * [[Request Cycle]]
     * [[Features]]
