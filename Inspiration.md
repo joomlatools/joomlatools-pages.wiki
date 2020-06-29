@@ -11,6 +11,10 @@
 - https://medium.com/inc./welcome-to-the-no-code-software-revolution-6b75ee967df7
 - https://www.inc.com/soren-kaplan/why-no-code-low-code-software-is-industry-disruptor-you-should-pay-attention-to.html
 
+## Tweets
+
+- https://twitter.com/zachleat/status/1169998370041208832
+
 # Tools
 
 ## Gatsby
