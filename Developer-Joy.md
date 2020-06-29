@@ -32,17 +32,15 @@ _Write Code → Repeat_
 
 This will work out of the box, with no special setup required. This works for php files, application config, and static resources.
 
+## Works on all the things
+
+There’s nothing worse than getting different results when running your application, or the IDE. Whatever your workflow, Pages applications  are trivial to run in any environment, so pick your favorite tool and we make sure you get the same results as easily as possible.
+
 ## A Box of LEGO Bricks
 
 You may be used to content management systems (like Joomla) and platforms that have a long list of explicit pre-built features, or plugins that provide these features, like photo galleries, hero images, and so on.
 
 Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
-
-## Stick to the Code
-
-Pages is **not a product**, it's a project for developers, integrators and hackers alike. Our goal is to help developers increase their own productivity and help make to create more powerful websites and web applications with Joomla.
-
-We let the code do the talking. We favour incubating our ideas into working code while trying to avoid long winded discussions. The code will always have the last word.
 
 ##
 
