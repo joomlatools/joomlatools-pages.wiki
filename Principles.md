@@ -38,7 +38,7 @@ Additionally, Pages data layer can interface with any other Joomla component in 
 
 ## Bring Your Own HTML
 
-Pages doesn't enforce layout, specific HTML, or any styles of its own. That’s up to you (or a Joomla template or a Pages theme) to provide.
+Pages doesn't enforce layout, specific HTML, or any styles of its own. That’s up to you (or a Joomla template or a [Pages theme](https://github.com/joomlatools/joomlatools-pages/wiki/Themes)) to provide.
 
 Every Pages setup — just like every fingerprint, person, and company in the world — is unique. This is not a platform for the generic web. This is a tool used to build your dreams.
 
