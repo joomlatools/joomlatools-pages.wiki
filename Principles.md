@@ -4,7 +4,7 @@ You may be used to content management systems (like Joomla) and platforms that h
 
 Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
 
-## Generate Pages
+## Generate Pages not sites
 
 Pages is not a **static site generator** (SSG), it's a **page generator** for Joomla inspired by the ideas and concepts of flat-file CMS systems like Grav and Statamic and static site generators like Jekyll, Hugo, Gatsby, etc.
 
