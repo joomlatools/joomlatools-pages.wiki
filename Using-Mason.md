@@ -164,7 +164,7 @@ $ mason
 
 [PostCSS](https://postcss.org/) is a tool for transforming styles with JS plugins. These plugins can lint your CSS, support variables and mixins, transpile future CSS syntax, inline images, and more.
 
-By default Mason includes the [TailwindCSS](https://tailwindcss.com/), [PostCSS Preset Env](https://preset-env.cssdb.org/) which also includes the [Autoprefixer](https://github.com/postcss/autoprefixer), and [CSSnano](https://cssnano.co/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
+By default Mason includes the [TailwindCSS](https://tailwindcss.com/), [PostCSS Preset Env](https://preset-env.cssdb.org/) which also includes the [Autoprefixer](https://github.com/postcss/autoprefixer), and [CSSnano](https://cssnano.co/) plugins. Additionally, Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) that you need for your creative exploits.
 
 ## Tailwind
 
@@ -174,7 +174,7 @@ Tailwind is written in PostCSS and configured in JavaScript, which means you hav
 
 ### Configuration
 
-Because Tailwind is a framework for building bespoke user interfaces, it has been designed from the ground up with customization in mind. Configuration can easily be added to your `mason.js` file to define any customizations.
+Because Tailwind is a framework for building bespoke user interfaces, it has been designed from the ground up with customisation in mind. Configuration can easily be added to your `mason.js` file to define any customisations.
 
 ```js
 tailwind: {
@@ -348,7 +348,7 @@ For configuration options: https://github.com/postcss/autoprefixer#options
 
 ## CSSnano
 
-[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your to perfection formatted CSS and ruining euh, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
+[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your to perfection formatted CSS and ruining it, eugh!, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
 
 > Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
 
@@ -401,7 +401,7 @@ But don’t just take our word for it; why not try out css-size, a module especi
 
 An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
 
-Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside color functions as this is handled by `postcss-normalize-whitespace`.
+Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside colour functions as this is handled by `postcss-normalize-whitespace`.
 
 You can find a complete list of optimisations here: https://cssnano.co/guides/optimisations
 
@@ -424,7 +424,7 @@ For more info regarding presents please read: https://cssnano.co/guides/presets
 
 Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any Postcss plugin that is not included in Mason. You can consume local files, node modules or web_modules... and totally break things in the process. You been warned! 
 
-To resolve the path of an `@import` rule, Mason will look into root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for index.css or file referenced in package.json in the style or main fields. You can also provide manually multiples paths where to look at.
+To resolve the path of an `@import` rule, Mason will look into the root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for an index.css or file that's referenced in package.json in the style or main fields. You can also manually provide multiple paths where Mason should look.
 
 ```css
 /* can consume `node_modules`, `web_modules` or local modules */
@@ -458,30 +458,30 @@ body {
 
 ```
 
-- Checkout the tests for more examples: https://github.com/postcss/postcss-import/tree/master/test
+- Check out the tests for more examples: https://github.com/postcss/postcss-import/tree/master/test
 - For configuration options: https://github.com/postcss/postcss-import#options
 
 # Browsersync
  
-[Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites, and keeps you lazy as toad. It makes your tweaking and testing faster by synchronising file changes and interactions across multiple devices.
+[Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites, and keeps you as-lazy-as-a-toad. It makes your tweaking and testing faster by synchronising file changes and interactions across multiple devices.
 
 ## Features
 
 - **Live reloading**: This is probably the most important feature of BrowserSync. change your code and the page is auto-reloaded. Live reloading works across many browsers and devices.
 
-- **Interaction synchronization**: It means that all your actions are mirrored across every browser. This little feature is useful for testing, especially, when testing across many devices. You can also customize what actions are mirrored across browsers.
+- **Interaction synchronization**: Means that all your actions are mirrored across every browser. This little feature is useful for testing, especially, when testing across many devices. You can also customise which actions are mirrored across browsers.
 
-- **Simulate slower connections**: I believe you are expecting users from all over the world, and some countries are not fortunate enough to have fast internet connection.
+- **Simulate slower connections**: I believe you are expecting users from all over the world, and some countries aren't fortunate enough to have a fast internet connection.
 
 - **URL history**: BrowserSync logs all browsing history so you can push a test URL to all devices.
 
 ## How does it work?
 
-BrowserSync creates a small server, but if you already have a server setup, BrowserSync can hook into that server and act as a proxy. 
+BrowserSync creates a small server, but if you already have a server set-up, BrowserSync can hook into that server and act as a proxy. 
 
 Next, Browsersync works by injecting an asynchronous script tag (`<script async>...</script>`) right after the `<body>` tag during initial request. In order for this to work properly the `<body>` tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions).
 
-This file makes use of WebSockets, not worries everything is safely covered and toddler secured, to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
+This file makes use of WebSockets, don't worry everything is safely covered and toddler secured, to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
 
 ## Configuration
 
@@ -493,13 +493,13 @@ By default browsersync is configured to watch for `css/*.css` in the `/joomlatoo
 
 ## How does it work?
 
-Chokidar does relies heavily on the Node.js core fs module, but when using fs.watch and fs.watchFile for watching, it normalizes the events it receives, often checking for truth by getting file stats and/or dir contents.
+Chokidar relies heavily on the Node.js core fs module, but when using fs.watch and fs.watchFile for watching, it normalizes the events it receives, often checking for truth by getting file stats and/or dir contents.
 
-Be advised that chokidar will initiate watchers recursively for everything within scope of the paths that have been specified, so be judicious about not wasting system resources by watching much more than needed.
+Be advised that chokidar will initiate watchers recursively for everything within scope of the paths that have been specified, so be judicious about not wasting system resources by watching much more than is needed.
 
 ## Configuration
 
-By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory. It skips dotfiles (files starting with `.`) `callback` property accepts a function that has the changed file as the first parameter. You can do custom processing on the changed file in the callback function: 
+By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory. It skips dotfiles (files starting with `.`), the `callback` property accepts a function that has the changed file as the first parameter. You can do custom processing on the changed file in the callback function: 
 
 ```javascript
 watch: {
