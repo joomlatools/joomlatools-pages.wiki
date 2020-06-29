@@ -36,12 +36,5 @@ This will work out of the box, with no special setup required. This works for ph
 
 There’s nothing worse than getting different results when running your application, or the IDE. Whatever your workflow, Pages applications  are trivial to run in any environment, so pick your favorite tool and we make sure you get the same results as easily as possible.
 
-## A Box of LEGO Bricks
-
-You may be used to content management systems (like Joomla) and platforms that have a long list of explicit pre-built features, or plugins that provide these features, like photo galleries, hero images, and so on.
-
-Pages takes a different approach, that when combined with our “Bring Your Own HTML” core approach, enables you to build almost anything, like a box full of LEGO bricks.
-
-##
 
 [Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
