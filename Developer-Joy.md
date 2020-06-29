@@ -2,7 +2,7 @@
 
 Pages is not just about being great for creating Web Sites or Micro-Services with Joomla. We’re focusing on more than the feature set: **we make sure that every feature works well, simply, with little to no configuration, in the most intuitive way possible**. It should be trivial to develop simple things, and easy to develop the more complex ones.
 
-We’ve looked for the most useful tools and libraries web ecosystem, we’ve made sure they all work together, that every use-case is covered, that out-of-the-box configuration is the most sensible, that every error helps you to resolve it. More than productivity: **using Pages should be enjoyable**.
+We’ve looked for the most useful tools and libraries in the web ecosystem, we’ve made sure they all work together, that every use-case is covered, that out-of-the-box configuration is the most sensible, that every error helps you to resolve it. More than productivity: **using Pages should be enjoyable**.
 
 ## Opinionated but Nimble
 
