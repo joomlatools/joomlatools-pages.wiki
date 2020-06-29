@@ -132,10 +132,6 @@ await mason.css.process(`input.css`, `output.css`, {
     root: process.cwd() //define the root where to resolve path (eg: place where node_modules are)
   },
 
-  chokidar: {
-      //TODO
-  }
-
   plugins: [
     // add your own postcss plugins here
     // they will run after postcss-import and  before other default plugins
@@ -436,9 +432,7 @@ By default browsersync is configured to watch for `css/*.css` in the `/joomlatoo
 
 Chokidar does relies heavily on the Node.js core fs module, but when using fs.watch and fs.watchFile for watching, it normalizes the events it receives, often checking for truth by getting file stats and/or dir contents.
 
-On MacOS, chokidar by default uses a native extension exposing the Darwin FSEvents API. This provides very efficient recursive watching compared with implementations like kqueue available on most *nix platforms. Chokidar still does have to do some work to normalize the events received that way as well.
-
-On other platforms, the fs.watch-based implementation is the default, which avoids polling and keeps CPU usage down. Be advised that chokidar will initiate watchers recursively for everything within scope of the paths that have been specified, so be judicious about not wasting system resources by watching much more than needed.
+Be advised that chokidar will initiate watchers recursively for everything within scope of the paths that have been specified, so be judicious about not wasting system resources by watching much more than needed.
 
 ## Configuration
 
