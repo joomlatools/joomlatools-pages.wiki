@@ -164,7 +164,7 @@ $ mason
 
 [PostCSS](https://postcss.org/) is a tool for transforming styles with JS plugins. These plugins can lint your CSS, support variables and mixins, transpile future CSS syntax, inline images, and more.
 
-By default Mason includes the TailwindCSS](https://tailwindcss.com/), PostCSS Preset Env](https://preset-env.cssdb.org/) which also includes the [Autoprefixer](https://github.com/postcss/autoprefixer), and [CSSnano](https://cssnano.co/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
+By default Mason includes the [TailwindCSS](https://tailwindcss.com/), [PostCSS Preset Env](https://preset-env.cssdb.org/) which also includes the [Autoprefixer](https://github.com/postcss/autoprefixer), and [CSSnano](https://cssnano.co/) plugins. Additional Mason allows you to load any other [PostCSS plugins](https://github.com/postcss/postcss/blob/master/docs/plugins.md) you need for your creative exploits.
 
 ## Tailwind
 
