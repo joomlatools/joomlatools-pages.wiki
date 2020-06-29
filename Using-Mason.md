@@ -422,7 +422,7 @@ For more info regarding presents please read: https://cssnano.co/guides/presets
 
 ## Importing plugins
 
-Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any Postcss plugin that is not included in Mason. You can consume local files, node modules or web_modules... and totally break things in the process. You been warned! 
+Using [`postcssImport`](https://github.com/postcss/postcss-import) you can import any Postcss plugin that is not included in Mason. You can consume local files, node modules or web_modules... and totally break things in the process. You have been warned! 
 
 To resolve the path of an `@import` rule, Mason will look into the root directory (by default process.cwd()), web_modules, node_modules or local modules. When importing a module, it will look for an index.css or file that's referenced in package.json in the style or main fields. You can also manually provide multiple paths where Mason should look.
 
