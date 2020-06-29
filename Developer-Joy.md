@@ -22,7 +22,7 @@ One of the major productivity problems that face most Joomla developers is tradi
 
 _Write Code →  Compile → Refresh Browser → Repeat_
 
-This can be a major drain on productivity, as the asset compile often take a few seconds or more. Pages aims to solve this problem with its [Live Coding that comes with Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason). When running in development mode the workflow is simply:
+This can be a major drain on productivity, as the asset compile often take a few seconds or more. Pages aims to solve this problem with its [Live Coding support that comes with Joomlatools Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason). When running in development mode the workflow is simply:
 
 _Write Code → Repeat_
 
