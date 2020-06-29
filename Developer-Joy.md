@@ -38,4 +38,4 @@ Gone are the days of a thousand configuration files and formats. We’re aiming 
 There’s nothing worse than getting different results when running your application, or the IDE. Whatever your workflow, Pages applications  are trivial to run in any environment, so pick your favorite tool and we make sure you get the same results as easily as possible.
 
 
-[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure)
+[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles)
