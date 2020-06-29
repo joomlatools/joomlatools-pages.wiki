@@ -20,7 +20,7 @@ That doesn't make Pages a static site generator. The big difference between an S
 
 **Pages however works in a dynamic, smart and lazy way** it re-generates cached pages only if the layout, or the data on the page as changed. This means pages are re-generated less frequent the using a SSG and there are no additional drawbacks or complexity in needing to re-upload it to a server. Its just works!
 
-## Data Comes First
+## Your Data Comes First
 
 At the core of Pages **everything evolves around data**. Pages has the ability to adapt to any datastore and currently offers support for 3 different data sources that can be used, no PHP code required:
 
