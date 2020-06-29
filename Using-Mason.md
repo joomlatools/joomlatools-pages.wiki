@@ -436,4 +436,17 @@ Be advised that chokidar will initiate watchers recursively for everything withi
 
 ## Configuration
 
-By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory.  BrowserSync has more options. Take a look at some of the other options: https://github.com/paulmillr/chokidar#api
+By default chokidar is configured to watch for `.` in the `/joomlatools-pages/` directory. It skips dotfiles (files starting with `.`) `callback` property accepts a function that has the changed file as the first parameter. You can do custom processing on the changed file in the callback function: 
+
+```
+watch: {
+      path: ['.'],
+      callback: async (path) => {
+        if (path.endsWith('input.css')) {
+          await css();
+        }
+
+        // You can do custom processing on the changed file here
+      },
+    },
+```
