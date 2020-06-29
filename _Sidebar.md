@@ -5,9 +5,10 @@
     * [[Installation]]
     * [[Quick Start]]
     * [[Developer Joy]]
-    * [[Principles]]
-    * [[Folder Structure]]
-    * [[Request Cycle]]
+    * [[Concepts]]
+         * [[Principles]]
+         * [[Folder Structure]]
+         * [[Request Cycle]]
     * [[Features]]
 
 * [[Page]]
