@@ -36,4 +36,4 @@ For example:
 
 ##
 
-[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles)
+[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Developer Joy](https://github.com/joomlatools/joomlatools-pages/wiki/developer-joy)
