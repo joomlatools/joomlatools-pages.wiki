@@ -95,7 +95,7 @@ Learn more:
 - [HTTP Caching](https://github.com/joomlatools/joomlatools-pages/pull/22)
 - [HTTP Cache Status and Validation](https://github.com/joomlatools/joomlatools-pages/pull/210)
 
-### 11. Creating our own webservices
+### 11. Creating your own webservices
 
 Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working.
 
