@@ -33,7 +33,7 @@ This will work out of the box, with no special setup required. This works for ph
 
 Gone are the days of a thousand configuration files and formats. We’re aiming for cohesion, so a single configuration file is all it takes for Pages applications to configure every single setting and extension. Not only that, but we’ve made sure that every configurable option has the most useful and sensible defaults so you can get started with no configuration whatsoever.
 
-## Works on all the things
+## Works on all the Things
 
 There’s nothing worse than getting different results when running your application, or the IDE. Whatever your workflow, Pages applications  are trivial to run in any environment, so pick your favorite tool and we make sure you get the same results as easily as possible.
 
