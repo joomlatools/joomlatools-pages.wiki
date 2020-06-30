@@ -5,6 +5,7 @@
 - https://formidable.com/blog/2019/modern-cdns-lambda/
 - https://preston.so/writing/the-distributed-cms-how-the-decoupled-cms-endgame-will-impact-your-organization/
 - https://frankchimero.com/blog/2018/everything-easy/
+- https://mxb.dev/blog/the-return-of-the-90s-web/
 
 ### Low/no-code 
 
