@@ -23,6 +23,10 @@
 - https://www.gatsbyjs.org/
 - https://www.gatsbyjs.org/blog/2020-04-22-announcing-incremental-builds/
 
+## Wordpress
+
+- https://markuraine.com/disrupting-wordpress/
+
 #### Reading
 
 - https://www.mediacurrent.com/blog/what-is-gatsbyjs/
