@@ -15,7 +15,8 @@
         - [Configuration](#configuration-4)
    - [Cssano](#cssnano)
         - [Configuration](#configuration-5)
-   - [Importing plugins](#importing-plugins) 
+   - [Importing plugins](#importing-plugins)
+- [Sass](#sass) 
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
@@ -461,8 +462,52 @@ body {
 - Check out the tests for more examples: https://github.com/postcss/postcss-import/tree/master/test
 - For configuration options: https://github.com/postcss/postcss-import#options
 
-# Browsersync
+# Sass 
+
+[Sass](https://sass-lang.com/) is an extension for CSS that adds various features to the language like variables, mixins, nested rules and more. 
+
+Sass is fully backwards compatible with CSS and is a mature technology that is being developed for over 13 years.
+
+Mason comes bundled with [dart-sass](https://www.npmjs.com/package/dart-sass), a Sass compiler for JavaScript. Here is how you would use it in your `mason.js` file:
+
+```javascript
+const mason = require('@joomlatools/mason-tools-v1');
+
+async function sass() {
+  await mason.sass.compile(`input.scss`, `output.css`, {});
+  await mason.sass.minify(`input.scss`, `output.min.css`, {});
+}
+
+module.exports = {
+  version: '1.0',
+  tasks: {
+    css,
+    bs,
+    watch: {
+      path: ['.'],
+      callback: async (path) => {
+        if (path.endsWith('input.css')) {
+          await sass();
+        }
+      },
+    },
+  },
+};
+```
+
+This compiles `input.scss` into `output.css` in the same folder. It also runs the file through [autoprefixer](#autoprefixer) for full browser compatibility. 
+
+You can use the third parameter to pass [options](https://www.npmjs.com/package/dart-sass#api) to the Sass compiler. For example:
+
+```javascript
+await mason.sass.compile(`input.scss`, `output.css`, {
+    includePaths: [ 'lib/' ], // Include files from the lib/ folder without a prefix
+});
+```
  
+ 
+# Browsersync
+
 [Browsersync](https://www.browsersync.io) keeps multiple browsers & devices in sync when building websites, and keeps you as-lazy-as-a-toad. It makes your tweaking and testing faster by synchronising file changes and interactions across multiple devices.
 
 ## Features
