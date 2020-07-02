@@ -39,6 +39,7 @@ While Mason comes with many helpers for common tasks, in the end you write pure 
 Mason includes the following features:
 
 1. **CSS transformations** using [PostCSS](https://postcss.org/)
+2. **Syntactically Awesome Style Sheets** with [SASS](https://sass-lang.com/)
 2. **Automatic processing** using [Chokidar](https://github.com/paulmillr/chokidar)
 3. **Live reload** using [Browsersync](https://www.browsersync.io/)
 4. **CSS framework** with [TailwindCSS](https://tailwindcss.com/)
