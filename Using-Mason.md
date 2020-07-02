@@ -16,14 +16,15 @@
    - [Cssano](#cssnano)
         - [Configuration](#configuration-5)
    - [Importing plugins](#importing-plugins)
-- [Sass](#sass) 
+- [Sass](#sass)
+   - [Configuration](#configuration-6) 
 - [Browsersync](#browsersync)
    - [Features](#features)
    - [How does it work?](#how-does-it-work)
-   - [Configuration](#configuration-4)
+   - [Configuration](#configuration-7)
 - [Chokidar](#chokidar)
   - [How does it work?](#how-does-it-work-1)
-  - [Configuration](#configuration-6) 
+  - [Configuration](#configuration-8) 
 
 # Mason
 
@@ -464,9 +465,9 @@ body {
 
 # Sass 
 
-[Sass](https://sass-lang.com/) is an extension for CSS that adds various features to the language like variables, mixins, nested rules and more. 
+[Sass](https://sass-lang.com/) is an extension for CSS that adds various features to the language like variables, mixins, nested rules and more. Sass is fully backwards compatible with CSS and is a mature technology that is being developed for over 13 years.
 
-Sass is fully backwards compatible with CSS and is a mature technology that is being developed for over 13 years.
+## Configuration
 
 Mason comes bundled with [dart-sass](https://www.npmjs.com/package/dart-sass), a Sass compiler for JavaScript. Here is how you would use it in your `mason.js` file:
 
@@ -504,7 +505,8 @@ await mason.sass.compile(`input.scss`, `output.css`, {
     includePaths: [ 'lib/' ], // Include files from the lib/ folder without a prefix
 });
 ```
- 
+
+For configuration options: https://sass-lang.com/documentation/js-api
  
 # Browsersync
 
