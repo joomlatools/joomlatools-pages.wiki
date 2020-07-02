@@ -56,6 +56,7 @@
 - https://docs.spacexdata.com/
 - https://www.thecocktaildb.com/
 - https://jsonplaceholder.typicode.com/guide.html
+- https://mocklets.com/
 
 ## Images
 
