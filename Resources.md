@@ -72,6 +72,7 @@
 # SEO 
 
 - [Google Ranking Factors](https://backlinko.com/google-ranking-factors)
+- [SEO Sitemap best practices](https://blog.spotibo.com/sitemap-guide/)
 
 ## Web Vitals
 
