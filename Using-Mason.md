@@ -400,6 +400,8 @@ But don’t just take our word for it; why not try out css-size, a module especi
 
 ### Configuration
 
+If you don't want to minify the input file you can pass `{minify: false}` in the configuration. This will only generate a single `output.css` file.
+
 #### Optimisations
 
 An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
