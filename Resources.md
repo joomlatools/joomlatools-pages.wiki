@@ -4,6 +4,7 @@
 - [Performance](#performance)
 - [SEO](#seo) 
 - [PWA](#pwa) 
+– [CSS](#css)
 
 # HTTP 
 
