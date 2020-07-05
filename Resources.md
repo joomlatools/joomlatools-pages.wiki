@@ -100,7 +100,7 @@
 
 ## HTML5
 
-- [HTML5 Please](https://html5please.com/)
+- [HTML5 Doctor](http://html5doctor.com/)
 
 ##
 
