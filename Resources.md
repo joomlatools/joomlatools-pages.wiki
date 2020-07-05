@@ -4,7 +4,7 @@
 - [Performance](#performance)
 - [SEO](#seo) 
 - [PWA](#pwa) 
-- [CSS](#css)
+- [Browsers](#browsers)
 
 # HTTP 
 
@@ -91,10 +91,16 @@
 - [They Simply Work Much Better Than Your Typical Mobile Website](https://ymedialabs.com/progressive-web-apps)
 - [Web.dev - Progressive Web Apps](https://web.dev/progressive-web-apps)
 
-# CSS
+# Browsers
+
+## CSS
 
 - [The Case for Atomic / Utility-First CSS](https://johnpolacek.github.io/the-case-for-atomic-css/)
 - [Cube CSS](https://piccalil.li/blog/cube-css/)
+
+## HTML5
+
+- [HTML5 Please](https://html5please.com/)
 
 ##
 
