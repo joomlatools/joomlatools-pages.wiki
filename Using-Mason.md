@@ -64,7 +64,7 @@ Copy the following into `/joomlatools-pages/theme/mason.js`
 const mason = require('@joomlatools/mason-tools-v1');
 
 async function css() {
-  await mason.css.process(`input.css`, `output.css`, {});
+  await mason.css.process(`css/input.css`, `css/output.css`, {});
 }
 
 async function bs() {
@@ -85,7 +85,7 @@ module.exports = {
     watch: {
       path: ['.'],
       callback: async (path) => {
-        if (path.endsWith('input.css')) {
+        if (path.endsWith('css/input.css')) {
           await css();
         }
       },
@@ -99,10 +99,10 @@ module.exports = {
 The most important part is this line:
 
 ```javascript
-await mason.css.process(`input.css`, `output.css`, {});
+await mason.css.process(`css/input.css`, `css/output.css`, {});
 ```
 
-`mason.css.process` will run your CSS file (`input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through:
+`mason.css.process` will run your CSS file (`css/input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through:
 
 1. [postcss-import](https://github.com/postcss/postcss-import) 
 2. [Tailwind](https://tailwindcss.com/)
@@ -114,7 +114,7 @@ It generates `output.css` and `output.min.css`
 You can adjust the configuration for each step by passing the third options parameter. For example you can add a tailwind property with the contents of your [`tailwind.config.js`](https://tailwindcss.com/docs/configuration) file or set the stage option for [`postcss-preset-env`](https://github.com/csstools/postcss-preset-env#options) to determine which CSS features to polyfill.
 
 ```javascript
-await mason.css.process(`input.css`, `output.css`, {
+await mason.css.process(`css/input.css`, `css/output.css`, {
   tailwind: {
     theme: {
       screens: {
