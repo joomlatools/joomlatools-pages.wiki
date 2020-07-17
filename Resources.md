@@ -31,6 +31,23 @@
 - [Standards.REST](https://standards.rest)
 - [API Handyman](https://apihandyman.io)
 
+#### Free REST API's
+
+- https://example-data.draftbit.com/
+- https://docs.spacexdata.com/
+- https://www.thecocktaildb.com/
+- https://jsonplaceholder.typicode.com/guide.html
+- https://mocklets.com/
+- https://pokeapi.co/
+- https://developer.marvel.com/
+- https://thedogapi.com/
+- https://funtranslations.com/
+- http://www.omdbapi.com/
+- http://jservice.io/
+- https://api.adviceslip.com/
+- https://developers.giphy.com/
+- https://deckofcardsapi.com/
+
 ### Guidelines
 
 - [Zalando](https://opensource.zalando.com/restful-api-guidelines/index.html)
@@ -50,24 +67,6 @@
 - [Preload, prefetch and other link tags](https://3perf.com/blog/link-rels)
 - [Web Speed Report](https://frontpagedata.com/projects/backlinko/pagespeed/Analysis_final.html#which-content-management-systems-cms-have-the-best-performance)
 - [RWD Site Performance](http://filamentgroup.com/lab/performance-rwd.html)
-
-
-## Example Data Services
-
-- https://example-data.draftbit.com/
-- https://docs.spacexdata.com/
-- https://www.thecocktaildb.com/
-- https://jsonplaceholder.typicode.com/guide.html
-- https://mocklets.com/
-- https://pokeapi.co/
-- https://developer.marvel.com/
-- https://thedogapi.com/
-- https://funtranslations.com/
-- http://www.omdbapi.com/
-- http://jservice.io/
-- https://api.adviceslip.com/
-- https://developers.giphy.com/
-- https://deckofcardsapi.com/
 
 ## Images
 
