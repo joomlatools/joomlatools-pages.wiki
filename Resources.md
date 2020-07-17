@@ -59,6 +59,15 @@
 - https://www.thecocktaildb.com/
 - https://jsonplaceholder.typicode.com/guide.html
 - https://mocklets.com/
+- https://pokeapi.co/
+- https://developer.marvel.com/
+- https://thedogapi.com/
+- https://funtranslations.com/
+- http://www.omdbapi.com/
+- http://jservice.io/
+- https://api.adviceslip.com/
+- https://developers.giphy.com/
+- https://deckofcardsapi.com/
 
 ## Images
 
