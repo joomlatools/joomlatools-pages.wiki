@@ -485,7 +485,7 @@ async function sass() {
 module.exports = {
   version: '1.0',
   tasks: {
-    css,
+    sass,
     bs,
     watch: {
       path: ['.'],
