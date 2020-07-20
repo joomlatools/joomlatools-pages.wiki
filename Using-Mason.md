@@ -25,6 +25,8 @@
 - [Chokidar](#chokidar)
   - [How does it work?](#how-does-it-work-1)
   - [Configuration](#configuration-8) 
+- [Example Files](#example-files)
+  - [SCSS & PostCSS with Plugins](#scss-&-postcss-with-plugins)
 
 # Mason
 
@@ -562,6 +564,69 @@ watch: {
         // You can do custom processing on the changed file here
       },
     },
+```
+
+# Example Files
+
+## SCSS & PostCSS with Plugins
+
+This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP 
+
+```javascript
+const mason = require('@joomlatools/mason-tools-v1');
+const postcssNested = require('postcss-nested');
+const fontMagician = require('postcss-font-magician');
+
+async function sass() {
+  await mason.sass.compileFolder('scss', 'css', {});
+  await mason.css.processFolder('scss', 'css', {
+    tailwind: {},
+    postcssPresetEnv: {
+        stage: 3,
+        features: {
+            "nesting-rules": true
+        },
+        autoprefixer: { cascade: true, grid: true },
+    },
+    plugins: [postcssNested, fontMagician],
+    cssnano: {
+       preset: [
+          'default',
+         {"discardComments": {"removeAll": true}}
+       ]
+    }
+  });
+  await mason.sass.minify('scss/styles.scss', 'css/styles.min.css', {});
+}
+
+async function bs() {
+  mason.browserSync({
+    watch: true,
+    // If using MAMP server
+    proxy: 'http://localhost/sitename/',
+    // Uncomment to create server using Mason
+    /*server: {
+        baseDir: './joomlatools-pages/theme',
+    },*/
+    files: 'css/*.css',
+  });
+}
+
+module.exports = {
+  version: '1.0',
+  tasks: {
+    sass,
+    bs,
+    watch: {
+      path: ['.'],
+      callback: async (path) => {
+        if (path.endsWith('.scss')) {
+          await sass();
+        }
+      },
+    },
+  },
+};
 ```
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
