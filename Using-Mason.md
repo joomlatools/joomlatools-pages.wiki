@@ -568,7 +568,7 @@ watch: {
 
 # Example Files
 
-## SCSS & PostCSS with Plugins
+## SCSS & PostCSS with Plugins using MAMP for Server
 
 This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP 
 
