@@ -570,7 +570,7 @@ watch: {
 
 ## SCSS & PostCSS with Plugins using MAMP for Server
 
-This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP 
+This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP. The styles.scss is in a folder named scss in the theme folder and it compiles to styles.css in the CSS folder as well as a minified version using CSSNano.
 
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
