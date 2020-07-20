@@ -26,7 +26,7 @@
   - [How does it work?](#how-does-it-work-1)
   - [Configuration](#configuration-8) 
 - [Example Files](#example-files)
-  - [SCSS & PostCSS with Plugins](#user-content-scss--postcss-with-plugins)
+  - [SCSS & PostCSS with Plugins](#user-content-scss--postcss-with-plugins-using-mamp-for-server)
 
 # Mason
 
