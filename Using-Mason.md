@@ -104,7 +104,7 @@ The most important part is this line:
 await mason.css.process(`css/input.css`, `css/output.css`, {});
 ```
 
-`mason.css.process` will run your CSS file (`css/input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through:
+`mason.css.process` will run your CSS file (`css/input.css`) through a PostCSS pipeline and generate the `output.css` file. By default it runs the file through (in this exact order):
 
 1. [postcss-import](https://github.com/postcss/postcss-import) 
 2. [Tailwind](https://tailwindcss.com/)
