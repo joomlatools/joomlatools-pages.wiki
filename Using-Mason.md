@@ -615,8 +615,8 @@ async function bs() {
 module.exports = {
   version: '1.0',
   tasks: {
-    sass,
     compile,
+    bs,
     watch: {
       path: ['.'],
       callback: async (path) => {
