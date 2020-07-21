@@ -577,9 +577,9 @@ const mason = require('@joomlatools/mason-tools-v1');
 const postcssNested = require('postcss-nested');
 const fontMagician = require('postcss-font-magician');
 
-async function sass() {
+async function compile() {
   await mason.sass.compileFolder('scss', 'css', {});
-  await mason.css.processFolder('scss', 'css', {
+  await mason.css.processFolder('css', 'css', {
     tailwind: {},
     postcssPresetEnv: {
         stage: 3,
@@ -596,7 +596,7 @@ async function sass() {
        ]
     }
   });
-  await mason.sass.minify('scss/styles.scss', 'css/styles.min.css', {});
+  await mason.sass.minify('css/styles.css', 'css/styles.min.css', {});
 }
 
 async function bs() {
@@ -621,7 +621,7 @@ module.exports = {
       path: ['.'],
       callback: async (path) => {
         if (path.endsWith('.scss')) {
-          await sass();
+          await compile();
         }
       },
     },
