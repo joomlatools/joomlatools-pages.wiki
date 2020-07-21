@@ -32,6 +32,7 @@ Allow importing of content from other sites through a web scraper.
 - https://www.agenty.com/
 - https://www.proxiesapi.com/
 - https://www.scrapingdog.com/
+- https://www.include.ai/
 
 #### From Article
 
