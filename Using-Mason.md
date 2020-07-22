@@ -575,7 +575,6 @@ This example is created to run from the theme directory in Pages. It uses SCSS a
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 const postcssNested = require('postcss-nested');
-const fontMagician = require('postcss-font-magician');
 
 async function css() {
   await mason.sass.compileFolder('scss', 'css', {});
@@ -588,7 +587,7 @@ async function css() {
         },
         autoprefixer: { cascade: true, grid: true },
     },
-    plugins: [postcssNested, fontMagician],
+    plugins: [postcssNested],
     cssnano: {
        preset: [
           'default',
@@ -596,7 +595,6 @@ async function css() {
        ]
     }
   });
-  await mason.sass.minify('css/styles.css', 'css/styles.min.css', {});
 }
 
 async function bs() {
