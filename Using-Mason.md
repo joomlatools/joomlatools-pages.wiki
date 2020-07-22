@@ -568,9 +568,9 @@ watch: {
 
 # Examples
 
-## SCSS & PostCSS with Plugins using MAMP for Server
+## SCSS & PostCSS
 
-This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
+This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
 
 This process runs in two steps:
 
@@ -586,7 +586,6 @@ For easy debugging we are using three folders:
 ### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
-const postcssNested = require('postcss-nested');
 
 async function css() {
   await mason.sass.compileFolder('scss', 'postcss', {});
@@ -599,7 +598,6 @@ async function css() {
         },
         autoprefixer: { cascade: true, grid: true },
     },
-    plugins: [postcssNested],
     cssnano: {
        preset: [
           'default',
@@ -612,12 +610,9 @@ async function css() {
 async function bs() {
   mason.browserSync({
     watch: true,
-    // If using MAMP server
-    proxy: 'http://localhost/sitename/',
-    // Uncomment to create server using Mason
-    /*server: {
+    server: {
         baseDir: './joomlatools-pages/theme',
-    },*/
+    },
     files: 'css/*.css',
   });
 }
@@ -640,11 +635,12 @@ module.exports = {
 ```
 
 ### `scss/styles.scss`
+
 ```scss
-@tailwind base; /* Preflight will be injected here */
+@tailwind base; 
 
+/* Preflight will be injected here */
 @tailwind components;
-
 @tailwind utilities;
 
 /* This is autoprefixed for different browsers */
@@ -667,11 +663,13 @@ module.exports = {
 
 The following is the output is the result after sass compilation
 
-````
+````css
 @tailwind base;
+
 /* Preflight will be injected here */
 @tailwind components;
 @tailwind utilities;
+
 /* This is autoprefixed for different browsers */
 .foo {
   background-color: var(--color__cta--darker);
