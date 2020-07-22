@@ -25,7 +25,7 @@
 - [Chokidar](#chokidar)
   - [How does it work?](#how-does-it-work-1)
   - [Configuration](#configuration-8) 
-- [Example Files](#example-files)
+- [Examples](#examples)
   - [SCSS & PostCSS with Plugins](#user-content-scss--postcss-with-plugins-using-mamp-for-server)
 
 # Mason
@@ -566,7 +566,7 @@ watch: {
     },
 ```
 
-# Example Files
+# Examples
 
 ## SCSS & PostCSS with Plugins using MAMP for Server
 
