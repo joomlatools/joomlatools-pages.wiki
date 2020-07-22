@@ -581,7 +581,7 @@ For easy debugging we are using three folders:
 
 1. `scss`: contains the scss source files
 2. `postcss`: contains the compiled source files after sass compilation
-3. `css`: contains the processes css files after postcss processing
+3. `css`: contains the processed css files after postcss processing
 
 ### `mason.js`
 ```javascript
