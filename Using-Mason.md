@@ -30,7 +30,7 @@
 
 # Mason
 
-We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machines-productive-task-runners) should give a simple interface for you to do your magic and get out of the way as much as possible. 
+We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machines-productive-task-runners) should give a simple interface for you to do your magic and stay out of the way as much as possible. 
 
 While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs through the `mason.js` file. 
 
@@ -204,7 +204,7 @@ tailwind: {
 }
 ```
 
-You can find all config option in the [TailWindCSS docs]. Every section of the config file is optional, so you only have to specify what you'd like to change. Any missing sections will fall back to Tailwind's [default configuration](https://github.com/tailwindcss/tailwindcss/blob/master/stubs/defaultConfig.stub.js).
+You can find all config options in the [TailWindCSS docs](https://tailwindcss.com/docs/configuration). Every section of the config file is optional, so you only have to specify what you'd like to change. Any missing sections will fall back to Tailwind's [default configuration](https://github.com/tailwindcss/tailwindcss/blob/master/stubs/defaultConfig.stub.js).
 
 ## PostCSS Preset Env
 
@@ -254,7 +254,7 @@ Useful links for keeping track of which CSS features are in what stage:
 
 We can use the feature config to only enable specific CSS features, regardless of which stage option has been set. All feature variables can be found here: https://preset-env.cssdb.org/features
 
-In the following example, we use all `stage 3+` features and we include nesting-rules feature which is a `stage 1` feature.
+In the following example we use all `stage 3+` features and we include nesting-rules, which is a `stage 1` feature.
 
 ```javascript
 postcssPresetEnv: {
@@ -339,7 +339,7 @@ Autoprefixer will use the data based on current browser popularity and property 
 
 ### Configuration
 
-[PostCSS Preset Env](https://github.com/csstools/postcss-preset-env#autoprefixer) includes Autoprefixer and browsers option will be passed to it automatically. Specifying the autoprefixer option enables passing additional options into autoprefixer.
+[PostCSS Preset Env](https://github.com/csstools/postcss-preset-env#autoprefixer) includes Autoprefixer and the browsers option will be passed to it automatically. Specifying the autoprefixer option enables passing additional options into autoprefixer.
 
 ```javascript
 postcssPresetEnv({
@@ -353,7 +353,7 @@ For configuration options: https://github.com/postcss/autoprefixer#options
 
 ## CSSnano
 
-[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your to perfection formatted CSS and ruining it, eugh!, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
+[CSSnano](https://cssnano.co/) is a PostCSS plugin that minifies your perfectly formatted CSS and ruins it, eugh!, running it through many focused optimisations, to ensure that the final result is as small (and un-readable) as possible for your production environment.
 
 > Minification is the process of taking some code and using various methods to reduce its size on disk. Unlike techniques such as gzip, which preserve the original semantics of the CSS file, and are therefore lossless, minification is an inherently lossy process, where values can be replaced with smaller equivalents, or selectors merged together, for example.
 
@@ -388,7 +388,7 @@ h1::before, h1:before {
 @charset "utf-8";h1:before{margin:10px 20px;color:red;font-weight:400;background-position:100% 100%;quotes:"«" "»";background:linear-gradient(180deg,#ffe500,#ffe500 50%,#121 0,#121);min-width:0}
 ```
 
-The semantics of this CSS are been kept the same, but the extraneous whitespace has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller  CSS for production use.
+The semantics of this CSS have been kept the same, but the extraneous white space has been removed, the identifiers compressed, and unnecessary definitions purged from the stylesheet. This gives you a much smaller CSS stylesheet for production use.
 
 But don’t just take our word for it; why not try out css-size, a module especially created to measure CSS size before & after minification.
 
@@ -406,9 +406,9 @@ If you don't want to minify the input file you can pass `{minify: false}` in the
 
 #### Optimisations
 
-An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either one module or a few modules working together.
+An optimisation is a module that performs a transform on some CSS code in order to reduce its size, or failing this, the final gzip size of the CSS. Each optimisation is performed by either a single module or a few modules working together.
 
-Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim whitespace inside colour functions as this is handled by `postcss-normalize-whitespace`.
+Due to the nature of dividing cssnano's responsibilities across several modules, there will be some cases where using a transform standalone will not produce the most optimal output. For example, `postcss-colormin` will not trim white space inside colour functions as this is handled by `postcss-normalize-whitespace`.
 
 You can find a complete list of optimisations here: https://cssnano.co/guides/optimisations
 
@@ -470,7 +470,7 @@ body {
 
 # Sass 
 
-[Sass](https://sass-lang.com/) is an extension for CSS that adds various features to the language like variables, mixins, nested rules and more. Sass is fully backwards compatible with CSS and is a mature technology that is being developed for over 13 years.
+[Sass](https://sass-lang.com/) is an extension for CSS that adds various features to the language like variables, mixins, nested rules and more. Sass is fully backwards compatible with CSS and is a mature technology that has been in development for over 13 years.
 
 ## Configuration
 
@@ -533,7 +533,7 @@ BrowserSync creates a small server, but if you already have a server set-up, Bro
 
 Next, Browsersync works by injecting an asynchronous script tag (`<script async>...</script>`) right after the `<body>` tag during initial request. In order for this to work properly the `<body>` tag must be present. Alternatively you can provide a custom rule for the snippet using [snippetOptions](https://www.browsersync.io/docs/options/#option-snippetOptions).
 
-This file makes use of WebSockets, don't worry everything is safely covered and toddler secured, to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
+This file makes use of WebSockets, don't worry everything is safely covered and toddler-proof secured, to communicate between the server and the client to watch changes to your code or browser action. As soon as BrowserSync detects an action it performs a page reload.
 
 ## Configuration
 
@@ -570,7 +570,7 @@ watch: {
 
 ## SCSS & PostCSS
 
-This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
+This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple of PostCSS plugins. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
 
 This process runs in two steps:
 
@@ -683,7 +683,7 @@ The following is the output is the result after sass compilation
 
 ### Step 2: After PostCSS processing 
 
-The resulting output is 60kb of css too much to provide here. To check the result open following file: `themes/css/styles.css`
+The resulting output is 60kb of css, too much to provide here. To check the result open following file: `themes/css/styles.css`
 
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
