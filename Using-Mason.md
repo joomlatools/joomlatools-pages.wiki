@@ -574,22 +574,16 @@ This example is created to run from the theme directory in Pages. It uses SCSS a
 
 This process runs in two steps:
 
-1. Compile SCSS using `await mason.sass.compileFolder('scss', 'postcss', {...`
-2. Process CSS  using `await mason.css.processFolder('postcss', 'css', { ...`
-
-For easy debugging we are using three folders:
-
-1. `scss`: contains the scss source files
-2. `postcss`: contains the compiled source files after sass compilation
-3. `css`: contains the processed css files after postcss processing
+1. Compile SCSS using `await mason.sass.compileFolder('scss', 'css', {...`
+2. Process CSS  using `await mason.css.processFolder('css', 'css', { ...`
 
 ### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
 async function css() {
-  await mason.sass.compileFolder('scss', 'postcss', {});
-  await mason.css.processFolder('postcss', 'css', {
+  await mason.sass.compileFolder('scss', 'css', {});
+  await mason.css.processFolder('css', 'css', {
     tailwind: {},
     postcssPresetEnv: {
         stage: 3,
@@ -634,7 +628,7 @@ module.exports = {
 };
 ```
 
-### `scss/styles.scss`
+### Source
 
 ```scss
 @tailwind base; 
@@ -659,7 +653,7 @@ module.exports = {
 
 ```
 
-### `postcss/styles.css` 
+### Step 1: After SASS compilation
 
 The following is the output is the result after sass compilation
 
@@ -686,5 +680,10 @@ The following is the output is the result after sass compilation
   color: blue;
 }
 ````
+
+### Step 2: After PostCSS processing 
+
+The resulting output is 60kb of css too much to provide here. To check the result open following file: `themes/css/styles.css`
+
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
