@@ -572,6 +572,7 @@ watch: {
 
 This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP. The styles.scss is in a folder named scss in the theme folder and it compiles to styles.css in the CSS folder as well as a minified version using CSSNano.
 
+### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 const postcssNested = require('postcss-nested');
@@ -625,6 +626,30 @@ module.exports = {
     },
   },
 };
+```
+
+### `scss/styles.scss`
+```scss
+@tailwind base; /* Preflight will be injected here */
+
+@tailwind components;
+
+@tailwind utilities;
+
+/* This is autoprefixed for different browsers */
+.foo {
+  background-color: var(--color__cta--darker);
+  user-select: none;
+}
+
+/* Nested rules are expanded */
+.bar {
+  color: red;
+  & > .baz {
+    color: blue;
+  }
+}
+
 ```
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
