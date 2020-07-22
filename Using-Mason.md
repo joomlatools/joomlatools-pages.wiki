@@ -572,14 +572,25 @@ watch: {
 
 This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple PostCSS plugins. The server is using MAMP. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
 
+This process runs in two steps:
+
+1. Compile SCSS using `await mason.sass.compileFolder('scss', 'postcss', {...`
+2. Process CSS  using `await mason.css.processFolder('postcss', 'css', { ...`
+
+For easy debugging we are using three folders:
+
+1. `scss`: contains the scss source files
+2. `postcss`: contains the compiled source files after sass compilation
+3. `css`: contains the processes css files after postcss processing
+
 ### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 const postcssNested = require('postcss-nested');
 
 async function css() {
-  await mason.sass.compileFolder('scss', 'css', {});
-  await mason.css.processFolder('css', 'css', {
+  await mason.sass.compileFolder('scss', 'postcss', {});
+  await mason.css.processFolder('postcss', 'css', {
     tailwind: {},
     postcssPresetEnv: {
         stage: 3,
@@ -651,5 +662,31 @@ module.exports = {
 }
 
 ```
+
+### `postcss/styles.css` 
+
+The following is the output is the result after sass compilation
+
+````
+@tailwind base;
+/* Preflight will be injected here */
+@tailwind components;
+@tailwind utilities;
+/* This is autoprefixed for different browsers */
+.foo {
+  background-color: var(--color__cta--darker);
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+}
+/* Nested rules are expanded */
+.bar {
+  color: red;
+}
+.bar > .baz {
+  color: blue;
+}
+````
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
