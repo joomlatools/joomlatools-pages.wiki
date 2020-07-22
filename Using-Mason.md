@@ -26,7 +26,7 @@
   - [How does it work?](#how-does-it-work-1)
   - [Configuration](#configuration-8) 
 - [Examples](#examples)
-  - [SCSS & PostCSS with Plugins](#scss-and-postcss)
+  - [SCSS & PostCSS](#scss-and-postcss)
 
 # Mason
 
