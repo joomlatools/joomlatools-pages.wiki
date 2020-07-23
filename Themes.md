@@ -83,11 +83,23 @@ Theme assets can very easily be included in your site using the `theme://` url a
 ````html
 <script src="theme://js/scripts.js"></script>
 ````
+
+Note: When adding scripts into layouts, they *must* be loaded into the body, not the head. If the <kthml:script> tag is present in the head of the layout it will collate scripts from the body of both layouts and pages.
+
+
 #### Stylesheet
 
 ````html
 <link href="theme://css/styles.css" rel="stylesheet" />
 ````
+
+Note: When adding stylesheets to layouts there are a couple of rules and constraints if adding them into the head of the layout:
+
+1. Internal stylesheets can be loaded using <khtml:style>
+2. External stylesheets *cannot* be loaded using <khtml:style> and must instead be loaded using the standard <link> tag
+
+Additionally, stylesheets loaded via khtml:style will be loaded first in the page ahead of <link> stylesheets.
+
 #### Image
 
 ````html
