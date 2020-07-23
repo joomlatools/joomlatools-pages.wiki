@@ -581,7 +581,7 @@ This process runs in two steps:
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
-async function css() {
+async function compile() {
   await mason.sass.compileFolder('scss', 'css', {});
   await mason.css.processFolder('css', 'css', {
     tailwind: {},
