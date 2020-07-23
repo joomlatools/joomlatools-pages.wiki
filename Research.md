@@ -10,6 +10,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Ajax Navigation](#7-ajax-navigation)
 - [Graph QL](#8-graph-ql)
 - [Cloud Database](#9-cloud-database)
+- [Javascript libraries](#10-javascript-libraries)
 
 ## 1. Web Scraping
 
@@ -262,3 +263,11 @@ Request replay:
 - https://steinhq.com/
 - https://sheetui.com/
 - https://thinkbold.io/
+
+## 10. Javascript libraries
+
+### Sliders
+
+- https://glidejs.com/
+- https://splidejs.com/
+- https://swiperjs.com/
