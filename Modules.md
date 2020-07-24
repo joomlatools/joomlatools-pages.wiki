@@ -67,7 +67,7 @@ _Note:_ If the modules position has its own style defined the module style will 
 Module parameters can be defined as custom attributes, for example:
 
 ````html
-<ktml:module position="sidebar" name="menu" title="Side Menu" class="sidemenu" startlevel="1" endlevel="3">
+<ktml:module position="sidebar" name="menu" title="Side Menut" params="<?= json(['startlevel' => 1, 'endlevel' => 3, 'menutype' => 'mainmenu'], true); ?>">
 ````
 
 ## Defining module positions 
