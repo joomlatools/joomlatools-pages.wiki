@@ -40,7 +40,17 @@ where `[position]` is the name of the position and `[name]` is the module name t
 
 ### Specifying Parameters
 
-The `<ktml:module>` syntax allows you to define additional module parameters as xml-style attributes. 
+The `<ktml:module>` syntax allows you to define additional module attributes as xml-style attributes.
+
+#### Title
+
+The module title can be defined using the `title` attribute
+
+For example:
+
+````html
+<ktml:module position="[position]" name="[module]" title="[My Module Tile]">
+````
 
 #### Prepend
 
