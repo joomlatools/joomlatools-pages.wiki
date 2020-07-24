@@ -62,7 +62,7 @@ Style can be a comma-separated list of different chromes, the module will be wra
 
 _Note:_ If the modules position has its own style defined the module style will override this for this specific module.
 
-#### Custom
+#### Params
 
 Module parameters can be defined by passing a json string to the `params` attribute, for example:
 
