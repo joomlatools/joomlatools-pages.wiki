@@ -14,7 +14,7 @@ Pages can create custom module positions, allowing you to dynamically inject con
 
 ## Injecting in a module position
 
-You can either create a "virtual" module and inject the content into the position you specify, or you can define a module name (which needs to exist in Joomla) and instantiate the module. The position to inject in can either be a position defined by your template or a [custom position](#defining-module-positions).
+You can either create a "virtual" module and inject the content into the position you specify, or you can instantiate any installed module. The position to inject in can either be a position defined by your template or a [custom position](#defining-module-positions).
 
 ### Creating a virtual module
 
