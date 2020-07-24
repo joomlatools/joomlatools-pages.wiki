@@ -44,9 +44,7 @@ The `<ktml:module>` syntax allows you to define additional module attributes as 
 
 #### Title
 
-The module title can be defined using the `title` attribute
-
-For example:
+The module title can be defined using the `title` attribute. For example:
 
 ````html
 <ktml:module position="[position]" name="[module]" title="[My Module Tile]">
