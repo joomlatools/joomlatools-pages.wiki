@@ -130,9 +130,18 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 
 #### Block based editor
 
-- https://editorjs.io/
 - https://www.drupal.org/project/gutenberg
 - https://imperavi.com/article/
+
+#### Content editable
+
+- https://editorjs.io/
+- https://ckeditor.com/docs/ckeditor5/latest/examples/builds/inline-editor.html
+- https://github.com/livingdocsIO/editable.js
+- https://github.com/basecamp/trix
+- https://getcontenttools.com/
+- https://imperavi.com/redactor/
+- https://quilljs.com/
 
 ## 5. Headless CMS
 
