@@ -47,6 +47,7 @@
 - https://api.adviceslip.com/
 - https://developers.giphy.com/
 - https://deckofcardsapi.com/
+- https://picsum.photos/
 
 ### Guidelines
 
