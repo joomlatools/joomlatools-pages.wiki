@@ -572,19 +572,13 @@ watch: {
 
 This example is created to run from the theme directory in Pages. It uses SCSS and PostCSS with a couple of PostCSS plugins. The `theme/scss/styles.scss` compiles to `theme/css/styles.css` as well as to `theme/css/styles.min.css` a minified version using CSSNano.
 
-This process runs in two steps:
-
-1. Compile SCSS using `await mason.sass.compileFolder('scss', 'css', {...`
-2. Process CSS  using `await mason.css.processFolder('css', 'css', { ...`
-
 ### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
 async function compile() {
-  await mason.sass.compileFolder('scss', 'css', {});
-  await mason.css.processFolder('css', 'css', {
-    tailwind: {},
+  await mason.css.processFolder('scss', 'css', {
+    sass: true,
     postcssPresetEnv: {
         stage: 3,
         features: {
