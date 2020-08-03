@@ -474,7 +474,41 @@ body {
 
 ## Configuration
 
-Mason comes bundled with [dart-sass](https://www.npmjs.com/package/dart-sass), a Sass compiler for JavaScript. Here is how you would use it in your `mason.js` file:
+Mason comes bundled with [dart-sass](https://www.npmjs.com/package/dart-sass), a Sass compiler for JavaScript.
+
+### SASS with PostCSS
+
+You can compile your scss to css as a first step before processing it further with PostCSS. Here is how you would use it in your `mason.js` file:
+
+### `mason.js`
+```javascript
+const mason = require('@joomlatools/mason-tools-v1');
+
+async function postcss() {
+  await mason.css.processFolder('scss', 'css', {
+    sass: true,
+  });
+}
+
+module.exports = {
+  version: '1.0',
+  tasks: {
+    compile,
+    watch: {
+      path: ['.'],
+      callback: async (path) => {
+        if (path.endsWith('.scss')) {
+          await postcss();
+        }
+      },
+    },
+  },
+};
+```
+
+### SASS only 
+
+You can also use Mason to compile your scss to css without further processing by PostCSS. Here is how you would use it in your `mason.js` file:
 
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
@@ -488,7 +522,6 @@ module.exports = {
   version: '1.0',
   tasks: {
     sass,
-    bs,
     watch: {
       path: ['.'],
       callback: async (path) => {
@@ -576,7 +609,7 @@ This example is created to run from the theme directory in Pages. It uses SCSS a
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
-async function compile() {
+async function postcss() {
   await mason.css.processFolder('scss', 'css', {
     sass: true,
     postcssPresetEnv: {
@@ -595,7 +628,7 @@ async function compile() {
   });
 }
 
-async function bs() {
+async function sync() {
   mason.browserSync({
     watch: true,
     server: {
@@ -609,12 +642,12 @@ module.exports = {
   version: '1.0',
   tasks: {
     compile,
-    bs,
+    sync,
     watch: {
       path: ['.'],
       callback: async (path) => {
         if (path.endsWith('.scss')) {
-          await css();
+          await postcss();
         }
       },
     },
