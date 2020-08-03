@@ -480,7 +480,6 @@ Mason comes bundled with [dart-sass](https://www.npmjs.com/package/dart-sass), a
 
 You can compile your scss to css as a first step before processing it further with PostCSS. Here is how you would use it in your `mason.js` file:
 
-### `mason.js`
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
