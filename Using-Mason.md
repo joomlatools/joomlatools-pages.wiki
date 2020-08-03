@@ -34,7 +34,7 @@ We believe [task runners](https://www.smashingmagazine.com/2016/06/harness-machi
 
 While Mason comes with many helpers for common tasks, in the end you write pure Javascript code to perform your tasks depending on your needs through the `mason.js` file. 
 
-> A build process is a sequence of tasks, usually automated, that you run each time that you want to deploy a new release of your application. cssnano fits into this build process as a tool that should be run on your development CSS, and in turn will create compressed production assets. These are then uploaded to your production server or CDN.
+> A build process is a sequence of tasks, usually automated, that you run each time that you want to deploy a new release of your application. Mason fits into this build process as a tool that should be run on your development CSS, and in turn will create compressed production assets. These are then uploaded to your production server or CDN.
 
 ## Features
 
