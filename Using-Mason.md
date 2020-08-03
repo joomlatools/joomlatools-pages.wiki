@@ -65,11 +65,11 @@ Copy the following into `/joomlatools-pages/theme/mason.js`
 ```js
 const mason = require('@joomlatools/mason-tools-v1');
 
-async function css() {
+async function postcss() {
   await mason.css.process(`css/input.css`, `css/output.css`, {});
 }
 
-async function bs() {
+async function sync() {
   mason.browserSync({
     watch: true,
     server: {
@@ -82,13 +82,13 @@ async function bs() {
 module.exports = {
   version: '1.0',
   tasks: {
-    css,
-    bs,
+    postcss,
+    sync,
     watch: {
       path: ['.'],
       callback: async (path) => {
         if (path.endsWith('css/input.css')) {
-          await css();
+          await postcss();
         }
       },
     },
