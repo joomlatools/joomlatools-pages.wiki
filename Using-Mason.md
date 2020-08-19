@@ -484,7 +484,7 @@ You can compile your scss to css as a first step before processing it further wi
 const mason = require('@joomlatools/mason-tools-v1');
 
 async function postcss() {
-  await mason.css.processFolder('scss', 'css', {
+  await mason.css.process('scss', 'css', {
     sass: true,
   });
 }
@@ -609,7 +609,7 @@ This example is created to run from the theme directory in Pages. It uses SCSS a
 const mason = require('@joomlatools/mason-tools-v1');
 
 async function postcss() {
-  await mason.css.processFolder('scss', 'css', {
+  await mason.css.process('scss', 'css', {
     sass: true,
     postcssPresetEnv: {
         stage: 3,
