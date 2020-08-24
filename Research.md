@@ -27,6 +27,7 @@ Allow importing of content from other sites through a web scraper.
 - https://www.parsehub.com/
 - https://apify.com/
 - https://www.diffbot.com/
+- https://scraperbox.com/
 
 ### Other
 
