@@ -608,7 +608,7 @@ This example is created to run from the theme directory in Pages. It uses SCSS a
 ```javascript
 const mason = require('@joomlatools/mason-tools-v1');
 
-async function postcss() {
+async function css() {
   await mason.css.process('scss', 'css', {
     sass: true,
     postcssPresetEnv: {
@@ -640,13 +640,13 @@ async function sync() {
 module.exports = {
   version: '1.0',
   tasks: {
-    compile,
+    css,
     sync,
     watch: {
       path: ['.'],
       callback: async (path) => {
         if (path.endsWith('.scss')) {
-          await postcss();
+          await css();
         }
       },
     },
