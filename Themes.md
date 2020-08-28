@@ -128,4 +128,4 @@ See also: [Themes > Using Mason](https://github.com/joomlatools/joomlatools-page
 
 ##
 
-[Previous: Redirect](https://github.com/joomlatools/joomlatools-pages/wiki/Redirect) | [Next: Using Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Using-Mason)
+[Previous: Redirect](https://github.com/joomlatools/joomlatools-pages/wiki/Redirect) | [Next: Mason](https://github.com/joomlatools/joomlatools-pages/wiki/Mason)
