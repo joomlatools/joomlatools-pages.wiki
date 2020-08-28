@@ -4,10 +4,10 @@
 * [[Getting Started]]
     * [[Installation]]
     * [[Quick Start]]
-    * [[Developer Joy]]
     * [[Features]]
 
 * Core Concepts
+    * [[Developer Joy]]
     * [[Principles]]
     * [[Folder Structure]]
     * [[Request Cycle]]
