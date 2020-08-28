@@ -103,4 +103,4 @@ Learn info: [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pul
 
 ##
 
-[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick Start) | [Next: Developer Joy](https://github.com/joomlatools/joomlatools-pages/wiki/Developer-Joy)
+[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Developer Joy](https://github.com/joomlatools/joomlatools-pages/wiki/Developer-Joy)
