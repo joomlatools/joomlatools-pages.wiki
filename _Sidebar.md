@@ -40,7 +40,7 @@
     * [[Redirects]]
 
 * [[Themes]]
-    * [[Using Mason]]
+    * [[Mason]]
 
 * [[Configuration]]
 * Advanced
