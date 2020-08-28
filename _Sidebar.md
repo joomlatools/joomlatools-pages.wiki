@@ -5,11 +5,12 @@
     * [[Installation]]
     * [[Quick Start]]
     * [[Developer Joy]]
-    * Core Concepts
-         * [[Principles]]
-         * [[Folder Structure]]
-         * [[Request Cycle]]
     * [[Features]]
+
+* Core Concepts
+    * [[Principles]]
+    * [[Folder Structure]]
+    * [[Request Cycle]]
 
 * [[Page]]
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
