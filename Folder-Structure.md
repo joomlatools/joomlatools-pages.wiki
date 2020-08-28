@@ -108,4 +108,4 @@ See also: [Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/
 
 ##
 
-[Previous: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles) | [Next: Features](https://github.com/joomlatools/joomlatools-pages/wiki/Features)
+[Previous: Principles](https://github.com/joomlatools/joomlatools-pages/wiki/Principles) | [Next: Request Cycle](https://github.com/joomlatools/joomlatools-pages/wiki/Request-Cycle)
