@@ -82,13 +82,13 @@ async function sync() {
 module.exports = {
   version: '1.0',
   tasks: {
-    postcss,
+    css,
     sync,
     watch: {
       path: ['.'],
       callback: async (path) => {
         if (path.endsWith('css/input.css')) {
-          await postcss();
+          await css();
         }
       },
     },
