@@ -65,7 +65,7 @@ Copy the following into `/joomlatools-pages/theme/mason.js`
 ```js
 const mason = require('@joomlatools/mason-tools-v1');
 
-async function postcss() {
+async function css() {
   await mason.css.process(`css/input.css`, `css/output.css`, {});
 }
 
