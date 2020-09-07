@@ -11,6 +11,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Graph QL](#8-graph-ql)
 - [Cloud Database](#9-cloud-database)
 - [Javascript libraries](#10-javascript-libraries)
+- [Image Transformations](#11-image-transformations)
 
 ## 1. Web Scraping
 
@@ -281,3 +282,20 @@ Request replay:
 - https://glidejs.com/
 - https://splidejs.com/
 - https://swiperjs.com/
+
+## 11. Image Transformations
+
+### SAAS
+
+- https://imagekit.io/ (free plan)
+- https://www.blitline.com/ (free plan)
+- https://imgix.com
+- https://cloudinary.com/
+
+### Libraries
+
+- https://imgproxy.net/
+- https://sharp.pixelplumbing.com/
+- https://github.com/libvips/libvips
+- https://github.com/h2non/imaginary
+- https://github.com/thumbor/thumbor
