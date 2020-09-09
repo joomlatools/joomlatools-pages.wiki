@@ -1,11 +1,22 @@
 
 #### Table of contents
+- [Web](#web)
 - [HTTP](#http)
 - [Performance](#performance)
 - [SEO](#seo) 
 - [PWA](#pwa) 
 - [Browsers](#browsers)
 - [Accessibility](#accessibility)
+
+# Web
+
+- [HTTPArchive](https://httparchive.org)
+- [State of the Web](https://httparchive.org/reports)
+
+## Web Almanac
+
+- [2019](https://almanac.httparchive.org/en/2019/)
+- [2020](https://almanac.httparchive.org/en/2020/)
 
 # HTTP 
 
