@@ -282,6 +282,7 @@ Request replay:
 - https://glidejs.com/
 - https://splidejs.com/
 - https://swiperjs.com/
+- http://ganlanyuan.github.io/tiny-slider/
 
 ## 11. Image Transformations
 
