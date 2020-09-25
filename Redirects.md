@@ -27,7 +27,7 @@ redirect: path/to/page
 In the configuration redirects can be configured using the `redirects` setting and uses the format: `array('/path' => '/target')`. The target can be both an internal path, or an external URL.
 
 ````php
-'redirects' => 
+'redirects' => [
    '/path/to/foo' => '/path/to/other/foo'  //internal
    '/path/to/bar' => 'https://example.com/path/to/bar' //external  
 ]
@@ -40,13 +40,13 @@ A path and/or target can be dynamic in which case named path arguments will be r
 *Example:* 
 
 ````php
-'redirects' => 
+'redirects' => [
   '/oldblog/[digit:year]' => '/newblog/[:year]' //internal
 ]
 ````
 
 ````php
-'redirects' => 
+'redirects' => [
   '/oldblog/[digit:year]' => 'https://example.com/newblog/[:year]' //external
 ]
 ````
