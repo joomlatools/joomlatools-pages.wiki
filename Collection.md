@@ -112,7 +112,7 @@ A collection can be searched using the `search` state. The state value needs to 
 
 Example:
 ```
-collection('pages', ['search' => 'published:1']);
+collection('pages', ['search' => 'title:foo']);
 ```
 
 ## The collection() function
