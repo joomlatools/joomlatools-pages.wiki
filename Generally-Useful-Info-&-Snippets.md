@@ -13,7 +13,9 @@ It also gives you the option of making font-loading a 'not-required', allowing u
 3. Decide whether you need to support older browsers, or just modern browsers (reducing the amount of font-faces that are going to be loaded)
 4. Load the fonts asynchronously using the technique in the Go Make Things link below
 5. Make sure you have 'font-display: swap' defined in css file - this will allow the font to be swapped after loading.
-6. Change the css to make the css file that includes the font-face lazy load
+6. Include the font-face css via a lazy-loading technique:
+
+`<link rel="stylesheet" href="theme://css/fonts.css" media="print" onload="this.media='all'; this.onload=null;" />`
 
 The end result is:
 * The font is lazy loaded
