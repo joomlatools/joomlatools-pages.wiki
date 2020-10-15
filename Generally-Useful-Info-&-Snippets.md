@@ -1,0 +1,29 @@
+## Font Loading
+
+While it's still possible to load fonts remotely directly from Google, there are several benefits in loading fonts locally into the project.
+
+Primarily, it saves you an additional DNS request, and prevents Google from additional tracking.
+
+It also gives you the option of making font-loading a 'not-required', allowing users on slow connections to fall back to system defaults when necessary.
+
+### Steps to include fonts locally
+
+1. Use https://google-webfonts-helper.herokuapp.com/fonts to find the required fonts
+2. Select only the glyphs required (more fonts = larger download for the user)
+3. Decide whether you need to support older browsers, or just modern browsers (reducing the amount of font-faces that are going to be loaded)
+4. Load the fonts asynchronously using the technique in the Go Make Things link below
+5. Make sure you have 'font-display: swap' defined in css file - this will allow the font to be swapped after loading.
+6. Change the css to make the css file that includes the font-face lazy load
+
+The end result is:
+* The font is lazy loaded
+* The browser will use the default font defined in css initially
+* The browser will then swap to the preferred font when it's loaded
+
+The upside is that text will be visible immediately, the downside is you may see the font-face swap when it loads.
+
+
+### More info:
+https://gomakethings.com/how-to-load-css-asynchronously/
+https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
+http://ampsoft.net/webdesign-l/WindowsMacFonts.html
