@@ -53,6 +53,7 @@
      * [Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
      * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
      * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
+     * [Useful Snippets] (https://github.com/joomlatools/joomlatools-pages/wiki/Generally-Useful-Info-&-Snippets)
  
    
 * [[Resources]]
