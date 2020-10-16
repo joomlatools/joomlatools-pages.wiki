@@ -38,17 +38,19 @@ If you'd like to replace the default 'font-sans' and 'font-serif' with fonts of 
 
 After the first line of the [default Mason config](https://github.com/joomlatools/joomlatools-pages/wiki/Mason) that defines the mason constant, add this line:
 
-`const defaultTheme = require("tailwindcss/defaultTheme");`
+```const defaultTheme = require("tailwindcss/defaultTheme");```
 
 This gives you access to the default Tailwind theme variables.
 
 In the [Tailwind section of your Mason config file](https://github.com/joomlatools/joomlatools-pages/wiki/Mason#tailwind) you need to add to the 'extend' section:
 
-```extend: {
+```
+extend: {
   fontFamily: {
     sans: ["Roboto", ...defaultTheme.fontFamily.sans],
     serif: ["Roboto\ Slab", ...defaultTheme.fontFamily.sans]
   }
-}```
+}
+```
 
 This will then use the fonts you've selected as the defaults for the theme.
