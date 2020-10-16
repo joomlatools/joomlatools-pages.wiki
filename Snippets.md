@@ -30,3 +30,25 @@ The upside is that text will be visible immediately, the downside is you may see
 - https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
 - http://ampsoft.net/webdesign-l/WindowsMacFonts.html
 - https://www.cssfontstack.com/
+
+## Tailwind
+### Using custom fonts in Tailwind with Mason
+
+If you'd like to replace the default 'font-sans' and 'font-serif' with fonts of your own choice, there's two things you need to add to your Mason config.
+
+After the first line of the [default Mason config](https://github.com/joomlatools/joomlatools-pages/wiki/Mason) that defines the mason constant, add this line:
+
+`const defaultTheme = require("tailwindcss/defaultTheme");`
+
+This gives you access to the default Tailwind theme variables.
+
+In the [Tailwind section of your Mason config file](https://github.com/joomlatools/joomlatools-pages/wiki/Mason#tailwind) you need to add to the 'extend' section:
+
+`extend: {
+  fontFamily: {
+    sans: ["Roboto", ...defaultTheme.fontFamily.sans],
+    serif: ["Roboto\ Slab", ...defaultTheme.fontFamily.sans]
+  }
+}`
+
+This will then use the fonts you've selected as the defaults for the theme.
