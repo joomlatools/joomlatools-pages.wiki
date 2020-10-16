@@ -44,11 +44,11 @@ This gives you access to the default Tailwind theme variables.
 
 In the [Tailwind section of your Mason config file](https://github.com/joomlatools/joomlatools-pages/wiki/Mason#tailwind) you need to add to the 'extend' section:
 
-`extend: {
+```extend: {
   fontFamily: {
     sans: ["Roboto", ...defaultTheme.fontFamily.sans],
     serif: ["Roboto\ Slab", ...defaultTheme.fontFamily.sans]
   }
-}`
+}```
 
 This will then use the fonts you've selected as the defaults for the theme.
