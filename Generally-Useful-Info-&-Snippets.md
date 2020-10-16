@@ -26,6 +26,7 @@ The upside is that text will be visible immediately, the downside is you may see
 
 
 ### More info:
-https://gomakethings.com/how-to-load-css-asynchronously/
-https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
-http://ampsoft.net/webdesign-l/WindowsMacFonts.html
+- https://gomakethings.com/how-to-load-css-asynchronously/
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
+- http://ampsoft.net/webdesign-l/WindowsMacFonts.html
+- https://www.cssfontstack.com/
