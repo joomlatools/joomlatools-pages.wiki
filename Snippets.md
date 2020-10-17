@@ -54,3 +54,5 @@ extend: {
 ```
 
 This will then use the fonts you've selected as the defaults for the theme.
+
+More info & other methods: https://www.tailwindtoolbox.com/guides/adding-fonts-to-tailwind-css
