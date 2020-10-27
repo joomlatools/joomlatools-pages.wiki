@@ -5,6 +5,7 @@
     - [Installation](#installation)
     - [Configuration](#configuration)
     - [Running mason](#running-mason)
+    - [Upgrading mason](#upgrading-mason)
 - [PostCSS](#postcss)
    - [Configuration](#configuration-1)
    - [Tailwind](#tailwind)
@@ -164,6 +165,19 @@ $ mason
   ✔ Running css…
   ⠙ Watching for changes…
 ``` 
+
+## Upgrading Mason
+You can upgrade Mason to the latest version with the following commands:
+
+```shell script
+brew upgrade joomlatools/mason/mason
+```
+
+or
+
+```shell script
+npm update -g @joomlatools/mason
+```
 
 # PostCSS
 
