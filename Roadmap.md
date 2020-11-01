@@ -14,6 +14,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
+- v0.19: [Static Caching and Cache Revalidation](https://github.com/joomlatools/joomlatools-pages/issues/448)
 - v0.18: [Caching and Performance](https://github.com/joomlatools/joomlatools-pages/issues/384)
 - v0.17: [Import html and filtering](https://github.com/joomlatools/joomlatools-pages/issues/276)
 - v0.16: [Editable collections and caching](https://github.com/joomlatools/joomlatools-pages/issues/219)
