@@ -144,6 +144,8 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://getcontenttools.com/
 - https://imperavi.com/redactor/
 - https://quilljs.com/
+- https://github.com/ianstormtaylor/slate
+
 
 ## 5. Headless CMS
 
