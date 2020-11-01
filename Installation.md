@@ -21,7 +21,7 @@ This is the default and recommended installation procedure and is intended for w
 
 Or 
 
-1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.18.1.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.18.1/com_pages_v0.18.1.zip) 
+1. Use the `Install from URL` feature, copy/paste the following url: [com_pages_v0.19.0.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.0/com_pages_v0.19.0.zip) 
 
 ## Installing with Composer
 
