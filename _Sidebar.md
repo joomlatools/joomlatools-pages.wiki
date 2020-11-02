@@ -56,6 +56,6 @@
      * [[Snippets]]
  
    
-* [[Resources]]
+* [[Reading]]
 * [[Research]]
 * [[Inspiration]]
