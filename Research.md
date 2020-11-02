@@ -96,6 +96,12 @@
 
 - [Perf/Tools](https://perf.rocks/tools/)
 
+## Response Times
+
+- [Response Times: The 3 Important Limits](https://www.nngroup.com/articles/response-times-3-important-limits/)
+- [Website Response Times](https://www.nngroup.com/articles/website-response-times/)
+- [Perceived Performance](https://www.mediawiki.org/wiki/Wikimedia_Performance_Team/Perceived_Performance)
+
 # SEO 
 
 - [Google Ranking Factors](https://backlinko.com/google-ranking-factors)
