@@ -57,5 +57,5 @@
  
    
 * [[Reading]]
-* [[Research]]
+* [[Resources]]
 * [[Inspiration]]
