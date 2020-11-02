@@ -286,6 +286,12 @@ Request replay:
 - https://swiperjs.com/
 - http://ganlanyuan.github.io/tiny-slider/
 
+### Image Cropping
+
+- https://github.com/jwagner/smartcrop.js/
+- http://jonom.github.io/jquery-focuspoint/
+- https://responsifyjs.space/
+
 ## 11. Image Transformations
 
 ### SAAS
