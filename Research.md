@@ -292,6 +292,11 @@ Request replay:
 - http://jonom.github.io/jquery-focuspoint/
 - https://responsifyjs.space/
 
+### Isotope
+
+- https://isotope.metafizzy.co/
+- https://www.kunkalabs.com/mixitup/
+
 ## 11. Image Transformations
 
 ### SAAS
