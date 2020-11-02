@@ -79,6 +79,7 @@
 - [Preload, prefetch and other link tags](https://3perf.com/blog/link-rels)
 - [Web Speed Report](https://frontpagedata.com/projects/backlinko/pagespeed/Analysis_final.html#which-content-management-systems-cms-have-the-best-performance)
 - [RWD Site Performance](http://filamentgroup.com/lab/performance-rwd.html)
+- [WPO Stats](https://wpostats.com/)
 
 ## Images
 
