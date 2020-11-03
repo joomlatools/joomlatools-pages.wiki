@@ -137,6 +137,7 @@
 ## Technical
 
 - [How the Browser Pre-loader Makes Pages Load Faster](https://andydavies.me/blog/2013/10/22/how-the-browser-pre-loader-makes-pages-load-faster/)
+- [The Critical Request](https://calibreapp.com/blog/critical-request)
 
 ##
 
