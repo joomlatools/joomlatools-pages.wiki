@@ -134,6 +134,10 @@
 
 - [HTML5 Doctor](http://html5doctor.com/)
 
+## Technical
+
+- [How the Browser Pre-loader Makes Pages Load Faster](https://andydavies.me/blog/2013/10/22/how-the-browser-pre-loader-makes-pages-load-faster/)
+
 ##
 
 [Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms) | [Next: Research](https://github.com/joomlatools/joomlatools-pages/wiki/Research)
