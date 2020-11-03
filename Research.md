@@ -117,7 +117,7 @@
 # Architecture
 
 - [Web Framework](https://en.wikipedia.org/wiki/Web_framework)
-- [Design of the Web] and (http://www.tbray.org/ongoing/When/200x/2007/07/31/Design-for-the-Web)
+- [Design of the Web](http://www.tbray.org/ongoing/When/200x/2007/07/31/Design-for-the-Web)
 
 # PWA
 
