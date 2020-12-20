@@ -727,3 +727,20 @@ The resulting output is 60kb of css, too much to provide here. To check the resu
 
 
 [Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
+
+## NOTES
+### Mason & Node Modules
+Mason is not limited to node modules that are included in Mason by default. You can install node modules locally and require them - Mason will check your working directory, then traverse the path tree all the way back up to root, so you can put the modules anywhere in that working dir, or any of its parents.
+
+EXAMPLE:
+
+`paths: [
+    '/Users/johan/Workspace/mason/node_modules',
+    '/Users/johan/Workspace/node_modules',
+    '/Users/johan/node_modules',
+    '/Users/node_modules',
+    '/node_modules',
+    '/snapshot/mason/node_modules'
+  ]`
+
+Mason will use local version of modules instead of default Mason modules, if install. A good example would be installing a newer version of Tailwind to the local node_modules than is currently available in Mason.
