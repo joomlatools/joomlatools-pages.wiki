@@ -263,6 +263,8 @@ Request replay:
 - https://apisentris.com/
 - https://www.yugabyte.com/
 - https://supabase.io/ (offers db notifications)
+- https://baserow.io/
+- https://www.dropbase.io/
 
 ### Spreadsheets
 
