@@ -184,8 +184,9 @@ npm update -g @joomlatools/mason
 
 Mason is not limited to node modules that are included by default. You can install any node modules locally and require them - Mason will check your working directory, then traverse the path tree all the way back up to root, so you can put the modules anywhere in that working dir, or any of its parents.
 
-EXAMPLE:
+The directory lookup tree looks as follows:
 
+```js
 `paths: [
     '~/[path]/[to]/node_modules',
     '~/[path]/node_modules',
@@ -194,7 +195,7 @@ EXAMPLE:
     '/node_modules',
     '/snapshot/mason/node_modules'
   ]`
-
+````
 Mason will use local version of modules instead of default Mason modules, if installed. A good example would be installing a newer version of Tailwind to the local node_modules then is currently available in Mason.
 
 # PostCSS
