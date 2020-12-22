@@ -38,6 +38,8 @@ A lot! Joomlatools Pages is more than just a page generator, Pages:
 
 - ... has advanced support for [HTTP caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching), with out-of-the-box support for CDN' and build in support for [static caching](https://github.com/joomlatools/joomlatools-pages/issues/389) through Apache or Nginx.
 
+- ... reduces pages transition time in the Browser by [prefetching pages in the background](https://github.com/joomlatools/joomlatools-pages/pull/285) either right before the user clicks on a link, or when a link becomes visible in the viewport. 
+
 - ... has a completely re-built [routing system](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) to create internal links and handle both internal and external redirects.
 
 - ... comes with [multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) and [multilingual](https://github.com/joomlatools/joomlatools-pages/wiki/Routes#show-the-same-page-for-english-french-and-german) making it super easy to create different micro-sites, landing pages squeeze pages in multiple languages with a single Joomla installation! 
