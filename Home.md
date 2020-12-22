@@ -36,7 +36,7 @@ A lot! Joomlatools Pages is more than just a page generator, Pages:
 
 - ... cures module-itis with a new mechanism for template overrides that lets you [decorate the output in any component](https://github.com/joomlatools/joomlatools-pages/wiki/Decoration), on one or more Joomla pages, allowing to add modules or other content around the component's output.
 
-- ... has advanced support for [HTTP caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching), with out-of-the-box support for CDN' and build in support for [static caching](https://github.com/joomlatools/joomlatools-pages/issues/389) and pass routing to Apache or Nginx with reverse proxying.
+- ... has advanced support for [HTTP caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#3-http-caching), with out-of-the-box support for CDN' and build in support for [static caching](https://github.com/joomlatools/joomlatools-pages/issues/389) through Apache or Nginx.
 
 - ... has a completely re-built [routing system](https://github.com/joomlatools/joomlatools-pages/wiki/Routes) to create internal links and handle both internal and external redirects.
 
