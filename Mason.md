@@ -182,7 +182,7 @@ npm update -g @joomlatools/mason
 
 ## Extending Mason
 
-Mason is not limited to node modules that are included by default. You can install any node modules locally and require them - Mason will check your working directory, then traverse the path tree all the way back up to root, so you can put the modules anywhere in that working dir, or any of its parents.
+Mason is not limited to node modules that are included by default. You can install any node modules locally and require them - Mason will check your working directory (`~/[path]/[to]/mason.js`), then traverse the path tree all the way back up to root, so you can put the modules anywhere in that working dir, or any of its parents.
 
 The directory lookup tree looks as follows:
 
