@@ -327,10 +327,6 @@ postcssPresetEnv: {
 }; 
 ```
 
-## Troubleshooting
-
-If when running `$ mason` you encounter the following error: `Error: Expected an opening square bracket`, add (and uncomment) the `focus-within-pseudo-class` feature above.
-
 #### Browsers
 
 This is a standard [Browserlist](https://browserl.ist/) config that is being used by various tools and plugins like Autoprefixer.
@@ -342,7 +338,8 @@ postcssPresetEnv: {
    browsers: "last 2 versions",
    stage: 3,
       features: {
-        "nesting-rules": true
+        "nesting-rules": true,
+        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false
       }
 }; 
 ```
@@ -353,6 +350,10 @@ These several options are more than enough to get you started with using `postcs
 
 - https://github.com/csstools/postcss-preset-env
 - https://preset-env.cssdb.org/
+
+### Troubleshooting
+
+If when running `$ mason` you encounter the following error: `Error: Expected an opening square bracket`, add (and uncomment) the `focus-within-pseudo-class` feature above.
 
 ## Autoprefixer
 
