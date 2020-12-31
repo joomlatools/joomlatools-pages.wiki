@@ -121,16 +121,16 @@ You can adjust the configuration for each step by passing the third options para
 await mason.css.process(`css/input.css`, `css/output.css`, {
   tailwind: {
     purge: {
-        enabled: true,
-        content: [
-            '../**/*.html.php',
-        ],
-        options: {
-            whitelist: [
-                'white-listed-class',
-                'another-white-listed-class',
-            ]
-        },
+      enabled: true,
+      content: [
+        '../**/*.html.php',
+      ],
+      options: {
+        whitelist: [
+          'white-listed-class',
+          'another-white-listed-class',
+        ]
+      },
     },
     theme: {
       screens: {
