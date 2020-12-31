@@ -120,6 +120,18 @@ You can adjust the configuration for each step by passing the third options para
 ```javascript
 await mason.css.process(`css/input.css`, `css/output.css`, {
   tailwind: {
+    purge: {
+        enabled: true,
+        content: [
+            '../**/*.html.php',
+        ],
+        options: {
+            whitelist: [
+                'white-listed-class',
+                'another-white-listed-class',
+            ]
+        },
+    },
     theme: {
       screens: {
         sm: '640px',
@@ -135,7 +147,10 @@ await mason.css.process(`css/input.css`, `css/output.css`, {
 
   postcssPresetEnv: {
     stage: 2, // default is 2 (A Working Draft championed by a W3C Working Group.)
-    autoprefixer: { cascade: true }
+    autoprefixer: { cascade: true },
+    features: {
+        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false - See troubleshooting below
+    },
   }, 
 
   postcssImport: {
@@ -216,6 +231,18 @@ Because Tailwind is a framework for building bespoke user interfaces, it has bee
 
 ```js
 tailwind: {
+  purge: {
+    enabled: true,
+    content: [
+      '../**/*.html.php',
+    ],
+    options: {
+      whitelist: [
+        'white-listed-class',
+        'another-white-listed-class',
+      ]
+    },
+  },
   theme: {
     fontFamily: {
       display: ['Gilroy', 'sans-serif'],
@@ -293,11 +320,16 @@ In the following example we use all `stage 3+` features and we include nesting-r
 postcssPresetEnv: {
    stage: 3,
       features: {
-        "nesting-rules": true
+        "nesting-rules": true,
+        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false
       }
   }
 }; 
 ```
+
+## Troubleshooting
+
+If when running `$ mason` you encounter the following error: `Error: Expected an opening square bracket`, add (and uncomment) the `focus-within-pseudo-class` feature above.
 
 #### Browsers
 
