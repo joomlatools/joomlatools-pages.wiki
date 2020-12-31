@@ -11,7 +11,7 @@
    - [Configuration](#configuration-1)
    - [Tailwind](#tailwind)
         - [Configuration](#configuration-2)
-   - [Postcss Present Env](#postcss-present-env)
+   - [Postcss Preset Env](#postcss-preset-env)
         - [Configuration](#configuration-3)
    - [Autoprefixer](#autoprefixer)
         - [Configuration](#configuration-4)
