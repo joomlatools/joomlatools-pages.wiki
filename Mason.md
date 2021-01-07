@@ -10,6 +10,7 @@
 - [PostCSS](#postcss)
    - [Configuration](#configuration-1)
    - [Tailwind](#tailwind)
+        - [Importing Tailwind plugins](#importing-tailwind-plugins)
         - [Configuration](#configuration-2)
    - [Postcss Preset Env](#postcss-preset-env)
         - [Configuration](#configuration-3)
@@ -141,7 +142,11 @@ await mason.css.process(`css/input.css`, `css/output.css`, {
       },
       variants: {
         opacity: ['responsive', 'hover']
-      }
+      },
+      plugins: [
+        // add your own tailwind plugins here
+        require('@tailwind/typography'),  
+      ],
     }
   },
 
@@ -160,7 +165,7 @@ await mason.css.process(`css/input.css`, `css/output.css`, {
   plugins: [
     // add your own postcss plugins here
     // they will run after postcss-import and  before other default plugins
-    require('postcss-nested')   
+    require('postcss-nested'), 
   ]
 }); 
 
@@ -225,6 +230,12 @@ By default Mason includes the [TailwindCSS](https://tailwindcss.com/), [PostCSS 
 
 Tailwind is written in PostCSS and configured in JavaScript, which means you have the full power of a real programming language at your fingertips, well [as real javascript gets](https://www.crockford.com/javascript/javascript.html) at least.
 
+### Importing Tailwind plugins
+
+Using [`Tailwind plugins`](https://tailwindcss.com/docs/plugins) you can import any Tailwind plugins that is not included in a default Tailwind installation. 
+
+You can consume local files, node modules or web_modules... and potentially break your mason file. If you want to reduce your chances of eff-ing things up, see: [Importing plugins](#importing-plugins).
+
 ### Configuration
 
 Because Tailwind is a framework for building bespoke user interfaces, it has been designed from the ground up with customisation in mind. Configuration can easily be added to your `mason.js` file to define any customisations.
@@ -260,7 +271,11 @@ tailwind: {
   },
   variants: {
     opacity: ['responsive', 'hover']
-  }
+  },
+  plugins: [
+    // add your own tailwind plugins here
+    require('@tailwind/typography'),  
+  ],
 }
 ```
 
