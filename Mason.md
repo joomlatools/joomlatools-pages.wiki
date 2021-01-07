@@ -122,7 +122,7 @@ You can adjust the configuration for each step by passing the third options para
 await mason.css.process(`css/input.css`, `css/output.css`, {
   tailwind: {
     purge: {
-      enabled: true,
+      enabled: 1, // 0 = false; 1 = true
       content: [
         '../**/*.html.php',
       ],
