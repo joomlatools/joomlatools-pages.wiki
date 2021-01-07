@@ -145,7 +145,7 @@ await mason.css.process(`css/input.css`, `css/output.css`, {
       },
       plugins: [
         // add your own tailwind plugins here
-        require('@tailwind/typography'),  
+        require('@tailwindcss/typography'),  
       ],
     }
   },
