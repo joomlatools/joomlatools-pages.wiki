@@ -232,7 +232,7 @@ Tailwind is written in PostCSS and configured in JavaScript, which means you hav
 
 ### Importing Tailwind plugins
 
-Using [`Tailwind plugins`](https://tailwindcss.com/docs/plugins) you can import any Tailwind plugins that is not included in a default Tailwind installation. 
+Using [`Tailwind plugins`](https://tailwindcss.com/docs/plugins) you can import any Tailwind plugins that are not included in a default Tailwind installation. 
 
 You can consume local files, node modules or web_modules... and potentially break your mason file. If you want to reduce your chances of eff-ing things up, see: [Importing plugins](#importing-plugins).
 
