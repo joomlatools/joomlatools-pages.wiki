@@ -5,7 +5,7 @@ Although we have done our best to cover as much as possible here in the document
 If you’re looking for support, there are plenty of options:
 
 1. Read the [Pages Documentation](https://github.com/joomlatools/joomlatools-pages/wiki)
-2. We have a [forum on Google Groups](https://groups.google.com/forum/#!forum/joomlatools-dev) where you can get in touch with us. 
+2. Use the [Github discussions](https://github.com/joomlatools/joomlatools-pages/discussions) where you can get in touch with us
 3. You can [live chat with us on Gitter](http://gitter.im/joomlatools/dev).  
 
 ## How to follow us
