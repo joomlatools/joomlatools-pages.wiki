@@ -35,9 +35,9 @@ For example to add an `example.com` and a `intranet.example.com` site you can us
 <?php
 return array(
     'sites' => [ 
-        '[www.]?exmample.com/shop[*]' => JPATH_ROOT.'/sites/shop'
-        '[www.]?example.com[*]'       => JPATH_ROOT.'/sites/site',
-        'intranet.exmample.com[*]'    => JPATH_ROOT.'/sites/intranet'
+        '[www.]?example.com/shop[*]' => JPATH_ROOT.'/sites/shop',
+        '[www.]?example.com[*]'      => JPATH_ROOT.'/sites/site',
+        'intranet.example.com[*]'    => JPATH_ROOT.'/sites/intranet'
     ],
 );
 ````
