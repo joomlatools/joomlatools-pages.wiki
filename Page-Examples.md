@@ -43,7 +43,7 @@ title: A PHP page
 summary: This page is rendered by the PHP engine.
 ---
 
-<h2><?= $title ?></h2
+<h2><?= $title ?></h2>
 
 <? $greeting = 'Hello World' ?>
 
