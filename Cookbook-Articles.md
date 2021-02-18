@@ -143,11 +143,11 @@ Let's look at creating a 'team' page with sub-pages for individual team members.
 
 This is what our structure might look like:
 
-`
+```
 /pages
--- people.html.php
--- person.html.php
-`
+├──  people.html.php
+├──  person.html.php
+```
 
 The first thing we'll do is to add a filter to the frontmatter that restricts our collection to the correct category. Because the com_content table only contains the catid of the article's category, we need to use that to filter by:
 
@@ -221,7 +221,7 @@ collection:
 ---
 <ul>
 <? foreach(collection() as $person): ?>
-   <li><a href="<?= route('person', ['alias' => $person->alias]) ?>"><?= $article->title ?></a></li>
+   <li><a href="<?= route('person', ['alias' => $person->alias]) ?>"><?= $person->title ?></a></li>
 <? endforeach; ?>
 </ul>
 ```
