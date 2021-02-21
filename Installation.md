@@ -15,13 +15,13 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 
 This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.19.5.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.5/com_pages_v0.19.5.zip)
+1. Download the latest release package: [com_pages_v0.19.6.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.6/com_pages_v0.19.6.zip)
 
 2. Upload the package using the Joomla installer. 
 
 Or 
 
-1. Use the `Install from URL` feature, copy/paste the following url: https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.5/com_pages_v0.19.5.zip
+1. Use the `Install from URL` feature, copy/paste the following url: https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.6/com_pages_v0.19.6.zip
 
 ## Installing with Composer
 
