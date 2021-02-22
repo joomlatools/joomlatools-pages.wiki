@@ -1,10 +1,10 @@
-<?php
+```<?php
 return array(
     //Http Caching
     'http_cache'            => JDEBUG ? false : true,
     'http_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
     'http_cache_time'       => 900, // 15 minutes
-    'http_cache_time_proxy' => 60*60*24, // 1 day 
+    'http_cache_time_proxy' => 60*60*24, // 1 day
 
     //Page caching
     'page_cache'            => JDEBUG ? false : true,
@@ -46,8 +46,8 @@ return array(
 
     //Redirects
     'redirects' => [
-        '/path/to/foo' => '/path/to/other/foo',  
-        '/path/to/bar' => 'http://example.com/path/to/bar'  
+        '/path/to/foo' => '/path/to/other/foo',
+        '/path/to/bar' => 'http://example.com/path/to/bar'
      ],
 
     //Sites
