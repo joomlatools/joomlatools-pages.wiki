@@ -23,29 +23,38 @@ Now that you have created your configuration file, you can go ahead and add the 
 <?php
 return array(
     //Http Caching
-    'http_cache'            => JDEBUG ? false : true,
-    'http_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
-    'http_cache_time'       => 900, // 15 minutes
-    'http_cache_time_proxy' => 60*60*24, // 1 day
+    'http_cache'               => false,
+    'http_cache_path'          => JPATH_ROOT.'/joomlatools-pages/cache',
+    'http_cache_time'          => false,
+    'http_cache_time_browser'  => null,
+    'http_cache_validation'      => true,
+    'http_cache_control'         => array(),
+    'http_cache_control_private' => array('private', 'no-cache'),
+
+    //Static caching
+    'http_static_cache'         => getenv('PAGES_STATIC_ROOT') ? true : false,
+    'http_static_cache_path'    => getenv('PAGES_STATIC_ROOT') ? getenv('PAGES_STATIC_ROOT') : false,
 
     //Page caching
-    'page_cache'            => JDEBUG ? false : true,
-    'page_cache_time'       => 60*60*24, // 1 day
-    'page_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
+    'page_cache'            => true,
+    'page_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache/pages',
+    'data_cache_validation' => true,
 
     //Data caching
-    'data_cache'            => JDEBUG ? false : true,
-    'data_cache_time'       => 60*60*24, // 1 day
-    'data_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
+    'data_cache'            => true,
+    'data_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache/data',
+    'data_cache_validation' => true,
+    'data_namespaces'       => array(),
 
     //Remote caching
-    'remote_cache'          => JDEBUG ? false : true,
-    'remote_cache_time'     => 60*60*24, // 1 day
-    'remote_cache_path'     => JPATH_ROOT.'/joomlatools-pages/cache',
+    'http_resource_cache'        => JFactory::getConfig()->get('caching'),
+    'http_resource_cache_path'   => JPATH_ROOT.'/joomlatools-pages/cache/resources',
+    'http_resource_cache_debug'  => JDEBUG ? false : true,
 
     //Template caching
     'template_cache'        => JDEBUG ? false : true,
-    'template_cache_path'   => JPATH_ADMINISTRATOR.'/cache/koowa.templates',
+    'template_cache_path'   => JPATH_ROOT.'/joomlatools-pages/cache/templates',
+    'template_cache_validation' => true,
 
     //Named Collections
     'collections' => [
@@ -57,13 +66,16 @@ return array(
         ]
     ],
 
-    //Page metadata
-    'metadata' => [
-        'og:site_name' => 'My Site',
-        'og:image'     => '/images/layout/card.jpg',
-        'twitter:site' => '@mysite',
-        'twitter:card' => 'summary_large_image',
-        'fb:pages'     => '12341245437655'
+    //Page configuration
+
+    'page' => [
+
+        'metadata' => [
+            'og:site_name' => 'My Site',
+            'og:image'     => '/images/layout/card.jpg',
+            'twitter:site' => '@mysite',
+            'twitter:card' => 'summary_large_image',
+        ],
     ],
 
     //Redirects
@@ -79,7 +91,10 @@ return array(
 
      //Template
      'template'        => 'protostar',
-     'template_config' => ['fluidContainer' => 1]
+     'template_config' => ['fluidContainer' => 1],
+
+     //Composer path
+     'composer_path' => $config->site_path.'/vendor',
 );
 ```
 
