@@ -26,14 +26,14 @@ return array(
     'http_cache'            => JDEBUG ? false : true,
     'http_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
     'http_cache_time'       => 900, // 15 minutes
-    'http_cache_time_proxy' => 60*60*24, // 1 day 
+    'http_cache_time_proxy' => 60*60*24, // 1 day
 
     //Page caching
     'page_cache'            => JDEBUG ? false : true,
     'page_cache_time'       => 60*60*24, // 1 day
     'page_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
 
-     //Data caching
+    //Data caching
     'data_cache'            => JDEBUG ? false : true,
     'data_cache_time'       => 60*60*24, // 1 day
     'data_cache_path'       => JPATH_ROOT.'/joomlatools-pages/cache',
@@ -56,7 +56,7 @@ return array(
             'source' => 'webservice?url=https://api.github.com/path/to/repo',
         ]
     ],
-    
+
     //Page metadata
     'metadata' => [
         'og:site_name' => 'My Site',
@@ -64,22 +64,22 @@ return array(
         'twitter:site' => '@mysite',
         'twitter:card' => 'summary_large_image',
         'fb:pages'     => '12341245437655'
-     ],
+    ],
 
     //Redirects
     'redirects' => [
-        '/path/to/foo' => '/path/to/other/foo'  
-        '/path/to/bar' => 'http://example.com/path/to/bar'  
-     ]
+        '/path/to/foo' => '/path/to/other/foo',
+        '/path/to/bar' => 'http://example.com/path/to/bar'
+     ],
 
     //Sites
     'sites' => [
-        '[*]' => JPATH_ROOT.'/sites/default'  
-     ]
+    '[*]' => JPATH_ROOT.'/sites/default'
+    ],
 
      //Template
-     'template'        => 'protostar'
-     'template_config' => ['fluidContainer' => 1];
+     'template'        => 'protostar',
+     'template_config' => ['fluidContainer' => 1]
 );
 ```
 
