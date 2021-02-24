@@ -122,7 +122,7 @@ Example with YAML:
 - folderB
 ```
 ### Frontmatter
-It's possible to inject data dynamically in the page frontmatter. To do that use the following:
+It's possible to inject data dynamically in the page and layout frontmatter. To do that use the following:
 
 * `data://path/to/folder` will fetch the complete data array and inject it, while
 * `data://path/to/folder[property]` will inject a specific property.
