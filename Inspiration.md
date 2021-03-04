@@ -19,6 +19,7 @@
 
 - https://www.debugbear.com/blog/website-builder-performance-review
 - https://www.sistrix.com/blog/core-web-vitals-wix-vs-wordpress-shopify-vs-shopware-whats-fastest/
+- https://www.nngroup.com/articles/the-need-for-speed/
 
 ## Tweets
 
