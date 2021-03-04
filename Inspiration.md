@@ -8,6 +8,7 @@
 - https://mxb.dev/blog/the-return-of-the-90s-web/
 - http://www.aaronsw.com/weblog/000404
 - https://remysharp.com/2021/02/11/the-web-didnt-change-you-did
+- https://alistapart.com/article/the-future-of-web-software-is-html-over-websockets/
 
 ### Low/no-code 
 
