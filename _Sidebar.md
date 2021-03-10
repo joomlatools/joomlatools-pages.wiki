@@ -13,7 +13,6 @@
     * [[Request Cycle]]
 
 * [[Page]]
-    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[Metadata]]
     * [[OpenGraph]]
     * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples)
@@ -21,6 +20,7 @@
 * [[Templates]]
     * [[Layouts]]
     * [[Partials]]
+    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
     * [[Functions]]
     * [[Helpers]]
     * [[Modules]]
