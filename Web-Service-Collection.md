@@ -34,7 +34,3 @@ To create custom webservice collections you need to extend the [`ComPagesModelWe
 ## Example
 
 [todo]
-
-##
-
-[Previous: Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection) | [Next: Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
