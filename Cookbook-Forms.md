@@ -15,6 +15,7 @@ form:
         name: [string, required]
         email: [email, required]
         message: [string, required]
+        checkbox_group: [string, required]
     redirect: thank-you
     honeypot: name_407d3z05
 ---
