@@ -208,7 +208,3 @@ See also: [Templates > Functions](https://github.com/joomlatools/joomlatools-pag
 If you want to exclude a page from being indexed you can prefix it with an '_' underscore. For example '_mypage.html.php'. 
 
 If you want to exclude a directory and all of its contents you can include a '.ignore' file in the directory and Pages will not index the directory nor it's contents. 
-
-##
-
-[Previous: Request Cycle](https://github.com/joomlatools/joomlatools-pages/wiki/Request-Cycle) | [Next: Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
