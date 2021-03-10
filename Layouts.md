@@ -75,8 +75,3 @@ layout: default
 `<ktml:content>` gets the currently rendered content from the template object. It allows the current layout to decorate that content, and replace it back into the template object.
 
 _Note:_ You can also add the page content to the layout using `page()->content`. The result will be the same as using `<ktml:content>`, which gets the currently rendered content from the template object.
-
-
-##
-
-[Previous: Templates](https://github.com/joomlatools/joomlatools-pages/wiki/Templates) | [Next: Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials)
