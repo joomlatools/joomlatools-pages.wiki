@@ -145,6 +145,3 @@ return function()
 	return $html;
 };
 ```
-
-
-[Previous: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles) | [Next: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
