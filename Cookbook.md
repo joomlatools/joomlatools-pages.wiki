@@ -13,5 +13,3 @@ The CookBook is created and contributed by our community and constantly evolves.
 
 - [Kelsey Brookes](https://github.com/kbrookes)
 - [Jonathan Shroyer](https://github.com/learncss)
-
-[Previous: Debugging](https://github.com/joomlatools/joomlatools-pages/wiki/Debugging) | [Next: Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
