@@ -143,7 +143,3 @@
 # Accessibility
 
 - [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
-
-##
-
-[Previous: Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms) | [Next: Research](https://github.com/joomlatools/joomlatools-pages/wiki/Research)
