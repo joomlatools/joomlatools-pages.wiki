@@ -33,7 +33,3 @@ In the administrator interface, go to your menu manager and create a new menu it
 For example:
 * Title: `Hello World`
 * Alias: `hello`
-
-##
-
-[Previous: Installation](https://github.com/joomlatools/joomlatools-pages/wiki/Installation) | [Next: Features](https://github.com/joomlatools/joomlatools-pages/wiki/features)
