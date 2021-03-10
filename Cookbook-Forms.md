@@ -222,5 +222,3 @@ Make sure 'Allow user registration' is turned on. You may also want to ensure th
 Now try submitting your form - after which there should be a new user in your database!
 
 **NOTE** As mentioned previously, the above implementation doesn't do any checks for existing users, it's a very simple implementation that should be expanded further.
-
-[Previous: XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML) | [Next: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
