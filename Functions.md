@@ -181,7 +181,3 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 ## url()
 
 [todo]
-
-##
-
-[Previous: Partials](https://github.com/joomlatools/joomlatools-pages/wiki/Partials) | [Next: Helpers](https://github.com/joomlatools/joomlatools-pages/wiki/Helpers)
