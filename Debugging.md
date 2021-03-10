@@ -14,7 +14,3 @@ We have also written specific tutorials on how to debug with our favourite IDEs,
 
 - PHPStorm: Using PhpStorm as IDE? Check our blog post on [Debugging Joomla with PhpStorm & Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-phpstorm/).
 - SublimeText: [Debugging Joomla with SublimeText and Xdebug](https://www.joomlatools.com/blog/developer/debugging-joomla-with-sublimetext-and-xdebug)
-
-##
-
-[Previous: Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite) | [Next: Cookbook](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook)
