@@ -1,6 +1,6 @@
-Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter and apply to the **page**, its **layout**, and any **partials** that are loaded within the page itself. 
+Joomlatools Pages comes with page filters which allow you to process the content of a page.  The filters are defined in the page frontmatter of either a page or a layout and apply to the **page**, its **layout**, and any **partials** that are loaded within the page or layout itself. 
 
-Some filters are enabled by default while others need to be specified in the page frontmatter in order to be activated.
+Some filters are enabled by default while others need to be specified in the frontmatter in order to be activated.
 
 **Table of Contents**
 * [Inline partial](#inline-partial)
