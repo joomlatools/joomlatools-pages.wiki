@@ -791,6 +791,3 @@ The following is the output is the result after sass compilation
 ### Step 2: After PostCSS processing 
 
 The resulting output is 60kb of css, too much to provide here. To check the result open following file: `themes/css/styles.css`
-
-
-[Previous: Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Themes) | [Next: Configuration](https://github.com/joomlatools/joomlatools-pages/wiki/Configuration)
