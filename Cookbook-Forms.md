@@ -35,6 +35,17 @@ It also sets up an anti-spam honeypot, which does away with the need for other a
     <input type="email" id="email" name="email" size="30" value="" maxlength="100">
     <label>Message:</label>
     <input type="textarea" id="message" name="message">
+    <fieldset>
+        <legend>Checkbox Group</legend>
+        <label>
+            <input value="Option 1" name="checkbox_group[]" type="checkbox">
+            <span>Option 1</span>
+        </label>
+        <label>
+            <input value="Option 2" name="checkbox_group[]" type="checkbox">
+            <span>Option 2</span>
+        </label>
+    </fieldset>
     <?= helper('form.honeypot', page()->form->honeypot); ?>
     <div>
 	<button type="submit"  data-errormsg="Send message" data-successmsg="Sending">Send</button>
@@ -68,6 +79,7 @@ form:
         name: [string, required]
         email: [email, required]
         message: [string, required]
+        checkbox_group: [string, required]
     redirect: thank-you
     honeypot: name_407d3z05
 ---
@@ -101,6 +113,7 @@ form:
         name: [string, required]
         email: [email, required]
         message: [string, required]
+        checkbox_group: [string, required]
     redirect: thank-you
     honeypot: name_407d3z05
 ---
