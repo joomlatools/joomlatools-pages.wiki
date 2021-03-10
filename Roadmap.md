@@ -38,7 +38,3 @@ You can follow the development of Joomlatools Pages through Github. The followin
 - v0.1 - Initial release
 
 More ideas for future versions can be found in [the backlog](https://github.com/joomlatools/joomlatools-pages/issues?q=is%3Aopen+is%3Aissue+milestone%3ABacklog)
-
-##
-
-[Previous: Community](https://github.com/joomlatools/joomlatools-pages/wiki/Community) | [Next: Getting Started](https://github.com/joomlatools/joomlatools-pages/wiki/Getting-Started)
