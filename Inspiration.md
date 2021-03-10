@@ -33,6 +33,7 @@
 - https://www.gatsbyjs.org/
 - https://www.gatsbyjs.org/blog/2020-04-22-announcing-incremental-builds/
 - https://www.infoworld.com/article/3540708/gatsby-js-stands-on-the-shoulders-of-thousands.html
+- https://medium.com/@miltonakash/the-great-gatsbyjs-674864e51398
 
 ## Wordpress
 
