@@ -288,7 +288,3 @@ The `template_config` setting sets the Joomla template configuration. If no temp
 'template_config' => ['fluidContainer' => 1];
 ````
 ``
-
-##
-
-[Previous: Redirects](https://github.com/joomlatools/joomlatools-pages/wiki/Redirects) | [Next: Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching)
