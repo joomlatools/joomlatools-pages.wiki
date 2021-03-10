@@ -22,7 +22,3 @@ Example:
 ````
 
 See also: [Collection > Paginating](https://github.com/joomlatools/joomlatools-pages/wiki/Collection#paginating)
-
-##
-
-[Previous: Functions](https://github.com/joomlatools/joomlatools-pages/wiki/Functions) | [Next: Modules](https://github.com/joomlatools/joomlatools-pages/wiki/Modules)
