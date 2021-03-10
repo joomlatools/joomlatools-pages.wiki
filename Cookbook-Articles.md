@@ -370,5 +370,3 @@ What this does is:
 * Add to that view those columns we created above and match the data from the source tables; based on the data in the id column in the category table, and the catid column in the content table, it will populate the matching data from the categories table for each row.
 
 Using this formula, it's possible to extend this out to include other matched data. Adding in usernames is a great example. 
-
-[Previous: Cookbook](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook) | [Next: XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
