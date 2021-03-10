@@ -17,7 +17,3 @@ If the cache is enabled the cycle works as follows:
 2. Pages matches the URL
 3. Page is loaded from cache and cache is validated
 4. If cache is valid send the page back to the browser, if not handle as a normal request
-
-##
-
-[Previous: Folder Structure](https://github.com/joomlatools/joomlatools-pages/wiki/Folder-Structure) | [Next: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page)
