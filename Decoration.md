@@ -62,7 +62,3 @@ Pages offers out-of-the-box support for [[Opengraph]] and Opengraph metadata wil
 
 See also: [[Page]] 
 
-
-##
-
-[Previous: Caching](https://github.com/joomlatools/joomlatools-pages/wiki/Caching) | [Next: Multisite](https://github.com/joomlatools/joomlatools-pages/wiki/Multisite)
