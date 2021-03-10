@@ -49,7 +49,3 @@ summary: This page is rendered by the PHP engine.
 
 <?= sprintf('%s from PHP', $greeting); ?>
 ````
-
-##
-
-[Previous: OpenGraph](https://github.com/joomlatools/joomlatools-pages/wiki/OpenGraph) | [Next: Templates](https://github.com/joomlatools/joomlatools-pages/wiki/Templates)
