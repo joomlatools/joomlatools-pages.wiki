@@ -25,7 +25,3 @@ We will post all the major news and information on every channel, as well as use
 3. [How to submit a pull request](https://www.joomlatools.com/developer/contribute)
 
 A friendly reminder: The Github issue tracker is not a support channel. If you find a bug, have a general question or want to contribute to Joomlatools Pages, we ask you to use the forums or chat first. We will guide you through the creation of a Github issue from there.
-
-##
-
-[Previous: Home](https://github.com/joomlatools/joomlatools-pages/wiki/Home) | [Next: Roadmap](https://github.com/joomlatools/joomlatools-pages/wiki/Roadmap)
