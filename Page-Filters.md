@@ -77,7 +77,3 @@ To use more than one template filter, wrap the set in square brackets:
 process:
   filters: [toc, highlight]
 ```
-
-##
-
-[Previous: Page](https://github.com/joomlatools/joomlatools-pages/wiki/Page) | [Next: Metadata](https://github.com/joomlatools/joomlatools-pages/wiki/Metadata)
