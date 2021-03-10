@@ -100,7 +100,3 @@ Learn more:
 Pages allows you to build a REST API without writing any code. You create a page, define a collection, set it as json and you have a full working.
 
 Learn info: [JSON REST API](https://github.com/joomlatools/joomlatools-pages/pull/174). 
-
-##
-
-[Previous: Quick Start](https://github.com/joomlatools/joomlatools-pages/wiki/Quick-Start) | [Next: Developer Joy](https://github.com/joomlatools/joomlatools-pages/wiki/Developer-Joy)
