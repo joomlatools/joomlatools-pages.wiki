@@ -76,6 +76,3 @@ The following example will render a list of the titles of the different posts. T
 <? endforeach ?>
 </ul>
 ```
-##
-
-[Previous: Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection) | [Next: Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
