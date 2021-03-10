@@ -62,7 +62,3 @@ return array(
 We make use of the OpenGraph properties supported by Twitter. For more info, please see [this guide](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup).
 
 Specific Twitter properties need to be defined either in the page frontmatter or in the global configuration.
-
-##
-
-[Previous: Metadata](https://github.com/joomlatools/joomlatools-pages/wiki/Metadata) | [Next: Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples)
