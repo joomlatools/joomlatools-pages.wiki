@@ -1,6 +1,6 @@
 Layouts are templates that wrap around your content. They allow you to have the source code for your template in one place so you don’t have to repeat things like your navigation and footer on every page.
 
-By default, layout files are loaded from the `/layout` directory.
+By default, layout files are loaded from the `/layouts` directory.
 
 #### Table of Contents
 * [Frontmatter](#fontmatter)
