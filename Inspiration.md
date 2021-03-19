@@ -28,6 +28,8 @@
 
 # Tools
 
+- https://css-tricks.com/comparing-static-site-generator-build-times/
+
 ## Gatsby
 
 - https://www.gatsbyjs.org/
