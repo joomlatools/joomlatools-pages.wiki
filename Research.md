@@ -144,3 +144,4 @@
 
 - [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 - [Usability & Web Accessibility](https://usability.yale.edu/web-accessibility/articles)
+- [WebAIM: Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey7/)
