@@ -147,3 +147,8 @@
 - [WebAIM - Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey7/)
 - [ARIA - Landmarks Example](https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/examples/landmarks/index.html)
 - [Mozilla - Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility)
+
+## Semantic HTML
+
+- [How to Section Your HTML](https://css-tricks.com/how-to-section-your-html/)
+- [Semantic HTML](https://www.pluralsight.com/guides/semantic-html)
