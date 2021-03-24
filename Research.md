@@ -152,3 +152,4 @@
 
 - [How to Section Your HTML](https://css-tricks.com/how-to-section-your-html/)
 - [Semantic HTML](https://www.pluralsight.com/guides/semantic-html)
+- [HTML5 Element Flowchar](http://html5doctor.com/downloads/h5d-sectioning-flowchart.pdf)
