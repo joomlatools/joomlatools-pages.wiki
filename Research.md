@@ -145,3 +145,4 @@
 - [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 - [Usability & Web Accessibility](https://usability.yale.edu/web-accessibility/articles)
 - [WebAIM: Screen Reader User Survey](https://webaim.org/projects/screenreadersurvey7/)
+- [ARIA Landmarks Example](https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/examples/landmarks/index.html)
