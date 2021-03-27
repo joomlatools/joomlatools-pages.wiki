@@ -28,6 +28,7 @@
 - [Hypertext Transfer Protocol (HTTP/1.1): Caching](https://tools.ietf.org/html/rfc7234)
 - [HTTP Caching Tests](https://cache-tests.fyi)
 - [Caching best practices & max-age gotchas](https://jakearchibald.com/2016/caching-best-practices/)
+- [HTTP cache 101: scaling the web](https://odino.org/http-cache-101-scaling-the-web/)
 
 ### Reading
 
