@@ -38,16 +38,16 @@
 - https://www.infoworld.com/article/3540708/gatsby-js-stands-on-the-shoulders-of-thousands.html
 - https://medium.com/@miltonakash/the-great-gatsbyjs-674864e51398
 
-## Wordpress
-
-- https://markuraine.com/disrupting-wordpress/
-
 #### Reading
 
 - https://www.mediacurrent.com/blog/what-is-gatsbyjs/
 - https://joshwcomeau.com/gatsby/a-static-future/
 - https://joshwcomeau.com/gatsby/incredimental-builds/
 - https://joshwcomeau.com/gatsby/seo-friendly-sitemap/
+
+## Wordpress
+
+- https://markuraine.com/disrupting-wordpress/
 
 ## Timber
 
