@@ -69,6 +69,10 @@
 
 - https://www.moovweb.com/
 
+### Limitations
+
+- https://hacks.mozilla.org/2021/03/how-mdns-site-search-works/ 
+
 ## History
 
 - https://en.wikipedia.org/wiki/PHP
