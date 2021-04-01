@@ -67,11 +67,17 @@
 
 ## Jamstack
 
+- https://relevant.software/blog/jamstack-review/
+- https://www.browserlondon.com/blog/2020/04/20/issues-with-jamstack-you-might-need-backend/
+
+### Hosting
+
 - https://www.moovweb.com/
 
-### Limitations
+### Example of Limitations
 
-- https://hacks.mozilla.org/2021/03/how-mdns-site-search-works/ 
+- Search: https://hacks.mozilla.org/2021/03/how-mdns-site-search-works/ 
+- Forms: ...
 
 ## History
 
