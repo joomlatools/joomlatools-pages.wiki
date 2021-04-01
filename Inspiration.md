@@ -15,6 +15,12 @@
 - https://medium.com/inc./welcome-to-the-no-code-software-revolution-6b75ee967df7
 - https://www.inc.com/soren-kaplan/why-no-code-low-code-software-is-industry-disruptor-you-should-pay-attention-to.html
 
+### Micro-frontends
+
+- https://microfrontends.com/
+- https://micro-frontends.org/
+- https://martinfowler.com/articles/micro-frontends.html
+
 ## Performance
 
 - https://www.debugbear.com/blog/website-builder-performance-review
