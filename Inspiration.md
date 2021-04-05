@@ -10,7 +10,6 @@
 - https://remysharp.com/2021/02/11/the-web-didnt-change-you-did
 - https://alistapart.com/article/the-future-of-web-software-is-html-over-websockets/
 - https://acco.io/i-escaped-node
-- https://medium.com/codex/tailwind-the-new-king-6a9908097da8
 
 ### Low/no-code 
 
