@@ -53,6 +53,7 @@
      * [Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
      * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
      * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
+     * [Using the data alias in your Page fontmatter](https://github.com/joomlatools/joomlatools-pages/wiki/Using-the-data-alias-in-your-Page-fontmatter)
      * [[Snippets]]
  
    
