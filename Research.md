@@ -157,6 +157,7 @@
 - [Accessible Text Labels For All](https://www.sarasoueidan.com/blog/accessible-text-labels/)
 - [Grid, content re-ordering, and accessibility](https://noti.st/rachelandrew/Mny9Vg/grid-content-re-ordering-and-accessibility)
 - [The most useful accessibility testing tools and techniques](https://blog.sapegin.me/all/accessibility-testing/)
+- [A11y Advent Calendar](https://kittygiraudel.com/2020/12/01/a11y-advent-calendar/)
 
 ## Semantic HTML
 
