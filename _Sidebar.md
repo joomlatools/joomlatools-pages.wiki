@@ -57,5 +57,5 @@
      * [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Themes)
    
 * [[Resources]]
-* [[Tools]]
 * [[Inspiration]]
+* [[Tools]]
