@@ -12,7 +12,6 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Cloud Database](#9-cloud-database)
 - [Javascript libraries](#10-javascript-libraries)
 - [Image Transformations](#11-image-transformations)
-- [Design Patterns](#12-design-Patterns)
 
 ## 1. Web Scraping
 
@@ -323,10 +322,3 @@ Request replay:
 - https://github.com/libvips/libvips
 - https://github.com/h2non/imaginary
 - https://github.com/thumbor/thumbor
-
-## 12. Design Patterns
-- https://component.gallery/
-- https://developers.google.com/web/fundamentals/accessibility/semantics-aria/aria-labels-and-relationships
-- https://www.a11ymatters.com/pattern/pagination/
-- https://a11y-style-guide.com/style-guide/
-- https://www.aditus.io/patterns/breadcrumbs/
