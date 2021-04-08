@@ -155,6 +155,7 @@
 
 - [A11Y Style Guide](https://a11y-style-guide.com/style-guide/)
 - [A11Y Breadcrumbs](https://scottaohara.github.io/a11y_breadcrumbs/)
+- [ARIA Design Pattern Examples](https://www.w3.org/TR/wai-aria-practices/examples/)
 
 ### Articles
 
