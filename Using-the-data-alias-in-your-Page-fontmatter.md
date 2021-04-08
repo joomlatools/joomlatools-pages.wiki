@@ -1,4 +1,5 @@
 See: https://github.com/joomlatools/joomlatools-pages/pull/560
+
 See: https://github.com/joomlatools/joomlatools-pages/wiki/Data#frontmatter
 
 >It's possible to inject data dynamically in the page and layout frontmatter. To do that use the following:
