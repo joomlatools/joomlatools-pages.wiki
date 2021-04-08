@@ -1,4 +1,4 @@
-Pages has robust support for pulling XML values. The following are different ways to access different parts of an XML file.
+Pages has robust support for pulling XML values using the Data API. The following are different ways to access different parts of an XML file.
 
 ## Get
 
