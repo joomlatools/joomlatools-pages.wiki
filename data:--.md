@@ -1,3 +1,5 @@
+## Using the data alias in your Page fontmatter
+
 - See: https://github.com/joomlatools/joomlatools-pages/pull/560
 - See: https://github.com/joomlatools/joomlatools-pages/wiki/Data#frontmatter
 
