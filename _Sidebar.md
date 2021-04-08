@@ -56,6 +56,6 @@
          * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
      * [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Themes)
    
-* [[Research]]
 * [[Resources]]
+* [[Tools]]
 * [[Inspiration]]
