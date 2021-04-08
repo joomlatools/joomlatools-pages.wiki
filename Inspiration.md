@@ -10,6 +10,7 @@
 - https://remysharp.com/2021/02/11/the-web-didnt-change-you-did
 - https://alistapart.com/article/the-future-of-web-software-is-html-over-websockets/
 - https://acco.io/i-escaped-node
+- https://rauchg.com/2014/7-principles-of-rich-web-applications#act-immediately-on-user-input
 
 ### Low/no-code 
 
