@@ -153,7 +153,6 @@
 
 ### Articles
 
-- [Are your Anchor Links Accessible?](https://amberwilson.co.uk/blog/are-your-anchor-links-accessible/)
 - [Accessible Text Labels For All](https://www.sarasoueidan.com/blog/accessible-text-labels/)
 - [Grid, content re-ordering, and accessibility](https://noti.st/rachelandrew/Mny9Vg/grid-content-re-ordering-and-accessibility)
 - [The most useful accessibility testing tools and techniques](https://blog.sapegin.me/all/accessibility-testing/)
