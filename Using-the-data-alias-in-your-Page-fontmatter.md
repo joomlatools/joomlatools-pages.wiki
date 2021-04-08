@@ -9,7 +9,8 @@
 A use case example of the `data://` alias might be when you want to store a webservice api key in a config file then use that api key in your page front matter. Here's an example using the JustGiving.com api:
 
 In your page's front matter you'll have code like this:
-```
+
+```yaml
 ---
 collection:
    model: webservice?url=https://api.justgiving.com/{appId}/v1/account/{accountEmail}/pages?charityid={charityId}
@@ -23,7 +24,7 @@ First things first, the actual data file, any kind of data file will do, but we 
 
 Place your config file in your Pages root's `data` folder, so,  for example, `/joomlatools-pages/data/config.ini` and fill it up with the values you want to store, something like this:
 
-```
+```ini
 [justgiving]
 appid=c12345d
 email=your.justgiving.account@email.com
@@ -38,7 +39,7 @@ To do that we need to make use of [Pages' Extension API](https://github.com/joom
 
 This time it DOES matter what kind of file you create, it has to be a `.php` file, for example, `/joomlatools-pages/extensions/pages/model/justgiving.php`. Fill it up with the following code:
 
-```
+```php
 <?php
 class ExtPagesModelJustgiving extends ComPagesModelWebservice
 {
@@ -94,7 +95,7 @@ class ExtPagesModelJustgiving extends ComPagesModelWebservice
 ```
 In the above file the block that starts with `$this->getState()` is where the magic is happening.
 
-```
+```php
         $this->getState()
             ->insertRequired('jg_appid', 'alnum')
             ->insertRequired('jg_email', 'email')
@@ -107,7 +108,7 @@ What you're doing here is you're telling Pages that in order to use this model, 
 Now for the fun bit, hooking it all up!
 
 In your site where, on the page where you want to display your data list, in the front matter call the justgiving model we created above like this:
-```
+```yaml
 ---
 collection:
     model: justgiving
@@ -129,7 +130,7 @@ As per the instructions in the wiki ([data://path/to/folder[property] will injec
 
 Now all that's left is to output our collection...
 
-```
+```yaml
 ---
 collection:
     model: justgiving
