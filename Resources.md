@@ -324,7 +324,7 @@ Request replay:
 - https://github.com/h2non/imaginary
 - https://github.com/thumbor/thumbor
 
-### Design Patterns
+## 12. Design Patterns
 - https://component.gallery/
 - https://developers.google.com/web/fundamentals/accessibility/semantics-aria/aria-labels-and-relationships
 - https://www.a11ymatters.com/pattern/pagination/
