@@ -54,8 +54,7 @@
      * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
      * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
      * [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Data)
-     * [[Theme]]
- 
+     * [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Themes)
    
 * [[Research]]
 * [[Resources]]
