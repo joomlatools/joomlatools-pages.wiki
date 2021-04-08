@@ -130,7 +130,7 @@ As per the instructions in the wiki ([data://path/to/folder[property] will injec
 
 Now all that's left is to output our collection...
 
-```yaml
+```php-template
 ---
 collection:
     model: justgiving
