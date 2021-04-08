@@ -53,8 +53,8 @@
      * [Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
      * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
      * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
-     * [The data alias](https://github.com/joomlatools/joomlatools-pages/wiki/The-data-alias)
-     * [[Snippets]]
+     * [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Data)
+     * [[Theme]]
  
    
 * [[Research]]
