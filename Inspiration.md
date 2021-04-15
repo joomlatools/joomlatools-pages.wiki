@@ -30,7 +30,6 @@
 - https://www.sistrix.com/blog/core-web-vitals-wix-vs-wordpress-shopify-vs-shopware-whats-fastest/
 - https://www.nngroup.com/articles/the-need-for-speed/
 - https://www.gigaspaces.com/blog/amazon-found-every-100ms-of-latency-cost-them-1-in-sales/
-- https://pustelto.com/blog/css-vs-css-in-js-perf/
 
 ## Tweets
 
@@ -83,6 +82,10 @@ _"Someone else’s server and someone else's backend"_
 - https://relevant.software/blog/jamstack-review/
 - https://www.browserlondon.com/blog/2020/04/20/issues-with-jamstack-you-might-need-backend/
 - https://css-tricks.com/the-rising-complexity-of-jamstack-sites-and-how-to-manage-them/
+
+### Performance
+
+- https://pustelto.com/blog/css-vs-css-in-js-perf/
 
 ### Hosting
 
