@@ -22,6 +22,7 @@
 - https://microfrontends.com/
 - https://micro-frontends.org/
 - https://martinfowler.com/articles/micro-frontends.html
+- https://joshua-etim.medium.com/backend-for-frontend-pattern-explained-examples-in-php-a9e4db484a9f
 
 ## Performance
 
