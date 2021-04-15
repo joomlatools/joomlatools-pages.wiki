@@ -30,6 +30,7 @@
 - https://www.sistrix.com/blog/core-web-vitals-wix-vs-wordpress-shopify-vs-shopware-whats-fastest/
 - https://www.nngroup.com/articles/the-need-for-speed/
 - https://www.gigaspaces.com/blog/amazon-found-every-100ms-of-latency-cost-them-1-in-sales/
+- https://pustelto.com/blog/css-vs-css-in-js-perf/
 
 ## Tweets
 
