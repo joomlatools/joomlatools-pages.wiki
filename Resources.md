@@ -171,3 +171,4 @@
 - [How to Section Your HTML](https://css-tricks.com/how-to-section-your-html/)
 - [Semantic HTML](https://www.pluralsight.com/guides/semantic-html)
 - [HTML5 Element Flowchar](http://html5doctor.com/downloads/h5d-sectioning-flowchart.pdf)
+- [Semantic Markup Probably Doesn’t Mean What You Think!](https://levelup.gitconnected.com/semantic-markup-probably-doesnt-mean-what-you-think-9e44d2439b18)
