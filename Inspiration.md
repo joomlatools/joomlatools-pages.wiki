@@ -11,6 +11,7 @@
 - https://alistapart.com/article/the-future-of-web-software-is-html-over-websockets/
 - https://acco.io/i-escaped-node
 - https://rauchg.com/2014/7-principles-of-rich-web-applications#act-immediately-on-user-input
+- https://macwright.com/2020/10/28/if-not-spas.html
 
 ### Low/no-code 
 
@@ -98,6 +99,7 @@ _"Someone else’s server and someone else's backend"_
 ### Example of Limitations
 
 - Search: https://hacks.mozilla.org/2021/03/how-mdns-site-search-works/ 
+- SPA: https://macwright.com/2020/05/10/spa-fatigue.html 
 - Forms: ...
 
 ## History
