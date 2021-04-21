@@ -2,8 +2,8 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.20: [Joomla Extension](https://github.com/joomlatools/joomlatools-pages/projects/7)
-- v0.21: [Template improvements](https://github.com/joomlatools/joomlatools-pages/projects/5)
+- v0.20: [Template improvements](https://github.com/joomlatools/joomlatools-pages/projects/5)
+- v0.21: [Joomla Extension](https://github.com/joomlatools/joomlatools-pages/projects/7)
 - v0.22: [Routing improvements](https://github.com/joomlatools/joomlatools-pages/projects/6)
 
 #### Planned
