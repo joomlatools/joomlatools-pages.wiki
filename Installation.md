@@ -9,19 +9,19 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 ## Requirements
 
 * Joomla 3.6.5 
-* PHP7 or newer
+* PHP7.3 or newer
 
 ## Installing with the Joomla Installer
 
 This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.19.10.zip](https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.10/com_pages_v0.19.10.zip)
+1. Download the latest release package: [com_pages_v0.20.0.zip](https://files.joomlatools.com/pages)
 
 2. Upload the package using the Joomla installer. 
 
 Or 
 
-1. Use the `Install from URL` feature, copy/paste the following url: https://github.com/joomlatools/joomlatools-pages/releases/download/v0.19.10/com_pages_v0.19.10.zip
+1. Use the `Install from URL` feature, copy/paste the following url: https://files.joomlatools.com/pages
 
 ## Installing with Composer
 
@@ -38,7 +38,7 @@ $ composer require joomlatools/pages --ignore-platform-reqs
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
-(*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7 as a minimum.
+(*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7.3 as a minimum.
 
 ## Installation with Joomlatools Console 
 
