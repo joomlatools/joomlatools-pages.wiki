@@ -144,7 +144,7 @@ collection:
 <ul>
     <? foreach(collection() as $event): ?>
     <li><?= $event->title ?></li>
-    <? endif; ?>
+    <? endforeach; ?>
 </ul>
 ```
 
