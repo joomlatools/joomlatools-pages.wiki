@@ -73,9 +73,10 @@
 - https://statamic.dev/extending 
 - https://statamic.dev/yaml
 
-## Frontender
+## Other
 
 - https://getfrontender.com/
+- https://sulu.io/
 
 ## Jamstack
 
