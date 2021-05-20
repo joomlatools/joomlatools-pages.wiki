@@ -6,7 +6,6 @@ If you’re looking for support, there are plenty of options:
 
 1. Read the [Pages Documentation](https://github.com/joomlatools/joomlatools-pages/wiki)
 2. Post your question in the  [Github discussions](https://github.com/joomlatools/joomlatools-pages/discussions) 
-3. You can [live chat with us on Gitter](http://gitter.im/joomlatools/dev).  
 
 ## How to follow us
 
