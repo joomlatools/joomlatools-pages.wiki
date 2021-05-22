@@ -77,6 +77,7 @@
 
 - https://getfrontender.com/
 - https://sulu.io/
+- https://gohugo.io/
 
 ## Jamstack
 
