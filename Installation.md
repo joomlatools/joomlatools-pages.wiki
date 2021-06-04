@@ -8,7 +8,6 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 
 ## Requirements
 
-* Joomla 3.6.5 
 * PHP7.3 or newer
 
 ## Installing with the Joomla Installer
