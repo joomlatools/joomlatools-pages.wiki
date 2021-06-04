@@ -25,6 +25,8 @@ Or
 
 ## Installing with Composer
 
+### In Joomla
+
 1. At the root of your Joomla site, edit `composer.json` and add the following:
 ```
 "minimum-stability": "dev"
@@ -39,6 +41,16 @@ $ composer require joomlatools/pages --ignore-platform-reqs
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
 (*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7.3 as a minimum.
+
+### Standalone
+
+Go to the root directory of your installation in command line and execute this command:
+
+```
+composer require joomlatools/pages --no-plugins
+```
+
+When installing standalone you need to use the --no-plugins flag if not the installation will fail due as it will try to execute the composer plugins for Joomla
 
 ## Installation with Joomlatools Console 
 
