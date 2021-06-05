@@ -46,6 +46,7 @@
 
 #### Free REST API's
 
+- https://github.com/public-apis/public-apis
 - https://example-data.draftbit.com/
 - https://docs.spacexdata.com/
 - https://www.thecocktaildb.com/
