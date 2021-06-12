@@ -29,7 +29,10 @@ For example: `http://example.com/en/hello` you need to create your page in `/joo
 
 The following steps are options and not required, however if you want Joomla to show a menu item for your page you can do so by creating one. 
 
-In the administrator interface, go to your menu manager and create a new menu item. The Menu Item Type should be **Pages > Default**. Add the title and alias, making sure that the alias matches the file you created.
+In the administrator interface, go to your menu manager and create a new menu item. The Menu Item Type should be **System Links > URL**. Add the title and alias, making sure that the alias matches the file you created.
 For example:
 * Title: `Hello World`
 * Alias: `hello`
+* URL: `/hello`  
+
+The alias can be anything. The URL should be the exact path of the page relative to your `/joomlatools-pages` directory. 
