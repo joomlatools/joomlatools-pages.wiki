@@ -6,7 +6,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Data Visualisation](#3-data-visualisation) 
 - [Content Editing](#4-content-editing)
 - [Headless CMS](#5-headless-cms)
-- [Headless Ecommerce)(#6-headless-ecommerce)
+- [Headless Ecommerce](#6-headless-ecommerce)
 - [Automation](#7-automation)
 - [Ajax Navigation](#8-ajax-navigation)
 - [Graph QL](#9-graph-ql)
