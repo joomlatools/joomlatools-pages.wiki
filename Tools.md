@@ -269,6 +269,7 @@ Request replay:
 ### Spreadsheets
 
 - https://airtable.com/
+- https://seatable.io/
 
 #### Google Sheets
 
