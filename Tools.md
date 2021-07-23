@@ -189,6 +189,7 @@ Implement support for one or more headless cms systems, best candidates would be
 ## 6. Headless Ecommerce
 
 - https://saleor.io/
+- https://snipcart.com/
 
 ## 7. Automation
 
