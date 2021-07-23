@@ -176,6 +176,7 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://getcockpit.com/
 - http://prose.io (great for github editing)
 - https://directus.io/ (php)
+- https://www.getoutline.com/
 
 => https://headlesscms.org/
 
