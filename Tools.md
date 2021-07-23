@@ -6,12 +6,13 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Data Visualisation](#3-data-visualisation) 
 - [Content Editing](#4-content-editing)
 - [Headless CMS](#5-headless-cms)
-- [Automation](#6-automation)
-- [Ajax Navigation](#7-ajax-navigation)
-- [Graph QL](#8-graph-ql)
-- [Cloud Database](#9-cloud-database)
-- [Javascript libraries](#10-javascript-libraries)
-- [Image Transformations](#11-image-transformations)
+- [Headless Ecommerce)(#6-headless-ecommerce)
+- [Automation](#7-automation)
+- [Ajax Navigation](#8-ajax-navigation)
+- [Graph QL](#9-graph-ql)
+- [Cloud Database](#10-cloud-database)
+- [Javascript libraries](#11-javascript-libraries)
+- [Image Transformations](#12-image-transformations)
 
 ## 1. Web Scraping
 
@@ -184,7 +185,11 @@ Implement support for one or more headless cms systems, best candidates would be
 - https://stackoverflow.com/questions/33713084/download-link-for-google-spreadsheets-csv-export-with-multiple-sheets
 - https://blog.usejournal.com/how-to-use-google-sheets-as-a-cms-or-a-database-f9d8e736fdce
 
-## 6. Automation
+## 6. Headless Ecommerce
+
+- https://saleor.io/
+
+## 7. Automation
 
 Investigate support for webhooks and utomation
 
@@ -212,7 +217,7 @@ Request replay:
 
 - https://ralley.io/
 
-## 7. Ajax Navigation
+## 8. Ajax Navigation
 
 ##### Navigation:
 
@@ -237,7 +242,7 @@ Request replay:
 
 - https://github.com/rstacruz/nprogress
 
-## 8. Graph QL
+## 9. Graph QL
 
 #### Tools
 
@@ -256,7 +261,7 @@ Request replay:
 
 [Previous: Resources](https://github.com/joomlatools/joomlatools-pages/wiki/Resources)
 
-## 9. Cloud Database
+## 10. Cloud Database
 
 - https://www.unbounded.cloud/
 - https://fauna.com/
@@ -282,7 +287,7 @@ Request replay:
 - https://sheetui.com/
 - https://thinkbold.io/
 
-## 10. Javascript libraries
+## 11. Javascript libraries
 
 ### Sliders
 
@@ -307,7 +312,7 @@ Request replay:
 - https://nanogallery2.nanostudio.org/
 - https://sachinchoolur.github.io/lightgallery.js
 
-## 11. Image Transformations
+## 12. Image Transformations
 
 ### SAAS
 
