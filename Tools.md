@@ -190,6 +190,7 @@ Implement support for one or more headless cms systems, best candidates would be
 
 - https://saleor.io/
 - https://snipcart.com/
+- https://www.swell.is/
 
 ## 7. Automation
 
