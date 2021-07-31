@@ -315,6 +315,14 @@ Request replay:
 - https://nanogallery2.nanostudio.org/
 - https://sachinchoolur.github.io/lightgallery.js
 
+### Data Table
+
+- https://handsontable.com/
+- https://wpdatatables.com/
+- https://gridjs.io/
+- https://datatables.net/
+- https://webix.com/
+
 ## 12. Image Transformations
 
 ### SAAS
