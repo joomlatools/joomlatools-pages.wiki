@@ -47,6 +47,7 @@ $ composer require joomlatools/pages --ignore-platform-reqs
 Go to the root directory of your installation in command line and execute this command:
 
 ```
+composer self-update 1.10.22
 composer require joomlatools/pages --no-plugins
 ```
 
