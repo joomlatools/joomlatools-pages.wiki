@@ -53,6 +53,8 @@ composer require joomlatools/pages --no-plugins
 
 When installing standalone you need to use the --no-plugins flag if not the installation will fail due as it will try to execute the composer plugins for Joomla
 
+For further information on how to complete the setup plesase check following PR: [Allow Pages to run standalone #691]( https://github.com/joomlatools/joomlatools-pages/pull/691)
+
 ## Installation with Joomlatools Console 
 
 This installation procedure is intended for when you want to contribute to Pages development. It sets up Pages directly from Git to allow you to easily submit PRs. 
