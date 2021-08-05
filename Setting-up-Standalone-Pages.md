@@ -42,7 +42,8 @@ In the web root, the config.php file sets up
 
 The default config.php should look like this:
 
-`<?php
+```
+<?php
 
 return [
 
@@ -66,5 +67,5 @@ return [
        //custom config
     ]
 ];
-`
+```
 
