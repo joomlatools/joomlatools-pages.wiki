@@ -24,7 +24,7 @@ define('KOOWA_DEBUG', 1);
 require KOOWA_ROOT.'/vendor/joomlatools/pages/resources/pages/bootstrapper.php';
 `
 
-*Note - debugging is turned on in this example.
+*Note* - debugging is turned on in this example.
 
 ### Configuration options
 
