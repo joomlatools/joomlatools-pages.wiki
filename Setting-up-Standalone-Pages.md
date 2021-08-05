@@ -147,7 +147,7 @@ Now that all the configuration options have been set, it's time to test the stan
 
 1. In the web root, create a folder called 'pages'.
 2. In /pages/ add hello.html
-3. add <h1>Hello</h1> to hello.html
+3. add ```<h1>Hello</h1>``` to hello.html
 
 Visit the frontend of your site at yoursite.com/hello - and you should now see the output of that file.
 
