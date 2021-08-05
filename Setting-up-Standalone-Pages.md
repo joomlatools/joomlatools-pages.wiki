@@ -30,8 +30,8 @@ require KOOWA_ROOT.'/vendor/joomlatools/pages/resources/pages/bootstrapper.php';
 There are three configuration files required for standalone:
 
 config.php
-/config -> koowa.php
-/config -> pages.php
+/config/koowa.php
+/config/pages.php
 
 In the web root, the config.php file sets up
 
@@ -66,6 +66,64 @@ return [
     [
        //custom config
     ]
+];
+```
+
+The /config/pages.php file is critical for setting up the standalone environment, as it defines where the root of the Pages installation is, vs where it would be in a standard Joomla install:
+
+```
+<?php
+
+return array(
+
+   //Use / directory instead of default /joomlatools-pages
+    'sites' => [
+        '[*]' => KOOWA_ROOT,
+    ],
+
+    //Alias debugger assets to use joomlatools CDN
+    'aliases' => [
+        'media://koowa/framework/css/debugger.css' => 'https://files.joomlatools.com/joomlatools-framework@3.5.0/resources/assets/css/debugger.min.css',
+        'media://koowa/framework/js/debugger.js' => 'https://files.joomlatools.com/joomlatools-framework@3.5.0/resources/assets/js/debugger.min.js',
+    ],
+);
+```
+
+/config/koowa.php then sets up debugging and some core services:
+
+```
+<?php
+ini_set('display_errors', 1);
+ini_set('error_reporting', E_ALL); //For development
+//ini_set('error_reporting', E_ERROR | E_PARSE);  //For production
+
+return [
+
+    /* Site */
+    'sitename'   => 'Example Site',
+    'list_limit' => '20',
+
+    /* Locale */
+    'offset'     => 'UTC',
+    'language'   => 'en-GB',
+
+    /* Mail */
+    'mailer'     => 'mail',
+    'mailfrom'   => 'noreply@example.com',
+    'fromname'   => 'Example Site',
+    'sendmail'   => '/usr/sbin/sendmail',
+    'smtpauth'   => '0',
+    'smtpuser'   => '',
+    'smtppass'   => '',
+    'smtphost'   => 'localhost',
+    'smtpsecure' => 'none',
+
+    /* Cache */
+    'caching'     => 0,
+    'lifetime'    => '15',
+
+    /* Debug */
+    'debug'     => KOOWA_DEBUG
 ];
 ```
 
