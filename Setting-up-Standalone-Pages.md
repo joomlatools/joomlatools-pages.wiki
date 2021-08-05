@@ -20,7 +20,8 @@ Here is the contents of the index.php in the web root:
 define('KOOWA_ROOT', __DIR__);
 define('KOOWA_DEBUG', 1);
 
-require KOOWA_ROOT.'/vendor/joomlatools/pages/resources/pages/bootstrapper.php';```
+require KOOWA_ROOT.'/vendor/joomlatools/pages/resources/pages/bootstrapper.php';
+```
 
 *Note* - debugging is turned on in this example.
 
