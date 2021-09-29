@@ -177,4 +177,4 @@
 
 # Commerce
 
-- [Spree Commerce - A headless open-source ecommerce platform for multi-store, marketplace, or B2B global brands] (https://spreecommerce.org/)
+- [Spree Commerce - A headless open-source ecommerce platform for multi-store, marketplace, or B2B global brands](https://spreecommerce.org/)
