@@ -7,7 +7,7 @@
 - [PWA](#pwa) 
 - [Browsers](#browsers)
 - [Accessibility](#accessibility)
-- [Headless Commerce](#commerce)
+- [Commerce](#commerce)
 
 # Web
 
@@ -175,6 +175,6 @@
 - [HTML5 Element Flowchar](http://html5doctor.com/downloads/h5d-sectioning-flowchart.pdf)
 - [Semantic Markup Probably Doesn’t Mean What You Think!](https://levelup.gitconnected.com/semantic-markup-probably-doesnt-mean-what-you-think-9e44d2439b18)
 
-# Headless Commerce
+# Commerce
 
 - [Spree Commerce - A headless open-source ecommerce platform for multi-store, marketplace, or B2B global brands] (https://spreecommerce.org/)
