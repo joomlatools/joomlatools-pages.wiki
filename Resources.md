@@ -145,6 +145,7 @@
 - [Meraki UI](https://merakiui.com/)
 - [Tailwind templates](https://tailwindtemplates.io/)
 - [Low Fidelity UI](https://lofiui.co/)
+- [Tailwind Elements](https://tailwind-elements.com/)
 - [Awesome Tailwindcss](https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss)
 - [Tailwindink - colour palette generator](https://tailwind.ink/)
 - [Shades Generator for Tailwind CSS](https://javisperez.github.io/tailwindcolorshades/)
