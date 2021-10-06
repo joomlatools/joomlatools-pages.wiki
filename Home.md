@@ -1,5 +1,3 @@
-![Build package](https://github.com/joomlatools/joomlatools-pages/workflows/Build%20package/badge.svg?branch=master)
-
 ## What is Joomlatools Pages?
 
 Joomlatools Pages is an easy to use [_just-in-time_ **page generator**](https://github.com/joomlatools/joomlatools-pages/discussions/655) written in PHP and inspired by the ideas and concepts of flat-file CMS systems like [Grav](https://getgrav.org/) and [Statamic](statamic.com), static site generators like [Jekyll]( https://jekyllrb.com), [Hugo](https://gohugo.io), [Gatsby](https://www.gatsbyjs.org/) and Headless CMS system like [Strapi](https://strapi.io/) and [Prismic](https://prismic.io/) etc. 
