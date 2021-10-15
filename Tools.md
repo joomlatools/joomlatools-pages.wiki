@@ -13,6 +13,7 @@ This includes an overview of research notes and ideas for Pages that could poten
 - [Cloud Database](#10-cloud-database)
 - [Javascript libraries](#11-javascript-libraries)
 - [Image Transformations](#12-image-transformations)
+- [Tailwind](#13-tailwind)
 
 ## 1. Web Scraping
 
@@ -342,3 +343,24 @@ Request replay:
 - https://github.com/libvips/libvips
 - https://github.com/h2non/imaginary
 - https://github.com/thumbor/thumbor
+
+## 13. Tailwind
+
+- https://tailwindcss.com/doc
+- https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss
+
+### Generators
+
+- https://tailwind.ink/
+- https://javisperez.github.io/tailwindcolorshades/
+
+### Block libraries
+
+- https://flowrift.com
+- https://blocks.wickedtemplates.com/
+- https://www.tailwind-kit.com/
+- https://tailwindcomponents.com/
+- https://merakiui.com/
+- https://tailwindtemplates.io/
+- https://lofiui.co/
+- https://tailwind-elements.com/
