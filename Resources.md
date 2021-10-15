@@ -135,21 +135,6 @@
 - [Cube CSS](https://piccalil.li/blog/cube-css/)
 - [Tailwind CSS](https://tailwindcss.com/)
 
-### Tailwind Resources
-
-- [Tailwind Documentation](https://tailwindcss.com/docs)
-- [Flowrift - Free Tailwind Blocks](https://flowrift.com/)
-- [Wicked Blocks - Ready Made Tailwind CSS blocks](https://blocks.wickedtemplates.com/)
-- [Tail-kit Components and templates for Tailwind CSS 2.0](https://www.tailwind-kit.com/)
-- [Tailwind Components - A free repository for community components using TailwindCSS](https://tailwindcomponents.com/)
-- [Meraki UI](https://merakiui.com/)
-- [Tailwind templates](https://tailwindtemplates.io/)
-- [Low Fidelity UI](https://lofiui.co/)
-- [Tailwind Elements](https://tailwind-elements.com/)
-- [Awesome Tailwindcss](https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss)
-- [Tailwindink - colour palette generator](https://tailwind.ink/)
-- [Shades Generator for Tailwind CSS](https://javisperez.github.io/tailwindcolorshades/)
-
 ## HTML5
 
 - [HTML5 Doctor](http://html5doctor.com/)
