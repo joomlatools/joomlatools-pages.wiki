@@ -15,7 +15,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [format()](#format)
 - [replace()](#replace)
 - [url()](#url)
-- [Custom Functions](#Custom functions)
+- [Custom Functions](#custom functions)
 
 ## page()
 
