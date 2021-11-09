@@ -15,6 +15,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [format()](#format)
 - [replace()](#replace)
 - [url()](#url)
+- [Custom Functions](#Custom functions)
 
 ## page()
 
@@ -181,3 +182,45 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 ## url()
 
 [todo]
+
+## Custom functions
+Writing your own functions is also possible and fully supported in Pages.
+
+### Where to add functions
+If you are writing functions for a specific extension, such as Joomla, it should be added to template functions for that specific extension:
+
+`/extensions/[extension name]/template/function/[function name].php`
+
+If your function needs to be available more globally, you can extend Pages itself by creating a 'pages' directory within the extensions directory:
+
+`/extensions/pages/template/function/[function name].php`
+
+### Naming functions
+Writing functions in Pages is practically the same as in any other php environment, but there are a couple of differences.
+
+#### The filename is the function name
+
+If I'm calling `readTimeEstimator($var);`, then there needs to be a corresponding filename called readTimeEstimator.php
+
+#### Don't use the function name in the function itself
+
+A typical function would be written like so:
+
+```
+myFunctionName($var){
+  // do something
+  return $var;
+}
+```
+
+Custom template functions in pages must use the following terminology:
+
+``` 
+return function($var){
+  // do something
+  return $var;
+}
+```
+
+Template functions written like this and added to the /extensions/pages/template/function/ directory will be available globally and can be called by their function name.
+
