@@ -185,7 +185,7 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 
 ## Custom functions
 
-You can also define your own custom template function. Template functions can be defined in two places:
+You can also define your own custom template functions. Template functions can be defined in two places:
 
 1. A custom extension: `/extensions/[name]/template/function/[file].php`
 2. The `pages` extension (*): `/extensions/pages/template/function/[file].php`
