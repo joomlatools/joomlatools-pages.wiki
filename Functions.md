@@ -5,6 +5,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [collection()](#collection) 
 - [data()](#data)
 - [route()](#route)
+- [snippet()](#snippet)
 - [state()](#state)
 - [attributes()](#attributes)
 - [helper()](#helper)
@@ -31,40 +32,6 @@ $title = page('path/to/page')->title;  // Return the title of another page, not 
 
 See also: [[Page]]
 
-## snippet()
-
-The snippet() function calls the [snippet template helper](https://github.com/joomlatools/joomlatools-pages/pull/147). The function makes it very easy to define, expand and check if a snippet exists.
-
-**define**
-
-```
-<? $snippet = '
-<a class="button" href="$url" $attributes>
-    $icon<span>$label</span>
-</a>'
-?>
-
-<? snippet('button', $snippet); ?>
-```
-
-**expand**
-
-```
-<? snippet('button', [
-    'url' => 'http://exampme.com'
-    'icon' => /path/to/icon
-    'label' => 'Press here'
-    'attributes' => attributes([…])
-]); ?>
-```
-
-**exists**
-
-```
-<? if(snippet('button')) : ?>
-…
-<?endif?>
-```
 
 
 ## collection()
@@ -115,6 +82,41 @@ $url = route(page()#fragment);
 
 
 See also: [URLs and Linking > Routing](https://github.com/joomlatools/joomlatools-pages/wiki/Routing)
+
+## snippet()
+
+The snippet() function calls the [snippet template helper](https://github.com/joomlatools/joomlatools-pages/pull/147). The function makes it very easy to define, expand and check if a snippet exists.
+
+**define**
+
+```
+<? $snippet = '
+<a class="button" href="$url" $attributes>
+    $icon<span>$label</span>
+</a>'
+?>
+
+<? snippet('button', $snippet); ?>
+```
+
+**expand**
+
+```
+<? snippet('button', [
+    'url' => 'http://exampme.com'
+    'icon' => /path/to/icon
+    'label' => 'Press here'
+    'attributes' => attributes([…])
+]); ?>
+```
+
+**exists**
+
+```
+<? if(snippet('button')) : ?>
+…
+<?endif?>
+```
 
 ## state() 
 
