@@ -18,6 +18,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [url()](#url)
 - [user()](#user)
 - [empty()](#empty)
+- [config()](#config)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -301,6 +302,17 @@ The `empty(mixed $var)` function works in the same way as its [PHP counterpart](
 
 * **Traversable**: If an object is traversable it will return TRUE if iterator_count() returns not 0
 * **Countable**: If an object is countable it will return TRUE if the count is not 0
+
+## config()
+
+Function gives easy access to both the site runtime configuration as the configuration of extensions or other objects.
+
+```<?= config()->http_cache ?>```
+```<?= config('ext:template.helper.foo')->bar ?>```
+
+See: #291
+
+
 
 ## Custom functions
 
