@@ -198,15 +198,15 @@ For example `/extensions/[name]/template/function/foo.php`
 
 ````php
 <?php
-return function()
+return function($var)
 {
-    return 'bar';
+    return $var;
 };
 ````
 
-Can be called as `<?= foo() ?>`.
+Can be called as `<?= foo('bar') ?>`.
 
 ### Overwriting existing functions
 
-Please take note that if a custom function uses the same name as a build in php function or a build in pages function it will overwrite that function. This is very powerful as it allow you to extend existing function. To prevent possible conflicts it's recommended to prefix your own custom functions.
+Please take note that if a custom function uses the same name as a build in php function or a build in Pages function it will overwrite that function. This is a very powerful mechanism as it allow you to extend PHP as a programming language. However to prevent possible conflicts it's recommended to prefix your own custom functions.
 
