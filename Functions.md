@@ -17,6 +17,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [replace()](#replace)
 - [url()](#url)
 - [user()](#user)
+- [empty()](#empty)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -285,8 +286,12 @@ Note3: The value passed can both be a single role name, role id, or an array of 
 
 For more user methods please check the [KUserInterface](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/user/interface.php) and [ComKoowaUserInterface](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/component/koowa/user/interface.php)
 
+## empty()
 
+The `empty(mixed $var)` function works in the same way as its [PHP counterpart](https://www.php.net/manual/en/function.empty.php) but also offers support for [Traversable](https://www.php.net/manual/en/class.traversable.php) and [Countable](https://www.php.net/manual/en/class.countable.php) objects.
 
+* **Traversable**: If an object is traversable it will return TRUE if iterator_count() returns not 0
+* **Countable**: If an object is countable it will return TRUE if the count is not 0
 
 ## Custom functions
 
