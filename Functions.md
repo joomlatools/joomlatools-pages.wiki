@@ -16,6 +16,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [format()](#format)
 - [replace()](#replace)
 - [url()](#url)
+- [user()[(#user)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -85,7 +86,7 @@ See also: [URLs and Linking > Routing](https://github.com/joomlatools/joomlatool
 
 ## snippet()
 
-The snippet() function calls the [snippet template helper](https://github.com/joomlatools/joomlatools-pages/pull/147). The function makes it very easy to define, expand and check if a snippet exists.
+The `snippet()` function calls the [snippet template helper](https://github.com/joomlatools/joomlatools-pages/pull/147). The function makes it very easy to define, expand and check if a snippet exists.
 
 **define**
 
@@ -226,6 +227,65 @@ The `user([username|id])` template function allow to load a user object for a sp
 
 * The function accepts a user `id`, or `username` as parameter and will return the respective user object if the user exists, or an anonymous object if no user can be found
 * If no parameter is passed it will return the active user object or an anonymous object if no user is logged in
+
+```
+<? $user = user() ?>
+```
+
+**or**
+
+```<? $user = user('johndoe') ?>
+```
+
+* `var_dump` of the user object is possible and will return the user data for easy introspection.
+
+```
+<? var_dump(user()) ?>
+
+```
+The user object can be used to easily perform permission checks, for example to check if the user is logged in, part of a group, or if the user has a specific role.
+
+**logged in**
+
+Check if the user is logged in.
+
+```
+<? if(user()->isAuthentic()) : ?>
+…
+<?endif?>
+```
+_Note_: A user that has logged in, is authentic.
+
+**groups**
+Check if a user is part of a any of the specified groups: `hasGroup([groups], [strict])`
+
+```
+<? if(user()->hasGroup(['manager', 'administrator'], true)) : ?>
+…
+<?endif?>
+```
+_Note1_: The value passed can both be a single group name, group id, or an array of group names or id's. The check will return true of the user is part of at least one of the groups.
+_Note2_: The method has a second `strict` parameter. If true the user needs to be part of all the groups. If not the methods will return false.
+
+**roles**
+
+Check if the user has a specific role: `hasRole([roles], [strict])`
+
+```
+<? if(user()->hasRole('special')) : ?>
+…
+<?endif?>
+```
+
+_Note1_: A role is the same as a view level.
+
+_Note2_: The method has a second `strict` parameter. If true the user needs to have all the roles. If not the methods will return false.
+
+Note3: The value passed can both be a single role name, role id, or an array of role names or id's. The check will return true of the user has at least one of the provided roles.
+
+For more user methods please check the [KUserInterface](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/user/interface.php) and [ComKoowaUserInterface](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/component/koowa/user/interface.php)
+
+
 
 
 ## Custom functions
