@@ -309,10 +309,17 @@ The `empty(mixed $var)` function works in the same way as its [PHP counterpart](
 
 Function gives easy access to both the site runtime configuration as the configuration of extensions or other objects.
 
-```<?= config()->http_cache ?>```
-```<?= config('ext:template.helper.foo')->bar ?>```
+### Access site configuration
+```
+<?= config()->http_cache ?>
+```
 
-See: [#291](https://github.com/joomlatools/joomlatools-pages/pull/291)
+### Access object configuration
+```
+<?= config('ext:template.helper.foo')->bar ?>
+```
+
+To access a specific objects its configuration you can call the config method with the object identifier.
 
 ## element()
 
