@@ -310,7 +310,7 @@ Function gives easy access to both the site runtime configuration as the configu
 ```<?= config()->http_cache ?>```
 ```<?= config('ext:template.helper.foo')->bar ?>```
 
-See: #291
+See: [#291](https://github.com/joomlatools/joomlatools-pages/pull/291)
 
 
 
