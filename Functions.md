@@ -19,6 +19,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [user()](#user)
 - [empty()](#empty)
 - [config()](#config)
+- [element()](#element)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -312,7 +313,19 @@ Function gives easy access to both the site runtime configuration as the configu
 
 See: [#291](https://github.com/joomlatools/joomlatools-pages/pull/291)
 
+## element()
 
+This function can be used to create HTML elements without dealing with escaping or whitespace. It's modelled after [React.createElement](https://reactjs.org/docs/react-api.html#createelement)
+
+Example:
+
+```
+<?= element('a', ['href' => 'https://example.com/'], 'example link'); ?>
+// returns '<a href="https://example.com/">example link</a>
+
+<?=element('meta', ['name' => 'foo', 'content' => 'bar']); ?>
+returns '<meta name="foo" content="bar" />
+```
 
 ## Custom functions
 
