@@ -184,43 +184,29 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 [todo]
 
 ## Custom functions
-Writing your own functions is also possible and fully supported in Pages.
 
-### Where to add functions
-If you are writing functions for a specific extension, such as Joomla, it should be added to template functions for that specific extension:
+You can also define your own custom template function. Template functions can be defined in two places:
 
-`/extensions/[extension name]/template/function/[function name].php`
+1. A custom extension: `/extensions/[name]/template/function/[file].php`
+2. The `pages` extension (*): `/extensions/pages/template/function/[file].php`
 
-If your function needs to be available more globally, you can extend Pages itself by creating a 'pages' directory within the extensions directory:
+The pages extension is a special reserved namespace that cannot be used. 
 
-`/extensions/pages/template/function/[function name].php`
+The `[file]` name represents the function name and the file should return an [closure](https://www.php.net/manual/en/functions.anonymous.php). Using `$this` inside the closure will return the active template object ([ComPagesTemplateDefault](https://github.com/joomlatools/joomlatools-pages/blob/master/code/site/components/com_pages/template/default.php)).
 
-### Naming functions
-Writing functions in Pages is practically the same as in any other php environment, but there are a couple of differences.
+For example `/extensions/[name]/template/function/foo.php`
 
-#### The filename is the function name
+````php
+<?php
+return function()
+{
+    return 'bar';
+};
+````
 
-If I'm calling `readTimeEstimator($var);`, then there needs to be a corresponding filename called readTimeEstimator.php
+Can be called as `<?= foo() ?>`.
 
-#### Don't use the function name in the function itself
+### Overwriting existing functions
 
-A typical function would be written like so:
-
-```
-myFunctionName($var){
-  // do something
-  return $var;
-}
-```
-
-Custom template functions in pages must use the following terminology:
-
-``` 
-return function($var){
-  // do something
-  return $var;
-}
-```
-
-Template functions written like this and added to the /extensions/pages/template/function/ directory will be available globally and can be called by their function name.
+Please take note that if a custom function uses the same name as a build in php function or a build in pages function it will overwrite that function. This is very powerful as it allow you to extend existing function. To prevent possible conflicts it's recommended to prefix your own custom functions.
 
