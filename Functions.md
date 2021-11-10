@@ -20,6 +20,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [empty()](#empty)
 - [config()](#config)
 - [element()](#element)
+- [unbox()[(#unbox)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -212,23 +213,23 @@ Unix timestamp (see [time](https://www.php.net/manual/en/function.time.php))
 
 ## slug()
 
-[todo]
+Functions transforms any string into a slug, using following approach: Replace all accented UTF-8 characters by unaccented ASCII-7 "equivalents", replace whitespaces by hyphens and lowercase the result.
 
 ## json()
 
-[todo]
+This function is a shortcut for `json_encode`
 
 ## format()
 
-[todo]
+This function is a shortcut for `sprintf`
 
 ## replace()
 
-[todo]
+This function is a shortcut for `strtr`
 
 ## debug()
 
-[todo]
+Returns true if template debug is enabled.
 
 ## url()
 
@@ -326,6 +327,18 @@ Example:
 <?=element('meta', ['name' => 'foo', 'content' => 'bar']); ?>
 returns '<meta name="foo" content="bar" />
 ```
+
+## unbox()
+
+The function accepts any variable, if the variable is an object it will unbox the object returning the object properties as a a PHP array. It will perform following operations on the object, in order:
+
+* If the object has a toArray()method it will call it
+* If the object implements \Traversable interface it will call iterator_to_array
+* It will fallback to get_object_vars()
+
+See: [#403](https://github.com/joomlatools/joomlatools-pages/pull/403)
+
+
 
 ## Custom functions
 
