@@ -221,6 +221,13 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 
 [todo]
 
+## user()
+The `user([username|id])` template function allow to load a user object for a specific user.
+
+* The function accepts a user `id`, or `username` as parameter and will return the respective user object if the user exists, or an anonymous object if no user can be found
+* If no parameter is passed it will return the active user object or an anonymous object if no user is logged in
+
+
 ## Custom functions
 
 You can also define your own custom template functions. Template functions can be defined in two places:
