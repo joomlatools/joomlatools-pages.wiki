@@ -20,7 +20,7 @@ Joomlatools Pages comes out-of-the-box with template functions that help you to 
 - [empty()](#empty)
 - [config()](#config)
 - [element()](#element)
-- [unbox()[(#unbox)
+- [unbox()](#unbox)
 - [Custom Functions](#custom-functions)
 
 ## page()
@@ -332,12 +332,9 @@ returns '<meta name="foo" content="bar" />
 
 The function accepts any variable, if the variable is an object it will unbox the object returning the object properties as a a PHP array. It will perform following operations on the object, in order:
 
-* If the object has a toArray()method it will call it
-* If the object implements \Traversable interface it will call iterator_to_array
-* It will fallback to get_object_vars()
-
-See: [#403](https://github.com/joomlatools/joomlatools-pages/pull/403)
-
+* If the object has a `toArray()method` it will call it
+* If the object implements `[\Traversable](https://www.php.net/manual/en/class.traversable.php)` interface it will call `[iterator_to_array](https://www.php.net/manual/en/function.iterator-to-array.php)`
+* It will fallback to `[get_object_vars()](https://www.php.net/manual/en/function.get-object-vars.php)`
 
 
 ## Custom functions
