@@ -197,7 +197,16 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 
 ## date()
 
-[todo]
+The `date()` function has been refactored and the arguments have been switched to follow its [PHP counterpart](https://www.php.net/manual/en/function.date.php)
+
+`date( string $format = '', [, mixed $date = 'now' ])`
+
+The date argument accepts:
+
+* [KDate object](https://github.com/joomlatools/joomlatools-framework/blob/master/code/libraries/joomlatools/library/date/date.php) object
+* [DateTime](https://www.php.net/manual/en/class.datetime.php) object
+* Any English textual datetime description (see [strtotime](https://www.php.net/manual/en/function.strtotime.php))
+Unix timestamp (see [time](https://www.php.net/manual/en/function.time.php))
 
 ## slug()
 
