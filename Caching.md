@@ -142,7 +142,7 @@ process:
 ```
 The time is specified in seconds.
 
-## 4. Asset Versioning
+## 4. Asset versioning
 
 Pages also has an easy asset versioning filter for `theme://` and `media://` assets. 
 
