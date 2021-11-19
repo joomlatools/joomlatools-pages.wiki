@@ -8,6 +8,7 @@ A key consideration in the design of Pages has been to implement different cachi
 * [Object caching](#1-object-caching)
 * [Template caching](#2-template-caching)
 * [Http caching](#3-http-caching)
+* [Asset versioning](#4-asset-versioning)
 
 ## 1. Object caching
 
@@ -140,3 +141,29 @@ process:
      cache: [true, false,  time]
 ```
 The time is specified in seconds.
+
+## 4. Asset Versioning
+
+Pages also has an easy asset versioning filter for `theme://` and `media://` assets. 
+
+The filter will calculate a content based version hash and add it to the asset url as `version=[hash]`.
+
+To use it simply include the filter in a page or layout as follows:
+
+```
+---
+@layout: template://pages/document.html
+@process:
+	filters:
+		- image
+---
+```
+
+The filter will match any of the following:
+
+```
+<ktml:style src="theme://[path]" />
+<ktml:style src="media://[path]" />
+<ktml:script src="theme://[path]" />
+<ktml:script src="media://[path]" />
+```
