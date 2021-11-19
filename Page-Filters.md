@@ -8,6 +8,8 @@ Some filters are enabled by default while others need to be specified in the fro
 * [Table of contents](#table-of-contents)
 * [Code highlighter](#code-highlighter)
 * [Multiple filters](#multiple-filters)
+* [Video filter](#video-filter}
+* [Asset versioning](#asset-versioning)
 
 ## Inline Partial
 To render an inline partial, that has a different format from the current page's format, use the `<ktml:partial>` tag and specify the format. This can, for example, be used to render a piece of Markdown inline.
@@ -76,4 +78,42 @@ To use more than one template filter, wrap the set in square brackets:
 ```yaml
 process:
   filters: [toc, highlight]
+```
+
+## Video filter
+Pages implements video player support through a video template filter which transforms a standard html `<video>` element to a a full fledged video player. The template filter makes use of the popular [https://plyr.io/](https://plyr.io/) video player.
+	
+### Features
+
+#### 1. HTML5 video player
+[Plyr](Plyr) is a simple, lightweight, accessible and customizable HTML5, YouTube and Vimeo media player that supports modern browsers. For a complete list of features and customisation options please check: [https://github.com/sampotts/plyr#features](https://github.com/sampotts/plyr#features)
+	
+#### 2. Lazy video loading
+The video player is automatically lazy-loaded using the [Lazysizes](https://github.com/aFarkas/lazysizes) js library meaning that it's only rendered when the user is close to seeing the video player. This prevents loading videos that are images outside of the initial viewport.
+	
+#### 3. Poster image support
+Pages can generate an optimised poster image by making use of the features provided by Joomlatools Server. For more info please also see: #812
+	
+#### 4. Adapts to users device capabilities and preferences
+Pages will consider device capabilities and user preferences to serve the most optimised video format possible for the context of the device and or user. It makes use of:
+	
+* [Save-Data](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/save-data)
+* [The connection type](https://addyosmani.com/blog/adaptive-serving/)
+
+**Rules:**
+
+* If the connection is 2g load lowest quality video (*)
+* If save-data is enabled load lowest quality video (*)
+(*) Requires multi quality videos to be available.
+	
+	
+### Getting started
+To use the image filter simple add the filter to your page or layout:
+```	
+---
+@layout: template://pages/document.html
+@process:
+    filters:
+        - video
+---
 ```
