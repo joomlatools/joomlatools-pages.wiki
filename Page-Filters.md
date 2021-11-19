@@ -8,7 +8,7 @@ Some filters are enabled by default while others need to be specified in the fro
 * [Table of contents](#table-of-contents)
 * [Code highlighter](#code-highlighter)
 * [Multiple filters](#multiple-filters)
-* [Video filter](#video-filter}
+* [Video filter](#video-filter)
 * [Asset versioning](#asset-versioning)
 
 ## Inline Partial
@@ -117,3 +117,7 @@ To use the image filter simple add the filter to your page or layout:
         - video
 ---
 ```
+
+## Asset versioning
+
+Asset versioning provides automatic cache-busting of assets. Implementation is explained [on the cache page](https://github.com/joomlatools/joomlatools-pages/wiki/Caching#4-asset-versioning).
