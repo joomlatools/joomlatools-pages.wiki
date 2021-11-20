@@ -8,6 +8,7 @@ Some filters are enabled by default while others need to be specified in the fro
 * [Table of contents](#table-of-contents)
 * [Code highlighter](#code-highlighter)
 * [Multiple filters](#multiple-filters)
+* [Responsive images](#responsive-image-filter)
 * [Video filter](#video-filter)
 * [Asset versioning](#asset-versioning)
 
@@ -79,6 +80,13 @@ To use more than one template filter, wrap the set in square brackets:
 process:
   filters: [toc, highlight]
 ```
+
+## Responsive image filter
+Pages has implemented a responsive image filter that transforms a standard `<img>` element to a responsive image element.
+
+It provides automatic lazy-loading, preloading of critical images, correct sizing across devices, and automatically supports modern formats with images from any source (including remote images).
+
+Full documentation of this filter can be found on the [responsive image filter page](https://github.com/joomlatools/joomlatools-pages/wiki/Responsive-image-support).
 
 ## Video filter
 Pages implements video player support through a video template filter which transforms a standard html `<video>` element to a a full fledged video player. The template filter makes use of the popular [https://plyr.io/](https://plyr.io/) video player.
