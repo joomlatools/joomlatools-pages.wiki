@@ -8,14 +8,14 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 
 ## Requirements
 
-* PHP7.3 or newer
+* PHP7.4 or newer
 * Joomlatools Framework v3.5
 
 ## Installing with the Joomla Installer
 
 This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.21.1.zip](https://files.joomlatools.com/pages)
+1. Download the latest release package: [com_pages_v0.22.0.zip](https://files.joomlatools.com/pages)
 
 2. Upload the package using the Joomla installer. 
 
@@ -40,20 +40,19 @@ $ composer require joomlatools/pages --ignore-platform-reqs
 4. Login to your site administrator with the login details `admin`/`admin`. 
 5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
 
-(*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7.3 as a minimum.
+(*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7.4 as a minimum.
 
 ### Standalone
 
 Go to the root directory of your installation in command line and execute this command:
 
 ```
-composer self-update 1.10.22
-composer require joomlatools/pages --no-plugins
+composer require joomlatools/pages
 ```
 
 When installing standalone you need to use the --no-plugins flag if not the installation will fail due as it will try to execute the composer plugins for Joomla
 
-For further information on how to complete the setup plesase check following PR: [Allow Pages to run standalone #691]( https://github.com/joomlatools/joomlatools-pages/pull/691)
+For further information on how to complete the setup please check following PR: [Allow Pages to run standalone #691]( https://github.com/joomlatools/joomlatools-pages/pull/691)
 
 ## Installation with Joomlatools Console 
 
