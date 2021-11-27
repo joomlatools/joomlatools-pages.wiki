@@ -2,7 +2,7 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### In Progress
 
-- v0.21: [Joomla extension and template improvements](https://github.com/joomlatools/joomlatools-pages/projects/5)
+- v0.23: [Routing Improvements](https://github.com/joomlatools/joomlatools-pages/projects/6)
 
 #### Planned
 
@@ -12,6 +12,9 @@ You can follow the development of Joomlatools Pages through Github. The followin
 
 #### Released
 
+- v0.22: [Responsive images and video player](https://github.com/joomlatools/joomlatools-pages/issues/823)
+- v0.21: [Extensions and running standalone](https://github.com/joomlatools/joomlatools-pages/issues/728)
+- v0.20: [Decoration and template filter improvements](https://github.com/joomlatools/joomlatools-pages/issues/660)
 - v0.19: [Static caching and cache revalidation](https://github.com/joomlatools/joomlatools-pages/issues/448)
 - v0.18: [Cache collection and link prefetching](https://github.com/joomlatools/joomlatools-pages/issues/384)
 - v0.17: [Import html and filtering](https://github.com/joomlatools/joomlatools-pages/issues/276)
