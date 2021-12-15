@@ -38,7 +38,7 @@ $ composer require joomlatools/pages --ignore-platform-reqs
 ```
 
 4. Login to your site administrator with the login details `admin`/`admin`. 
-5. Navigate to **Extensions > Manage** and you should find **joomlatools** and **pages** in the list.
+5. Navigate to **Extensions > Manage** and you should find **joomlatools** in the list.
 
 (*) You need to use the `--ignore-platform-reqs` flag otherwise the installation will fail due to a mismatch in the platform constraint. Joomla requires PHP 5.3.10 as a minimum, whereas, Joomlatools Pages requires PHP7.4 as a minimum.
 
