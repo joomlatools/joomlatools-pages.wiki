@@ -364,3 +364,4 @@ Request replay:
 - https://tailwindtemplates.io/
 - https://lofiui.co/
 - https://tailwind-elements.com/
+- https://daisyui.com/
