@@ -365,3 +365,4 @@ Request replay:
 - https://lofiui.co/
 - https://tailwind-elements.com/
 - https://daisyui.com/
+- https://flowbite.com/
