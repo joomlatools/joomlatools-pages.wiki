@@ -9,13 +9,14 @@ Joomlatools Pages can be installed in any one of three ways: using the Joomla In
 ## Requirements
 
 * PHP7.4 or newer
+# Joomla 3 (Joomla 4 not yet supported)
 * Joomlatools Framework v3.5
 
 ## Installing with the Joomla Installer
 
 This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.22.1.zip](https://files.joomlatools.com/pages)
+1. Download the latest release package: [com_pages_v0.22.3.zip](https://files.joomlatools.com/pages)
 
 2. Upload the package using the Joomla installer. 
 
