@@ -18,7 +18,7 @@ _Note that Joomla 4 is not yet supported_
 
 This is the default and recommended installation procedure and is intended for when you want to start exploring pages for your own Joomla sites. 
 
-1. Download the latest release package: [com_pages_v0.22.3.zip](https://files.joomlatools.com/pages)
+1. Download the latest release package: [com_pages_v0.22.4.zip](https://files.joomlatools.com/pages)
 
 2. Upload the package using the Joomla installer. 
 
