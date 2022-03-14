@@ -81,7 +81,7 @@ To replace CSS classes in your html output, wrap the `search=replace` pairs a `<
 
 Example:
 
-```
+```html
 <ktml:classes>
 search=replace with these classes
 </ktml:classes>
@@ -91,7 +91,7 @@ search=replace with these classes
 
 Class processing needs to be enabled by adding the class filter to the process:filters list in the page frontmatter.
 
-```
+```yaml
 process:
     filters: class
 ```
