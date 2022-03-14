@@ -77,7 +77,7 @@ The highlighter uses the [Atom One Light](https://github.com/highlightjs/highlig
 
 ## CSS Class Replacement
 
-To replace CSS classes in your html output, wrap the `search=replace` pairs a <ktml:classes>[...]</ktml:classes> block.
+To replace CSS classes in your html output, wrap the `search=replace` pairs a `<ktml:classes>[...]</ktml:classes>` block.
 
 Example:
 
