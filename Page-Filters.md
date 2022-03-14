@@ -7,7 +7,6 @@ Some filters are enabled by default while others need to be specified in the fro
 * [Content Plugins](#content-plugins)
 * [Table of contents](#table-of-contents)
 * [Code highlighter](#code-highlighter)
-* [CSS Class Replacement](#css-class-replacement)
 * [Multiple filters](#multiple-filters)
 * [Responsive images](#responsive-image-filter)
 * [Video filter](#video-filter)
@@ -74,27 +73,6 @@ process:
 ```
 
 The highlighter uses the [Atom One Light](https://github.com/highlightjs/highlight.js/blob/master/src/styles/atom-one-light.css) style.
-
-## CSS Class Replacement
-
-To replace CSS classes in your html output, wrap the `search=replace` pairs a `<ktml:classes>[...]</ktml:classes>` block.
-
-Example:
-
-```html
-<ktml:classes>
-search=replace with these classes
-</ktml:classes>
-
-<h1 class="search">Title</h1>
-```
-
-Class processing needs to be enabled by adding the class filter to the process:filters list in the page frontmatter.
-
-```yaml
-process:
-    filters: class
-```
 
 ## Multiple Filters
 To use more than one template filter, wrap the set in square brackets:
