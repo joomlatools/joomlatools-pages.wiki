@@ -348,6 +348,7 @@ Request replay:
 
 - https://tailwindcss.com/doc
 - https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss
+- https://www.hyperui.dev/
 
 ### Generators
 
