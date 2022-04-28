@@ -128,6 +128,8 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 
 - https://telescope.ac/
 - https://tumult.com/whisk/
+- https://lexical.dev/
+- https://docs.archbee.io/slate
 
 #### Real-time
 
