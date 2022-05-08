@@ -12,6 +12,7 @@
 - https://acco.io/i-escaped-node
 - https://rauchg.com/2014/7-principles-of-rich-web-applications#act-immediately-on-user-input
 - https://macwright.com/2020/10/28/if-not-spas.html
+- https://edofic.com/posts/2022-01-28-low-js/
 
 ### Low/no-code 
 
