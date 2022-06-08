@@ -369,3 +369,4 @@ Request replay:
 - https://tailwind-elements.com/
 - https://daisyui.com/
 - https://flowbite.com/
+- https://alpineapple.dev/
