@@ -296,7 +296,7 @@ You can find all config options in the [TailWindCSS docs](https://tailwindcss.co
 
 **Result**
 
-![](https://res.cloudinary.com/practicaldev/image/fetch/s--8f4_85a---/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/u68aqybwbyc3ux5ncl6n.JPG)
+![](https://thepracticaldev.s3.amazonaws.com/i/u68aqybwbyc3ux5ncl6n.JPG)
 
 ### Configuration
 
