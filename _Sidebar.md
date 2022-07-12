@@ -1,6 +1,7 @@
 * [[Home]]
    * [[Community]]
    * [[Roadmap]]
+
 * [[Getting Started]]
     * [[Installation]]
     * [[Quick Start]]
@@ -44,6 +45,7 @@
     * [[Mason]]
 
 * [[Configuration]]
+
 * Advanced
     * [[Caching]]
     * [[Decoration]] 
