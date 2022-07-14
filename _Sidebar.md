@@ -21,7 +21,7 @@
 * [[Templates]]
     * [[Layouts]]
     * [[Partials]]
-    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+    * [[Page Filters]]
         * [Responsive image filter](https://github.com/joomlatools/joomlatools-pages/wiki/Responsive-image-support)
     * [[Functions]]
     * [[Helpers]]
