@@ -53,11 +53,11 @@
     * [[Debugging]]
 
 * [[Cookbook]]
-     * [Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
-     * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
-     * [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Data)
-         * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
-     * [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Themes)
+     * [[Cookbook Articles]]
+     * [[Cookbook Forms]]
+     * [[Cookbook Data]]
+         * [[Cookbook XML]]
+     * [[Cookbook Themes]]
    
 * [[Resources]]
 * [[Inspiration]]
