@@ -22,7 +22,7 @@
     * [[Layouts]]
     * [[Partials]]
     * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
-        * [Responsive image support](https://github.com/joomlatools/joomlatools-pages/wiki/Responsive-image-filters)
+        * [Responsive image support](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters#responsive-image-filter)
     * [[Functions]]
     * [[Helpers]]
     * [[Modules]]
