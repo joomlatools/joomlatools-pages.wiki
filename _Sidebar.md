@@ -16,7 +16,7 @@
 * [[Page]]
     * [[Metadata]]
     * [[OpenGraph]]
-    * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples)
+    * [Examples](Page-Examples)
 
 * [[Templates]]
     * [[Layouts]]
