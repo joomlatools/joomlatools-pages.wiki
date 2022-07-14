@@ -28,11 +28,11 @@
     * [[Modules]]
 
 * [[Collection]]
-    * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
-    * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
-    * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
-    * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
-    * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
+    * [[Pages Collection]]
+    * [[Filesystem Collection]]
+    * [[Database Collection]]
+    * [[Web Service Collection]]
+    * [[Collection Examples]]
    
 * [[Data]]
 
