@@ -1,4 +1,4 @@
-Responsive image support in pages has been implemented through an image template filter which transforms a standard html <img> element to a responsive image element.
+Responsive image support in pages has been implemented through an image template filter which transforms a standard html `<img>` element to a responsive image element.
 
 It provides automatic lazy-loading, preloading of critical images, correct sizing across devices, and automatically supports modern formats with images from any source (including remote images).
 
