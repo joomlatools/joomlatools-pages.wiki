@@ -16,23 +16,23 @@
 * [[Page]]
     * [[Metadata]]
     * [[OpenGraph]]
-    * [[Page Examples]]
+    * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Examples)
 
 * [[Templates]]
     * [[Layouts]]
     * [[Partials]]
-    * [[Page Filters]]
-        * [[Responsive image filter]]
+    * [Filters](https://github.com/joomlatools/joomlatools-pages/wiki/Page-Filters)
+        * [Responsive image filter](https://github.com/joomlatools/joomlatools-pages/wiki/Responsive-image-support)
     * [[Functions]]
     * [[Helpers]]
     * [[Modules]]
 
-* [[Collection]]
-    * [[Pages Collection]]
-    * [[Filesystem Collection]]
-    * [[Database Collection]]
-    * [[Web Service Collection]]
-    * [[Collection Examples]]
+* [Collection](https://github.com/joomlatools/joomlatools-pages/wiki/Collection)
+    * [Pages](https://github.com/joomlatools/joomlatools-pages/wiki/Pages-Collection)
+    * [Filesystem](https://github.com/joomlatools/joomlatools-pages/wiki/Filesystem-Collection)
+    * [Database](https://github.com/joomlatools/joomlatools-pages/wiki/Database-Collection)
+    * [Web Service](https://github.com/joomlatools/joomlatools-pages/wiki/Web-Service-Collection)
+    * [Examples](https://github.com/joomlatools/joomlatools-pages/wiki/Collection-Examples)
    
 * [[Data]]
 
@@ -53,11 +53,11 @@
     * [[Debugging]]
 
 * [[Cookbook]]
-     * [[Cookbook Articles]]
-     * [[Cookbook Forms]]
-     * [[Cookbook Data]]
-         * [[Cookbook XML]]
-     * [[Cookbook Themes]]
+     * [Articles](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Articles)
+     * [Forms](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Forms)
+     * [Data](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Data)
+         * [XML](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-XML)
+     * [Themes](https://github.com/joomlatools/joomlatools-pages/wiki/Cookbook-Themes)
    
 * [[Resources]]
 * [[Inspiration]]
