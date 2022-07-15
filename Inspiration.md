@@ -89,6 +89,7 @@ _"Someone else’s server and someone else's backend"_
 - https://relevant.software/blog/jamstack-review/
 - https://www.browserlondon.com/blog/2020/04/20/issues-with-jamstack-you-might-need-backend/
 - https://css-tricks.com/the-rising-complexity-of-jamstack-sites-and-how-to-manage-them/
+- https://thenewstack.io/javascript-hydration-is-a-workaround-not-a-solution/
 
 
 ### Performance
