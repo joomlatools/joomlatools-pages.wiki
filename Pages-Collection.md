@@ -1,4 +1,5 @@
-**Table of Contents**
+#### Table of Contents
+
 * [Frontmatter](#frontmatter)
 * [Ordering](#ordering)
 * [Example](#example-2)
