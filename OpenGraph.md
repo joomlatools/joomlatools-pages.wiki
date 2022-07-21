@@ -1,6 +1,7 @@
 OpenGraph makes it so much easier and more convenient to share your pages on social networks such as Facebook and Twitter. With Joomlatools Pages, OpenGraph support is provided out-of-the-box. You can also override or define custom tags for [OpenGraph](http://ogp.me/#metadata) and [Twitter Cards](https://developer.twitter.com/en/docs/tweets/optimize-with-cards/overview/markup) from within your pages.
 
-**Table of Contents**
+#### Table of Contents
+
 * [Default Properties](#default-properties)
 * [Custom Properties](#custom-properties)
 * [Global Properties](#global-properties)
