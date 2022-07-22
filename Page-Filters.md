@@ -120,8 +120,10 @@ Pages will consider device capabilities and user preferences to serve the most o
 	
 	
 ### Getting started
+
 To use the image filter simple add the filter to your page or layout:
-```	
+
+```yaml	
 ---
 @layout: template://pages/document.html
 @process:
