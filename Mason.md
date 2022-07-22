@@ -121,18 +121,20 @@ You can adjust the configuration for each step by passing the third options para
 ```javascript
 await mason.css.process(`css/input.css`, `css/output.css`, {
   tailwind: {
-    purge: {
-      enabled: 1, // 0 = false; 1 = true
-      content: [
-        '../**/*.html.php',
-      ],
-      options: {
-        whitelist: [
-          'white-listed-class',
-          'another-white-listed-class',
-        ]
-      },
-    },
+    content: [
+      '../**/*.html.php',
+    ],
+    safelist: [
+      'classes',
+      'that',
+      'you',
+      'do',
+      'not',
+      'want',
+      'to',
+      'be',
+      'purged',
+    ],
     theme: {
       screens: {
         sm: '640px',
@@ -153,9 +155,6 @@ await mason.css.process(`css/input.css`, `css/output.css`, {
   postcssPresetEnv: {
     stage: 2, // default is 2 (A Working Draft championed by a W3C Working Group.)
     autoprefixer: { cascade: true },
-    features: {
-        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false - See troubleshooting below
-    },
   }, 
 
   postcssImport: {
