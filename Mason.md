@@ -241,18 +241,20 @@ Because Tailwind is a framework for building bespoke user interfaces, it has bee
 
 ```js
 tailwind: {
-  purge: {
-    enabled: true,
-    content: [
-      '../**/*.html.php',
-    ],
-    options: {
-      whitelist: [
-        'white-listed-class',
-        'another-white-listed-class',
-      ]
-    },
-  },
+  content: [
+    '../**/*.html.php',
+  ],
+  safelist: [
+    'classes',
+    'that',
+    'you',
+    'do',
+    'not',
+    'want',
+    'to',
+    'be',
+    'purged',
+  ],
   theme: {
     fontFamily: {
       display: ['Gilroy', 'sans-serif'],
