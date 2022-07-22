@@ -30,12 +30,15 @@ See also: [Templates > Partials](https://github.com/joomlatools/joomlatools-page
 To pass content to the content plugins for processing, wrap the content in a `<ktml:plugins>[...]</ktml:plugins>` block. 
 
 Example:
+
 ```html
 <ktml:plugins>
     Content goes here
 </ktml:plugins> 
 ```
+
 The content is passed to the following plugin events:
+
 * `onContentBeforeDisplay`
 * `onContentPrepare`
 * `onConntentAfterDisplay`
