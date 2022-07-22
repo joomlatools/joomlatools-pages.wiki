@@ -337,7 +337,6 @@ postcssPresetEnv: {
    stage: 3,
       features: {
         "nesting-rules": true,
-        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false
       }
   }
 }; 
@@ -355,7 +354,6 @@ postcssPresetEnv: {
    stage: 3,
       features: {
         "nesting-rules": true,
-        // 'focus-within-pseudo-class': false, // Uncomment this if purge is set to false
       }
 }; 
 ```
