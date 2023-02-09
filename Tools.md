@@ -141,6 +141,7 @@ Also: http://calcite.apache.org and https://drill.apache.org/
 - https://www.drupal.org/project/gutenberg
 - https://imperavi.com/article/
 - https://froala.com/pages/
+- https://editablejs.com/
 
 #### Content editable
 
