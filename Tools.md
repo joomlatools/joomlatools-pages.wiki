@@ -350,25 +350,6 @@ Request replay:
 
 ## 13. Tailwind
 
-- https://tailwindcss.com/doc
-- https://awesomeopensource.com/project/aniftyco/awesome-tailwindcss
-- https://www.hyperui.dev/
+- https://tailwindcss.com
+- https://github.com/aniftyco/awesome-tailwindcss
 
-### Generators
-
-- https://tailwind.ink/
-- https://javisperez.github.io/tailwindcolorshades/
-
-### Block libraries
-
-- https://flowrift.com
-- https://blocks.wickedtemplates.com/
-- https://www.tailwind-kit.com/
-- https://tailwindcomponents.com/
-- https://merakiui.com/
-- https://tailwindtemplates.io/
-- https://lofiui.co/
-- https://tailwind-elements.com/
-- https://daisyui.com/
-- https://flowbite.com/
-- https://alpineapple.dev/
