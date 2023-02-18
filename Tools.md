@@ -328,8 +328,6 @@ Request replay:
 - https://wpdatatables.com/
 - https://gridjs.io/
 - https://datatables.net/
-- https://webix.com/
-- https://github.com/admirhodzic/FathGrid
 
 ## 12. Image Transformations
 
